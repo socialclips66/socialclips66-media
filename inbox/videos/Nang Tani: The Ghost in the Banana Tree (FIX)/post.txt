@@ -1,0 +1,14 @@
+Post Name: Nang Tani: The Ghost in the Banana Tree (FIX)
+Type: video FIX (cartoon remake, Track A + Thai Ghost Files fear standard), 56.8 s
+Slot: Mon 7 Dec 2026, 18:30 SGT, Buffer 6b0423fd26a8002c5e085367 (swap the video)
+Series: Thai Ghost Files, Part 4
+
+RE-DELIVERY 29 Nov (TT Media Manager review: v2 accepted as fallback 8.5, one fix):
+- The twist section (0:38-0:51: FULL OF SEEDS / TREASURED / THAI SWEETS / GETTING RARE) no longer cuts to flat bright graphics on a plain background. It stays in the night grove: the kluai tani fruit and the leaf-wrapped sweets lie at the roots of the trees, lit only by the lantern, with the night grade, grain, fireflies and the drone still under it. Objects framed above the caption line.
+- Same voice, timing, captions, labels, hook and ribbon. Everything else unchanged from v2.
+
+Spoken lines (unchanged from v2, already reported): "Red. Pink. Green." and "Soft and strong, they don't tear." removed; ending "So, alone, on a full moon night, would you cut a leaf from her tree?"
+
+Score after the fix: 8.7/10.
+Checks: safe area with the lines drawn, captions never on a face or on the props, intended 4 dark frames at 36.0 s only, -14.6 LUFS, peak -3.0 dBFS.
+QA: passed (contact sheet checked)
