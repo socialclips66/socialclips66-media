@@ -1,0 +1,14 @@
+Post Name: The Secret in the Reclining Buddha's Feet (FIX)
+Type: video FIX (cartoon remake, Track A animation standard), 51.9 s
+Slot: Sat 5 Dec 2026, 18:30 SGT, Buffer 6b0423f3c488e47377001726 (swap the video only)
+Series: Thailand's Sacred Mysteries, Part 6
+
+What changed (remake per videos/briefs/2026-11-28-cartoon-remake-rollout.md):
+- New voice: Gemini TTS "Daro" (cloud), same script with the "..." replaced by commas; levelled with level_voice.py; voice 8.7 dB or more above music/SFX in every half second. No spoken line changed.
+- New animation: 17 shots cut on word onsets (was 11). Glowing soles close-up; visitors at the feet gasp and point (108 SECRETS); visitors at the head end (WAT PHO); whip to the full 46 m with a 0→46 METRES counter; glide to the feet; the soles light up (MOTHER OF PEARL), 0→108 PANELS counter with sparkles; lotus / elephant / tiger tiles pop in; push to the central wheel; a monk and the visitors wai (MARKS OF A BUDDHA); 108? push with roll; studio twist, IT'S A SUM, the Buddha / wheel / monk pop in with 56 / 38 / 14, 56 + 38 + 14 = 108; THE TRIPLE GEM; visitor tries to count on his fingers and gives up (COUNT ALL 108? YES / NO). Foreground garlands, grain, light leaks, depth of field; tags always sharp.
+- New music and sound design.
+- Series ribbon "THAILAND'S SACRED MYSTERIES · PART 6" on frame 1 (new, per the 28 Nov correction); frame-1 hook ITS FEET HIDE / 108 SECRETS. unchanged; labels unchanged (FACT x3, BELIEF x2); caption in Buffer unchanged.
+
+Score: 8.6/10 (clear payoff image on frame 1, constant change on screen, acting at the feet, twist explained visually, easy end question; minus: the studio section is simpler than the hall scenes).
+Checks: safe area with the lines drawn on the contact sheet (ribbon top y≈266; all tags, counters and YES/NO left of x=920 in the y 840–1600 band; captions above 1520), captions never on a face, no black/frozen spans, -14.4 LUFS, peak -2.9 dBFS.
+QA: passed (contact sheet checked)
