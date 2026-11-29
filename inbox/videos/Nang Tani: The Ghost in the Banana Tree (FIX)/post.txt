@@ -1,0 +1,24 @@
+Post Name: Nang Tani: The Ghost in the Banana Tree (FIX)
+Type: video FIX (cartoon remake, Track A + Thai Ghost Files fear standard of 29 Nov), 56.8 s
+Slot: Mon 7 Dec 2026, 18:30 SGT, Buffer 6b0423fd26a8002c5e085367 (swap the video)
+Series: Thai Ghost Files, Part 4
+
+SPOKEN LINES CHANGED (please check the Buffer caption still matches):
+1. Removed "Red. Pink. Green." (the picture shows the cloth; needed to stay under 60 s).
+2. Removed "Soft and strong, they don't tear." (same reason).
+3. Ending changed from "So... would you cut a leaf from her tree? Yes or no?" to "So, alone, on a full moon night, would you cut a leaf from her tree?" (fear standard: a personal, uneasy question). If the caption ends with "Yes or no?", consider matching it.
+Everything else is the same script (ellipses replaced by commas). Voice: Gemini TTS "Cruz", full and steady, not whispered; long silences trimmed to 0.6 s, speech not sped up.
+
+What changed (fear standard):
+- Night grade throughout: crushed blacks, desaturated cold blue-green moonlight, one warm practical light (lantern, candle), heavy vignette, film grain.
+- Slow creeping push-ins and long holds; no bouncy motion, no comedic gags.
+- The ghost is withheld: a half-hidden silhouette behind the trunk on frame 1, a glimpse on "a pale woman in green" that fades into the tree, a far silhouette between the trees in the village shot (rewatch bait at about 0:22), an eye-glint behind the woman on "we know you're here". Tall and thin, long hair over the face, never fully lit, never cute.
+- The scare: on the walk home the lantern flickers and dies (4 dark frames), and on "she will follow you home" she is standing right behind him. One low hit, below the voice peak.
+- Sound: low drone and single cold notes only (no march, no upbeat music); cicadas and wind stop before the scare, then silence, then the hit; soft foley between words (creak, leaves, knocking in threes, footsteps, heartbeat). Backing 9.7 dB or more under the voice in every half second.
+- Tags only in calm moments (NANG TANI, FULL MOON, twist section); labels LEGEND / LEGEND / FACT / FACT / FACT kept to calm shots.
+- Series ribbon "THAI GHOST FILES · PART 4" on frame 1; frame-1 hook NEVER CUT / THIS TREE. unchanged.
+- Kept apart from Nang Ta-khian (17 Dec): banana grove at night, no log, no river, no temple.
+
+Score: 8.6/10 (real dread, ghost withheld until the reveal, the lantern-dies scare lands on the line, uneasy personal ending; minus: the twist section is necessarily calmer, and the ghost silhouette is simple).
+Checks: safe area with the lines drawn (ribbon top y≈266; tags and captions left of x=920; captions above 1520), captions never on a face (cameras re-aimed so faces sit above the caption line), no black/frozen spans other than the intended 4 dark frames at 36.0 s, -14.6 LUFS, peak -3.0 dBFS.
+QA: passed (contact sheet checked)
