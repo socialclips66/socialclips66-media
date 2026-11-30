@@ -1,0 +1,45 @@
+Post Name: The Shrine Built to Stop the Accidents (Erawan) (FIX)
+Slot: Thu 3 Dec 2026 18:30 (Metricool). Replaces the booked video.
+Series: Thailand's Sacred Mysteries, Part 8
+Length: 49.6 s, 1080x1920, 30 fps. Voice: Daro (Google Gemini TTS), one take, steady, no whisper.
+
+CAPTION
+Bangkok's Erawan Shrine was built to stop a run of accidents 🙏✨ In 1956 the Erawan Hotel was rising: workers were hurt and a ship of Italian marble was lost at sea. An astrologer blamed the date the foundation was laid, so a golden four-faced Brahma was enshrined. The trouble stopped. Then in 1987 the hotel was torn down, and the shrine still stands.
+
+2 things to know:
+One: Brahma has four faces. Walk around him clockwise and pray at every face.
+Two: if your wish comes true, come back to thank him. Many pay the shrine's dancers to dance for him.
+
+Would you come back to say thank you? 👇
+Send this to someone heading to Bangkok ✈️
+
+Fact check 🔎 Phra Phrom, the Thai form of Brahma, was enshrined on 9 November 1956 after injuries, cost overruns and a lost cargo of Italian marble. The "wrong foundation date" is the astrologer's explanation, not proven fact. Visitors really do walk clockwise to pray at each face, and people really do hire the dancers when their prayers are answered.
+
+Thailand's Sacred Mysteries, Part 8
+#ErawanShrine #BangkokTemple #ThaiBeliefs #PhraPhrom #Thailand
+
+WHAT CHANGED (tail pass, 30 Nov brief videos/briefs/2026-11-30-takeaway-tail-pass.md)
+- The story is kept and cut a little ("Costs soar", "Then everything goes wrong" and the old "Today..." line went; the dancers moved into point 2). It now ends at 26.8 s on "The shrine still stands."
+- New: "Two things to know" plus two numbered cards inside the safe area: "1 · FOUR FACES" then "1 · PRAY AT EACH, CLOCKWISE" (shots of the statue), "2 · COME BACK TO THANK HIM" then "2 · PAY THE DANCERS" (the dancers).
+- Next bridge, a cliffhanger (40.3 to 47.6 s): "Next Sacred Mystery: an island that can never flood, and the night in 1989 its audience vanished." Shown as a night island with a great naga rising behind it (new card).
+- Ending question about the takeaway: "Would you come back to say thank you?" (no yes/no stamps).
+- The whole script re-voiced in one Daro take (the booked video still had the old voice), re-timed and re-rendered. Sound re-cued; backing at least 9.9 dB under the voice. No burnt-in AI tag.
+
+SPOKEN LINES CHANGED
+- Old script: "Bangkok's Erawan Shrine was built to stop a run of accidents. / Nineteen fifty-six. The Erawan Hotel is rising. / Then everything goes wrong. Workers are hurt. Costs soar. / And a ship carrying Italian marble... is lost at sea. / An astrologer's verdict? The foundation was laid on the wrong day. / The cure. A golden, four-faced Brahma. / And the trouble stopped. / Today, when a wish comes true, people come back... and pay dancers to perform for him. / But here's the twist. In nineteen eighty-seven, the hotel was torn down. / The shrine it was built to protect... is still standing. / Would you come back to say thank you? Yes or no?"
+- New script: "Bangkok's Erawan Shrine was built to stop a run of accidents. / In 1956, the Erawan Hotel was rising. Workers were hurt. A ship of Italian marble was lost at sea. / An astrologer said the foundation was laid on the wrong day. The cure: a golden, four-faced Brahma. And the trouble stopped. / The twist? In 1987, the hotel was torn down. The shrine still stands. / Two things to know. / One. Brahma has four faces. Walk around him clockwise, and pray at every face. / Two. If your wish comes true, come back to thank him. Many pay the dancers to dance for him. / Next Sacred Mystery: an island that can never flood, and the night in 1989 its audience vanished. / Would you come back to say thank you?"
+
+THREE TESTS (self-score)
+- Repeat: pass. "At the Erawan Shrine you walk clockwise and pray at all four faces, and if your wish comes true you come back and pay the dancers."
+- Use: pass. DO (walk clockwise, pray at each face), DO LATER (come back to thank him).
+- Next: pass. The Next line teases Kham Chanot (TT Media Manager, 4 Dec) with the brief's hook and leaves it unanswered.
+Score: 8.6/10.
+
+SOURCES
+- Enshrined 9 Nov 1956; injuries, cost overruns, lost marble ship; dancers hired when prayers are answered: carried over from the booked video's fact check.
+- Clockwise route, pray at each face: https://matadornetwork.com/read/story-four-faced-buddha-bangkok/ ; https://www.kkday.com/en/blog/89364/erawan-shrine-vow-guide-thailand
+- Dancers hired to thank the deity: https://matadornetwork.com/read/story-four-faced-buddha-bangkok/
+- Erawan Hotel demolished in 1987: carried over (FACT tag on screen).
+- Next teaser (Kham Chanot, 1989): from TT Media Manager's tail-pass brief.
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
