@@ -21,7 +21,7 @@ Sources:
 - Vinaya Aniyata 1-2, Pacittiya 44/45: Ariyesako, The Bhikkhus' Rules: A Guide for Laypeople
 - Monk Misconduct Complaint Centre: The Nation, 18 Jul 2025
 - Trigger: TikTok repost https://vt.tiktok.com/ZSs5VRXXy/ (Gaston, 30 Nov)
-Notes: practice-level exposé; no temple or monk named; no faces; robe shown cropped like the news photo. isAigc: true when booking.
-Score: 8.7/10
+Notes: v2 30 Nov 16:50: juicier Flow art (window shadows, exploding vase, windshield strike, crowd at the empty door) + juice.py punch pass; evidence image remade with no banknotes (Thai notes carry the King's portrait); cover and end now fill to the bottom; wording checked against the sources (one committee member, not several). Practice-level exposé; no temple or monk named; no faces; robe shown cropped like the news photo. isAigc: true when booking.
+Score: 9.0/10
 QA: passed (contact sheet checked)
 Made by: TT Media Manager
