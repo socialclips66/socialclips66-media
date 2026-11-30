@@ -26,4 +26,4 @@ Sources:
 - eBay / Etsy listings for "Nam Man Prai oil" (sold openly online)
 
 QA: passed (contact sheet checked) — safe area clear on all 8 slides, titles 2 lines max, tags only on calm slides (3, 6-9).
-Score: 9.0/10 (v3)
+Score: 9.0/10 (v3.1: horror-movie title cards: BASED ON A TRUE STORY, CHAPTER 1-5, THE END?; Gaston 12:38)
