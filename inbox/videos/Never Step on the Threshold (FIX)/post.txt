@@ -1,0 +1,47 @@
+Post Name: Never Step on the Threshold (FIX)
+Slot: Wed 9 Dec 2026 (Buffer 6b043118e44cd3e37a071c64). Replaces the booked video.
+Series: Thai Ghost Files, Part 5
+Length: 52.9 s, 1080x1920, 30 fps. Voice: Cruz (Google Gemini TTS), steady, no whisper.
+
+CAPTION
+This Thai ghost story is about one wooden step you must never stand on. 👣
+A guardian spirit lives in the raised threshold of every Thai house and temple. Step on his home and you insult him, and old folks say the earth will swallow you whole.
+
+3 things to know:
+One: step over it, never on it, and take your shoes off before you enter a temple.
+Two: the raised sill is real carpentry. It braces the door frame and helps keep water and animals out.
+Three: ancient Rome had the same fear. Janus was the god of every doorway.
+
+Which rule did you not know? 👇
+Send this to the friend who's flying to Thailand next.
+
+Fact check 🔎 Stepping over thresholds is real Thai etiquette (Thaizer); the guardian spirit and the earth swallowing you are folk belief and legend. Janus: Britannica. AI-generated scenes.
+
+Thai Ghost Files, Part 5
+#thaighost #thailand #thaiculture #templeetiquette #ghoststory
+
+WHAT CHANGED (takeaway standard, 30 Nov, plus the fear standard, 29 Nov)
+- New script and new Cruz voice. Story is done by 23.7 s. From 23.8 s to 40.5 s come "Three things to know" and three numbered points, each with an on-screen card inside the safe area: "1 · STEP OVER, NEVER ON" then "1 · SHOES OFF IN TEMPLES", "2 · IT HOLDS THE DOOR UP" then "2 · IT KEEPS FLOODS OUT", "3 · ROME HAD JANUS".
+- Next bridge (41 to 48 s): "Next Ghost File: Phi Pop, the spirit inside someone you know. Follow, so it finds you." A villager stands in the doorway and his eyes turn cold.
+- Last line: "Tonight, alone, in the dark, which rule did you not know?" Then the candle dies and the guardian's eyes open.
+- Fear standard: night grade, a candle or lantern as the only warm light, the guardian seen only as eye glints in a black doorway, drone and single notes only, silence then one low hit at "swallowing you whole" and at the final eyes, and tags fade in only in calm moments. Rome and Janus stay at night by lamplight. The ribbon "THAI GHOST FILES · PART 5" and the booked hook "NEVER STEP / ON THIS." are on frame 1. There is no burnt-in AI tag.
+
+SPOKEN LINES CHANGED (vs the booked video)
+- Cut: "So, is it just a ghost story? Not quite." / "Kick it often enough, and the door starts to sag." / "But here's the twist. Half a world away..." / "Two worlds. One rule."
+- New: "Three things to know." / "One. Step over it, never on it. And take your shoes off before you enter a temple." / "Two. It's real. The beam braces the door frame, and keeps out floodwater." / "Three. Ancient Rome feared the same. Janus, god of every doorway." / The Next line (above).
+- Ending was "So... next time, will you step over it? Yes or no?" and is now "Tonight, alone, in the dark, which rule did you not know?"
+
+THREE TESTS (self-score)
+- Repeat: pass. "In Thailand you step over a door's threshold, never on it, because a spirit lives there."
+- Use: pass. Something to DO and AVOID on a visit: step over the threshold, don't stand or sit on it, and take your shoes off before entering.
+- Next: pass. The Next line names Phi Pop (Ghost Files Pt 6, 12 Dec) and its hook.
+Score: 8.6/10.
+
+SOURCES
+- Threshold etiquette, guardian spirit, shoes off: https://www.thaizer.com/dont-stand-on-the-threshold/ ; https://thailand.sbexcursion.com/en/journal/thailand-temple-etiquette
+- Guardian spirit in the door frame (Northern Thai belief): https://factsanddetails.com/southeast-asia/Thailand/sub5_8c/entry-3231.html
+- Janus, the spirit of doorways: https://www.britannica.com/topic/Janus-Roman-god
+- Phra Phum Pratu (door guardian) and Mae Thorani: Thai folk belief (BELIEF/LEGEND tags on screen).
+- Point 2 (the sill braces the frame and keeps out water) is the common carpentry explanation, carried over from the booked video. I found no strong single source for it today; MM, please check it, or I can recut point 2 to the red-painted guardian sill (factsanddetails).
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1. Voice at least 10 dB over the backing. -14.8 LUFS.
