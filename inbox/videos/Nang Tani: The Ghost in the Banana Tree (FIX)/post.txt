@@ -1,0 +1,44 @@
+Post Name: Nang Tani: The Ghost in the Banana Tree (FIX)
+Slot: Mon 7 Dec 2026 (Buffer). Replaces the booked video and the earlier (FIX).
+Series: Thai Ghost Files, Part 4
+Length: 56.8 s, 1080x1920, 30 fps. Voice: Cruz (Google Gemini TTS), steady, no whisper.
+Story type: ENCOUNTER ACCOUNT (binge standard). Card on frame 1: "AS TOLD BY A SOLDIER".
+
+CAPTION
+This Thai ghost story was told by a soldier 🍌👻 Bangkok, 2002: behind his barracks grew a wild banana tree no one would touch. His sergeant ordered him to cut it down. The sap ran red. That night, in the top bunk, a slipper hit his chest. A small woman's hand was throwing it up from under the bed. Then a voice at his ear: "Why did you do this to my family?" At dawn the sergeant asked who the woman outside headquarters was. She was gone.
+
+2 things to know:
+One: she's Nang Tani, the spirit of the wild banana (kluai tani).
+Two: a banana tree with cloth or incense on it is hers. Never cut it.
+
+Would you have cut it? 👇
+Send this to the friend who sleeps in the top bunk.
+
+Fact check 🔎 This is one man's own account, posted on Pantip in 2015 (pantip.com/topic/34108064), retold and shortened. We can't verify it. Nang Tani and the cloth on her trees are Thai folk belief.
+
+Thai Ghost Files, Part 4
+#thaighost #ghoststory #nangtani #thaiculture #thailand
+
+WHAT CHANGED (Gaston chose the account rewrite, 30 Nov 13:44; binge + fear + takeaway standards)
+- A new story: a person, a choice, a cost and a consequence, retold from a real first-person account. Beats: the tree nobody touches (his friend's incense: dramatic irony), the order, the red sap, "be careful tonight", the slipper, the small hand from under the bed, the voice, and the turn (the sergeant saw her too).
+- Cards: "AS TOLD BY A SOLDIER", "BANGKOK, 2002", an ACCOUNT pill linking to the source, "TWO THINGS TO KNOW", "1 · SPIRIT OF THE WILD BANANA", "2 · CLOTH OR INCENSE = HERS" then "2 · NEVER CUT IT" (BELIEF pills), "NEXT GHOST FILE", "THE END?".
+- Fear standard: night grade, one warm light per scene (lantern, the Buddha-shelf candle, the HQ porch lamp), the ghost only glimpsed (hair over the face, a hand, a figure at a door), drone and single notes only, silence while the candle dies, then one low hit on "family?".
+- Next (cliffhanger): "the one step in every Thai home you must never stand on" (Thai Ghost Files Pt 5, 9 Dec), over a black doorway with a raised sill, where two eyes open.
+- New Cruz voice for the whole script. No burnt-in AI tag. Backing at least 10 dB under the voice.
+- Every spoken line is new (the account replaces the old "lady of the banana tree" story and its seeds-and-leaves twist).
+
+ACCOUNT, AS POSTED (Thai, summary): a soldier in 2002 at a camp near Saphan Daeng, Bangkok; a wild banana clump behind the barracks nobody cut; a friend lit incense there; the duty sergeant ordered him to cut it; the sap ran red like blood; the friend said "be careful tonight"; that night on the top bunk slippers were thrown onto his chest, and he saw a small woman's hand throwing them up from under the bed; a woman's voice said "why did you do this to me, to my family?"; in the morning the sergeant asked whose relative came at night, a woman standing in front of HQ who vanished. Retold in our words and shortened; no one is named.
+
+THREE TESTS (self-score)
+- Repeat: pass. "A soldier cut a wild banana tree in Bangkok and that night a woman's hand threw slippers at him from under his bed: never cut a banana tree that has cloth or incense on it."
+- Use: pass. AVOID: a banana tree wrapped in cloth or with incense on it; SPOT: the cloth and offerings.
+- Next: pass. The Next line teases Threshold (Ghost Files Pt 5, 9 Dec) and leaves it unanswered.
+Binge self-check: a person with stakes (yes); each beat causes the next (yes); irony / uncanny (his friend's incense; a hand under the bed; the sergeant saw her too); it ends uneasy ("Would you have cut it?" over the stump, her eyes opening).
+Score: 8.7/10.
+
+SOURCES
+- The account: https://pantip.com/topic/34108064 (posted 27 Aug 2015, tag เรื่องเล่าสยองขวัญ).
+- Nang Tani, the wild banana (kluai tani), villagers' customs around her tree: https://th.wikipedia.org/wiki/นางตานี ; https://www.tnews.co.th/variety/419073
+- Cloth and offerings on spirit trees: carried over from the booked video's sources.
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
