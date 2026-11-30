@@ -1,0 +1,48 @@
+Post Name: The Buddha That Failed to Cast Three Times (FIX)
+Slot: Tue 8 Dec 2026 18:30 (Buffer). Replaces the booked video.
+Series: Thailand's Sacred Mysteries, Part 7
+Length: 52.7 s, 1080x1920, 30 fps. Voice: Daro (Google Gemini TTS), steady, no whisper.
+
+CAPTION
+They poured the gold for this Buddha statue 3 times. It failed 3 times ✨ Then a stranger in white walked in, helped, and the next pour was flawless. When they turned to thank him, he was gone.
+
+3 things to know:
+One: he's at Wat Phra Si Rattana Mahathat (Wat Yai) in Phitsanulok. Cover your shoulders and knees.
+Two: his right hand touches the earth. It means victory over evil.
+Three: Bangkok's Marble Temple has a copy, cast in 1901 from melted cannons.
+
+Which would you visit first, the original or the copy? 👇
+Send this to the friend who's planning a trip up north.
+
+Fact check 🔎 The failed castings and the man in white (believed to be Indra) are legend. The earth-touching pose and the 1901 copy at Wat Benchamabophit, cast from retired brass cannons, are fact. The "gold" was the casting bronze, gilded later.
+
+Thailand's Sacred Mysteries, Part 7
+#BuddhaStatue #Chinnarat #Phitsanulok #ThaiTemple #Thailand
+
+WHAT CHANGED (Track A remake + takeaway standard, 30 Nov)
+- Track A animation (grain, sharp tags drawn after the lens, card shading), the series ribbon "THAILAND'S SACRED MYSTERIES · PART 7" and the booked hook "THEY POURED THE GOLD 3 TIMES. / IT FAILED 3 TIMES." are on frame 1.
+- New Daro voice. The story is done by 22.4 s. From 22.9 s to 40.4 s: "Three things to know" and three numbered cards inside the safe area: "1 · WAT YAI, PHITSANULOK" then "1 · COVER SHOULDERS & KNEES", "2 · HAND TOUCHES THE EARTH" then "2 · VICTORY OVER EVIL" (a close shot on his right hand), "3 · BANGKOK COPY, 1901" then "3 · CAST FROM CANNONS".
+- Next bridge, a cliffhanger (40.7 to 49.5 s): "Next Sacred Mystery: hundreds of hands reaching up from hell, and a temple that won't be finished until 2070." Shown with a white temple and pale hands reaching up.
+- Ending question about the takeaway: "Which would you visit first, the original or the copy?"
+- No burnt-in AI tag. Backing at least 9 dB under the voice.
+
+SPOKEN LINES CHANGED (vs the booked video)
+- Cut: "Often called Thailand's most beautiful Buddha." / "He helped... and the next pour was flawless" became "a stranger in white helped, and the pour was flawless" / "A place nearby is still named after him." / "Here's the twist..." / "Weapons... turned into a Buddha."
+- New: "Three things to know." / "One. He's at Wat Phra Si Rattana Mahathat, in Phitsanulok. Cover your shoulders and knees." / "Two. His right hand touches the earth. It means victory over evil." / "Three. Bangkok's Marble Temple has a copy, cast in nineteen oh one from melted cannons." / The Next line (above).
+- Ending was "So which would you visit first? The original, or the copy?" and is now "Which would you visit first, the original or the copy?" (same question, no ellipsis).
+
+THREE TESTS (self-score)
+- Repeat: pass. "The Chinnarat Buddha's hand touching the earth means victory over evil, and Bangkok's copy was cast from melted cannons in 1901."
+- Use: pass. VISIT (Wat Yai, Phitsanulok), DO (cover shoulders and knees), SPOT (the earth-touching hand).
+- Next: pass. The Next line teases the White Temple (Sacred Mysteries Pt 9, 10 Dec) with its most surprising detail and leaves it unanswered.
+Score: 8.6/10.
+
+SOURCES
+- Location, Wat Yai: https://en.wikipedia.org/wiki/Wat_Phra_Si_Rattana_Mahathat ; https://us.trip.com/moments/detail/phitsanulok-1447069-154960990/
+- Dress code (shoulders and knees covered at Thai temples): https://thailand.sbexcursion.com/en/journal/thailand-temple-etiquette
+- Earth-touching (Maravijaya) posture: https://www.am2026thailand.go.th/explore-bangkok/wat-benchamabophit
+- Copy cast in 1901 from melted, decommissioned brass cannons: https://en.wikipedia.org/wiki/Wat_Benchamabophit
+- Casting legend and the man in white (Indra): Thai legend, LEGEND tags on screen; carried over from the booked video's sources.
+- Next teaser (White Temple: hands from hell, finish around 2070): from the White Temple episode's sources.
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces and of the hand in point 2. Ribbon and hook on frame 1. -14.7 LUFS.
