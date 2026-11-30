@@ -1,0 +1,22 @@
+Post Name: The Monk Who Walked Into Hell (v2, takeaway standard)
+Slot: Wed 2 Dec 2026, 18:30 SGT, Metricool 447085384 (swap the video; caption already set 30 Nov)
+Series: Thailand's Sacred Mysteries, Special
+Made by: TT Media Manager, 30 Nov. Track B, fx shot engine. Voice: Google AI Studio, Daro (30 Nov), pauses trimmed, levelled.
+Art: the 11 gold-mural stills from v1 (Draw Things) + 1 new Flow still (the Erawan shrine and the cracked hotel, for the Next teaser). isAigc on.
+
+What changed vs the booked v1
+- Story cut to 25 s. "Three things to know" with cards: 1 · OLDEST BOOK: 1516 / 2 · READ AT FUNERAL WAKES / 3 · MONKS WERE BANNED.
+- Cliffhanger Next line: "Next Sacred Mystery: a Bangkok hotel kept having accidents, until an astrologer found what they did wrong." (Erawan, Thu 3 Dec)
+- Ending question about the takeaway: "Would you want this story told at your funeral?"
+- New male voice (Daro) replaces Kokoro. No burnt-in AI tag.
+
+THREE TESTS
+- Repeat: "The Phra Malai story was read at Thai funerals until monks were banned from telling it for being too funny."
+- Use: something to see and know: the 1516 folding book; why it was told at wakes.
+- Next: teases Erawan's accidents and the astrologer.
+
+Caption: as booked in Metricool 30 Nov (hook + 3 things to know + Next line).
+Sources: https://en.wikipedia.org/wiki/Phra_Malai (Williams & Ladwig; Brereton 1993 on the 1516 manuscript) · https://graphicarts.princeton.edu/2018/07/18/the-legend-of-phra-malai/ · https://blogs.bl.uk/asian-and-african/2013/09/a-thai-book-of-merit-phra-malais-journeys-to-heaven-and-hell.html
+
+QA: passed (contact sheet checked) — 53.3 s, -14.4 LUFS, safe area clear, cards and Next teaser readable, no AI tag on frames.
+Score: 8.8/10
