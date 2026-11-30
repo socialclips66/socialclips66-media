@@ -7,7 +7,7 @@ Gaston 30 Nov 12:56: drop the stretching-arm animation (looked weird). The arm i
 Storyline (approved by Gaston 12:54): dramatic-irony hook (the whole village knew, except him); the lime; the implied arm; he runs; three things to know (the shrine at Wat Mahabut, dresses and toys for her baby, young men pray to escape the draft); the 1899 twist (a newspaper claimed her son faked the ghost); a lingering ending ("The dresses are still hanging there tonight. Would you go alone?"); Next: Nang Ta-khian.
 
 Caption:
-He slept next to her for weeks. The whole village knew she was dead. Except him 👻 This is the part of Mae Nak's story nobody tells you. Would you visit her shrine alone at night? 👇
+He slept next to her for weeks. The whole village knew she was dead. Except him 👻 This is the part of Mae Nak's story nobody tells you. Did you spot her at 0:03? 👀 Would you visit her shrine alone at night? 👇
 
 3 things to know:
 One: her shrine is real, at Wat Mahabut in Bangkok.
@@ -23,4 +23,8 @@ Thai Ghost Files, Part 8
 
 Sources: https://en.wikipedia.org/wiki/Mae_Nak_Phra_Khanong (shrine practices; Anek Nawikamul / 1899 K.S.R. Kulap article) · https://www.matichon.co.th/weekly/column/article_400913 (the story as remembered folk tale) · https://www.silpa-mag.com/culture/article_34905 (the son's-trick theory)
 QA: passed (contact sheet checked). Safe area clear; the cards and the NEXT card are readable; captions are clear of faces. The first hand shot's fingertips sit under the caption line for about 2 s, and the hand is fully visible on the two "longer" shots. -14.4 LUFS.
-Score: 8.8/10
+Enhance pass (13:30, Gaston "any way to enhance it further?"):
+- Captions lifted to y 760 over the hand shots, so the hand is fully visible.
+- Foley: cicadas that cut dead 0.3 s before "Her arm", canal water lapping, the lime knocking and rolling across the boards, a floor creak, and a lamp puff with the music dropping out until "He ran".
+- Rewatch bait: the figure on the far bank at 0:03, hinted in the caption.
+Score: 9.0/10
