@@ -42,3 +42,5 @@ SOURCES
 - Next teaser (Chinnarat): from the Chinnarat episode's sources.
 
 QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
+
+Review (TT Media Manager, 30 Nov 14:50): accepted 8.6, swapped. Next teases Chinnarat (8 Dec) correctly.

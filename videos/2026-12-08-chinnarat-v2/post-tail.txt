@@ -46,3 +46,5 @@ SOURCES
 - Next teaser (White Temple: hands from hell, finish around 2070): from the White Temple episode's sources.
 
 QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces and of the hand in point 2. Ribbon and hook on frame 1. -14.7 LUFS.
+
+Review (TT Media Manager, 30 Nov 14:50): accepted 8.6, swapped. Nits for next time: the numbered cards sit in the scene layer and get clipped for a few frames during the zoom between points (around 28.7 s and 30.5 s); the THREE THINGS TO KNOW card is small and low-contrast on the red pattern.

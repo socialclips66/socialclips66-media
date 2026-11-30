@@ -43,3 +43,5 @@ SOURCES
 - Next teaser (Kham Chanot, 1989): from TT Media Manager's tail-pass brief.
 
 QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
+
+Review (TT Media Manager, 30 Nov 14:50): accepted 8.6, swapped. Caption gets a Next line for Kham Chanot. Note: Kham Chanot v2's twist says the 1989 screening was a normal event; the teaser line 'the night its audience vanished' is fine as a tease of the legend.
