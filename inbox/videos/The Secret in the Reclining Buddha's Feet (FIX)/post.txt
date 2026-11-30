@@ -1,0 +1,44 @@
+Post Name: The Secret in the Reclining Buddha's Feet (FIX)
+Slot: Sat 5 Dec 2026 18:30 (Buffer). Replaces the booked video.
+Series: Thailand's Sacred Mysteries, Part 6
+Length: 53.3 s, 1080x1920, 30 fps. Voice: Daro (Google Gemini TTS), one take, steady, no whisper.
+
+CAPTION
+This giant Buddha statue in Bangkok hides 108 secrets in its feet 🦶✨ Wat Pho's 46-metre Reclining Buddha has soles of black lacquer and mother-of-pearl: 108 panels, with a lotus, a white elephant, a tiger, and a wheel in the centre. Why 108? In Thai tradition it's a sum: 56 virtues of the Buddha, 38 of his teaching, 14 of the monks.
+
+2 things to know:
+One: Wat Pho is right next to the Grand Palace. Visit both in one morning.
+Two: 108 bronze bowls line the hall. Drop a coin in each to make merit.
+
+Could you fill all 108 bowls? 👇
+Send this to the friend who's going to Bangkok next.
+
+Fact check 🔎 Wat Pho's Reclining Buddha is 46 m long and 15 m high, and its mother-of-pearl soles hold 108 panels with a wheel at the centre of each foot. The 56 + 38 + 14 sum is a Thai Buddhist tradition, shown as BELIEF in the video. The 108 bronze bowls are real; visitors drop coins in them to make merit.
+
+Thailand's Sacred Mysteries, Part 6
+#BuddhaStatue #WatPho #RecliningBuddha #Bangkok #Thailand
+
+WHAT CHANGED (tail pass, 30 Nov brief videos/briefs/2026-11-30-takeaway-tail-pass.md)
+- The story is kept and cut a little: "Past the golden body, to the soles", "Signs said to mark a true Buddha", "Here's the twist" and "The Triple Gem, on a pair of feet" went. It now ends at 31 s on the 56 + 38 + 14 sum.
+- New: "Two things to know" plus two numbered cards inside the safe area: "1 · NEXT TO THE GRAND PALACE" then "1 · VISIT BOTH IN ONE MORNING" (the hall wide), "2 · 108 BRONZE BOWLS" then "2 · A COIN IN EACH" (a new card: a row of bowls and a hand dropping a coin).
+- Next bridge, a cliffhanger (43.7 to 50.7 s): "Next Sacred Mystery: a statue that failed to cast three times, until a stranger in white walked in." Shown on a new card: a cracked mould glowing from inside, with a figure in white watching, back turned.
+- Ending question about the takeaway: "Could you fill all 108 bowls?" (no yes/no stamps).
+- The whole script re-voiced in one Daro take, re-timed, re-rendered and re-cued. Backing at least 10 dB under the voice. No burnt-in AI tag.
+
+SPOKEN LINES CHANGED
+- Old script: "This giant Buddha statue in Bangkok hides one hundred and eight secrets, in its feet. / It's the Reclining Buddha of Wat Poh. Forty six metres of gold. / Past the golden body, to the soles. / Black lacquer, inlaid with mother of pearl. One hundred and eight panels. / A lotus. A white elephant. A tiger. And in the centre, a wheel. / Signs said to mark a true Buddha. / But why one hundred and eight? / Here's the twist. In Thai tradition, it's a sum. Fifty six virtues of the Buddha. Thirty eight of his teaching. Fourteen of the monks. / Add them up, one hundred and eight. The Triple Gem, on a pair of feet. / So, could you count all one hundred and eight? Yes or no?"
+- New script: "This giant Buddha statue in Bangkok hides 108 secrets, in its feet. / It's the Reclining Buddha of Wat Pho. 46 metres of gold. / On its soles, black lacquer and mother of pearl. 108 panels. / A lotus. A white elephant. A tiger. And in the centre, a wheel. / But why 108? In Thai tradition, it's a sum. 56 virtues of the Buddha. 38 of his teaching. 14 of the monks. / Two things to know. / One. Wat Pho is right next to the Grand Palace. Visit both in one morning. / Two. Along the hall stand 108 bronze bowls. Drop a coin in each, to make merit. / Next Sacred Mystery: a statue that failed to cast three times, until a stranger in white walked in. / Could you fill all 108 bowls?"
+
+THREE TESTS (self-score)
+- Repeat: pass. "Wat Pho's Reclining Buddha has 108 panels on its feet, and there are 108 bronze bowls you drop coins into for merit."
+- Use: pass. VISIT (Wat Pho next to the Grand Palace, both in one morning), DO (a coin in each of the 108 bowls).
+- Next: pass. The Next line teases Chinnarat (Sacred Mysteries Pt 7, 8 Dec) with the brief's hook and leaves it unanswered.
+Score: 8.6/10.
+
+SOURCES
+- 46 m long, 15 m high, 108 mother-of-pearl panels, the 56 + 38 + 14 tradition: carried over from the booked video's fact check.
+- Wat Pho 700 m south of the Grand Palace; 108 bronze bowls along the hall: https://www.emerald-buddha.com/reclining-buddha
+- Coins in the 108 bowls to make merit: https://www.atlasobscura.com/places/wat-pho-reclining-buddha ; https://us.trip.com/moments/theme/poi-the-reclining-buddha-150107229-temple-900208/
+- Next teaser (Chinnarat): from the Chinnarat episode's sources.
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
