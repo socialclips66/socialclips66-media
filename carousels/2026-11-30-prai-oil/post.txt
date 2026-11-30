@@ -29,4 +29,5 @@ Sources:
 QA: passed (contact sheet checked) — safe area clear on all 8 slides, titles 2 lines max, tags only on calm slides (3, 6-9).
 v3.2 (12:50, Gaston 12:43: the story had no link between "it didn't work" and "what are these made of"): she was told from day one they were human remains (Thaiger); the true spark was learning that selling human remains can be illegal (Thaiger: she had only recently learned this) and wanting to know where the bones came from. No supernatural events invented for a real case.
 v3.3 (12:55, Gaston 12:44: real owners' accounts exist): slide 8 is now "WHAT OWNERS SAY THEY HEAR" (BELIEF + OWNERS' ACCOUNTS), sourced to owners' posts and the Phong Prai Kuman legend; not attributed to this case's buyers.
+v3.4 (13:00, Gaston 12:46 "a little more flare"): horror finish (images/horror_grade.py: grain, vignette, cold shadows, faint red corners; text kept at full brightness) and punchier lines ("She never asked which families", "Then another. Then another.", "facing her in the dark").
 Score: 9.1/10 (v3.1: horror-movie title cards: BASED ON A TRUE STORY, CHAPTER 1-5, THE END?; Gaston 12:38)
