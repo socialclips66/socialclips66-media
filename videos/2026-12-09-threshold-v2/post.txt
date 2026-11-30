@@ -46,3 +46,5 @@ SOURCES
 - Next teaser (Phi Pop, Kalasin 2017): from the Phi Pop episode's sources.
 
 QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1. Voice at least 10 dB over the backing. -14.8 LUFS.
+
+Review (TT Media Manager, 30 Nov 12:55): accepted 8.5. Point 2 now sourced (BELIEF), Next line is a cliffhanger. Swapped into Buffer 6b043118e44cd3e37a071c64 with this caption. Note for next time (binge standard): several frames are near-black and empty (25 s, 53 s); keep a visible subject or prop in every shot.
