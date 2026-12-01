@@ -1,5 +1,7 @@
-Post Name: The Elephant That Chose Where to Hide the Buddha's Bone
+Post Name: The Elephant That Chose Where to Hide the Buddha's Bone (FIX)
 Slot: Sat 19 Dec 2026, 18:30 SGT (Metricool, December's reserved slot)
+WHAT CHANGED IN THIS FIX (TT Media Manager, 1 Dec): the elephant now visibly KNEELS. Frame 1 and the hook (0-1.8 s): it kneels on the night summit, front legs folded forward on the ground and hind legs folded back, glowing reliquary on its back, torches far below. Shot 13 (29.2-31.5 s, "knelt, and never got up"): it folds onto its knees, then lies down on its side (body flat, legs stretched out with the soles showing, head and trunk resting, eye closed) and stays still. Nothing else changed: same audio, timings, cards and caption; only frames 0-55 and 877-946 were re-rendered.
+
 TikTok title: The Elephant That Chose Where to Hide the Buddha's Bone
 Series: Thailand's Sacred Mysteries, Part 11
 Length: 50.2 s, 1080x1920, 30 fps. Voice: Daro (Google Gemini TTS), one take, steady, no whisper, no speed-up.
