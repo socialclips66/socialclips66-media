@@ -1,0 +1,56 @@
+Post Name: The Elephant That Chose Where to Hide the Buddha's Bone (FIX)
+Slot: Sat 19 Dec 2026, 18:30 SGT (Metricool, December's reserved slot)
+WHAT CHANGED IN THIS FIX (TT Media Manager, 1 Dec): the elephant now visibly KNEELS. Frame 1 and the hook (0-1.8 s): it kneels on the night summit, front legs folded forward on the ground and hind legs folded back, glowing reliquary on its back, torches far below. Shot 13 (29.2-31.5 s, "knelt, and never got up"): it folds onto its knees, then lies down on its side (body flat, legs stretched out with the soles showing, head and trunk resting, eye closed) and stays still. Nothing else changed: same audio, timings, cards and caption; only frames 0-55 and 877-946 were re-rendered.
+
+TikTok title: The Elephant That Chose Where to Hide the Buddha's Bone
+Series: Thailand's Sacred Mysteries, Part 11
+Length: 50.2 s, 1080x1920, 30 fps. Voice: Daro (Google Gemini TTS), one take, steady, no whisper, no speed-up.
+Story type: LEGEND (binge standard). Pill on the dream shot: "LEGEND · A Thai legend: how Doi Suthep began".
+Brief: videos/briefs/2026-12-01-sacred-mysteries-pt11-doi-suthep.md (TT Media Manager, storyline approved by Gaston 1 Dec 11:40). Built as written: same script wording, same 19 shots in the same order.
+
+CAPTION
+An elephant chose where to hide the Buddha's bone… then lay down and died 🐘 One king called the relic fake and lost it forever. The mountain it climbed already had its name. Would you have believed the bone? 👇
+Send this to someone going to Chiang Mai.
+
+Fact check 🔎 LEGEND: the relic's powers, its split and the white elephant (temple founding legend, about 1368–1383). FACT: 309 steps or a tram up to Wat Phra That Doi Suthep, the white elephant shrine, walking the chedi clockwise three times with a lotus and candle, shoulders covered and shoes off.
+
+Thailand's Sacred Mysteries, Part 11
+#chiangmai #doisuthep #thailand #thaitemple #buddhism
+
+(Caption used exactly as in the brief, so it has no separate "3 things to know" block; the three points are in the video and the Fact check line.)
+
+WHAT'S ON SCREEN (the brief's shots, in order)
+1. Frame 1, 0.0 s: night summit, the white elephant kneeling with the glowing reliquary on its back, the king's torches far below. Hook "AN ELEPHANT CHOSE / WHERE TO HIDE / THE BUDDHA'S BONE" + ribbon "THAILAND'S SACRED MYSTERIES · PART 11". Voice from 0.0 s.
+2. The Naga stair into the mist, tiny climbers, slow push up; "309 STEPS" counts up.
+3. The monk asleep under a tree, the dream glow with the relic above him.
+4. Hands digging; the bone glowing in the soil (LEGEND pill).
+5. It flickers, vanishes and reappears to one side; the hands recoil.
+6. Sukhothai throne hall: the king leans in; close on the dull bone on its tray ("Not a flicker").
+7. The king turns away and waves the monk off ("FAKE" stamp); the monk walks out with the bone.
+8. King Kue Na's hall: the bone glows and splits in two (LEGEND pill).
+9. One half on the city temple's altar; the king lifts the other toward the waiting white elephant.
+10. Dusk: the elephant walks alone into the jungle, the king's men behind it with torches.
+11. The climb: its silhouette on the ridge against the moon.
+12. Summit: trunk up, three trumpets ("1", "2", "3").
+13. It kneels, lies down and stays still; music cuts to wind.
+14. "THREE THINGS TO KNOW" (dark red plate, cream text).
+15. "1 · THE NAGA STEPS" over the Naga stair (FACT: 309 steps up, or take the tram).
+16. "2 · WHITE ELEPHANT SHRINE" over the white elephant statue (FACT).
+17. "3 · CLOCKWISE, 3 TIMES": pilgrims with lotus and candle circle the golden chedi, arrows show the direction (FACT); then "3 · RELIC SEALED INSIDE" as the chedi's bell glows.
+18. Dawn on the mountain, "SUGAR ELEPHANT / MOUNTAIN" over the ridge (LEGEND).
+19. The golden chedi glowing at night, the elephant's faint outline in the clouds; "FOLLOW FOR PART 12" + "WOULD YOU HAVE / BELIEVED THE BONE?".
+Kings wear period crowns and robes only; no current King, no portraits, no banknotes. No burnt-in AI tag. Title and number cards are dark plates with light text (high contrast) and stay whole through every camera move.
+
+THREE TESTS (self-score)
+- Repeat: pass. "A king called the Buddha's bone fake; the next king let a white elephant carry half of it up Doi Suthep, and where it died they built the temple."
+- Use: pass. At Doi Suthep: climb the 309 Naga steps (or take the tram), find the white elephant shrine, walk the chedi three times clockwise with a lotus and candle.
+- Next: pass. "Follow for Part 12" + an uneasy question about the legend.
+Binge self-check: a person and a choice (the Sukhothai king rejects it; King Kue Na lets the elephant decide), a cost (one king lost the relic forever), a consequence (the temple stands where the elephant fell), a twist in the last third (the mountain already had the name).
+Score: 8.6/10.
+
+SOURCES
+- Wikipedia, "Wat Phra That Doi Suthep": the Sumanathera dream; the relic said to glow, vanish, move and replicate; King Lue Thai doubted it; King Kue Na; the split, with the smaller half at Wat Suan Dok; the white elephant climbed, trumpeted three times and died; the mountain then called Doi Aoy Chang ("Sugar Elephant Mountain"); founded 1383; 309 steps or a tram; dress code and shoes off; the relic in the chedi's rounded part. https://en.wikipedia.org/wiki/Wat_Phra_That_Doi_Suthep
+- Thailand Guide (UK): pilgrims walk three times clockwise with lotus buds, incense and candles. https://thailandguide.co.uk/attractions/chiang-mai/doi-suthep-temple/
+- Ada House Chiang Mai (version where the elephant also turned three times and knelt): https://adahouse-cnx.com/en/blog/doi-suthep-white-elephant-legend
+
+QA: passed (contact sheet checked). Safe lines drawn (y190, y1520, x920 between y840 and y1600). Captions clear of faces. Ribbon and hook on frame 1.
