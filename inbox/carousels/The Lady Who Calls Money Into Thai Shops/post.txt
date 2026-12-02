@@ -1,0 +1,32 @@
+STATUS: Ready to schedule (swap into the existing slot)
+Type: carousel (8 slides, 1080x1920)
+Series: Thailand's Sacred Mysteries (carousel, no part number)
+Title: The Lady Who Calls Money Into Thai Shops
+Slot: Sat 6 Dec 2026, 21:00 SGT (replaces "5 Famous Buddha Statues"; reuse that Metricool post)
+Brief: studio images/briefs/2026-12-03-ttp-two-swaps.md (carousel 1)
+
+CAPTION:
+Every Thai shop has her, and most visitors walk right past 👀 She's Nang Kwak, the lady whose raised hand calls customers in. Where she sits, what she's given every morning, and why the waving cat is taking her place. Her or the cat? One word 👇
+Send this to a friend who runs a shop 🛍️
+
+Fact check 🔎 FACT: Nang Kwak ("the beckoning lady") is kept in Thai shops, usually near the cashier or on the counter, with daily offerings such as water, rice, flowers, garlands and incense. FACT: many newer shops display the Japanese maneki-neko instead. LEGEND: Supawadee the merchant's daughter; the defender of a king in the Ramakien. BELIEF: that she draws customers and trade. AI-generated images.
+
+Thailand's Sacred Mysteries
+#nangkwak #thaiculture #thaibeliefs #thaishop #thailand
+
+Booking: isAigc true (AI-generated images).
+
+SOURCES:
+- https://en.wikipedia.org/wiki/Nang_Kwak
+- https://www.spurlock.illinois.edu/blog/p/featured-object-nang/88
+- https://thailex.info/THAILEX/THAILEXENG/LEXICON/nang%20kwak%20(นางกวัก).htm
+- https://www.pattayaunlimited.com/nang-kwak-thailands-beckoning-lady/
+- https://www.thaizer.com/mae-nang-kwak-the-little-lady-who-is-good-for-business/ (re-checked 3 Dec: offerings "each morning before opening", "high maintenance", maneki-neko "has replaced her amongst a new generation")
+- https://thethaiger.com/guides/best-of/lifestyle/lucky-cat-thailand-maneki-neko-meaning
+
+ART: Google Flow (Nano Banana), 8 images, archived in studio images/art/nang-kwak/. No banknotes or coins, no writing, no portraits on walls, people only from behind or as hands; the figurines' faces are statues.
+Spec: studio images/carousel_specs/2026-12-06-nang-kwak-bold.py (bold_carousel.py, text_top, Montserrat).
+
+Score: 8.8/10 (cover hook 9, readability 9, art 9, facts and labels 9, ending 8.5, rules 9)
+QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 slides; checked at 150 px.
+Made by: TTP (cloud), 3 Dec 2026.

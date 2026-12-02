@@ -1,0 +1,34 @@
+STATUS: Ready to schedule (swap into the existing slot)
+Type: carousel (8 slides, 1080x1920)
+Series: Thailand's Sacred Mysteries (carousel, no part number)
+Title: Never Wear These Amulets Together
+Slot: Tue 16 Dec 2026, 21:00 SGT (replaces "5 Places Where the Naga Lives"; reuse that Metricool post)
+Brief: studio images/briefs/2026-12-03-ttp-two-swaps.md (carousel 2)
+
+CAPTION:
+Never wear these together 📿 Most foreigners get rule 1 wrong. Two necklaces, the 7-amulet chain, what a snapped chain means, and where an old amulet must go (never the bin). How many are on yours? Comment the number 👇
+Send this to a friend who wears an amulet 🙏
+
+Fact check 🔎 FACT (as told by Thai amulet master Taan Tha Prachan to Khaosod English): older Thais keep Buddhist amulets and Hindu or other charms on separate necklaces. FACT: amulets are worn above the waist and are usually taken off to bathe. BELIEF: whether several Buddha amulets "clash" (Thairath says they don't); ranking the most revered in the centre; a snapped chain as a warning. HOW TO: old or broken amulets go back to a temple or to the base of a large Bodhi tree in the temple grounds. AI-generated images.
+
+Thailand's Sacred Mysteries
+#thaiamulet #amulet #thaibuddhism #thaiculture #thailand
+
+Booking: isAigc true (AI-generated images).
+
+SOURCES:
+- https://www.khaosodenglish.com/life/2014/10/01/1412144690/ (re-checked 3 Dec: "Older people will separate Buddhist amulets from other types of charms in a different necklace")
+- https://en.thairath.co.th/lifestyle/amulet/2944066
+- https://thaiamuletstore.com/thailand-amulets
+- https://en.thairath.co.th/lifestyle/life/2941217
+- https://www.thailand-property.com/blog/?p=699
+- https://en.thairath.co.th/lifestyle/amulet/2944065
+- https://en.thairath.co.th/lifestyle/amulet/2950372
+- https://en.thairath.co.th/lifestyle/amulet/2939910 (re-checked 3 Dec: temple, or the base of a large Bodhi tree inside a temple)
+
+ART: Google Flow (Nano Banana), 8 images, archived in studio images/art/amulet-together/. No banknotes or coins, no royal images, people only from behind or as hands.
+Spec: studio images/carousel_specs/2026-12-16-amulet-together-bold.py (bold_carousel.py, text_top, Montserrat).
+
+Score: 8.9/10 (cover hook 9, readability 9, art 9, facts and labels 9, ending 8.5, rules 9)
+QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 slides; checked at 150 px.
+Made by: TTP (cloud), 3 Dec 2026.
