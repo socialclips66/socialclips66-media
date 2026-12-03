@@ -1,0 +1,35 @@
+STATUS: Ready to schedule
+Type: carousel (8 slides, 1080x1920)
+Series: Thailand's Sacred Mysteries (carousel, no part number)
+Title: Thais Ask Ghosts for Lottery Numbers
+Slot: a 10:00 slot 6-9 Dec (SSM books); best before a draw, so 6-9 Dec works ("Save this before the 16th").
+Brief: studio images/briefs/2026-12-04-ttp-two-money-carousels.md (carousel A)
+
+CAPTION:
+Thais ask ghosts for lottery numbers 👀 Twice a month, people rub powder on old trees and read the numbers in the bark. But if she gives you a winner, there's one rule you can't break. Would you ask her? One word 👇
+Send this to the friend who buys a ticket every draw.
+
+Fact check 🔎 FACT: Thailand's government lottery is drawn on the 1st and 16th; villagers rubbed powder on takhian trunks in Prachinburi in 2017 and read numbers (Khaosod English), and in Dec 2024 Prachinburi villagers made offerings to twin takhian trees credited with earlier wins (The Thaiger); a 2014 winner gave 10,000 jasmine garlands (Tricycle). BELIEF: that Nang Ta-khian lives in takhian trees and that the numbers work. HOW TO: the vow (kae bon) is only repaid if the wish comes true. AI-generated images.
+
+Thailand's Sacred Mysteries
+#thailottery #nangtakhian #thaibeliefs #thaighost #thailand
+
+CHANGES FROM THE BRIEF (sourcing rule):
+- Brief slide 7 ("elders say the spirit follows you home") had no source: cut. Slide 7 is now "The price of a win" (10,000 garlands, Tricycle).
+- Slide 6 states the sourced vow rule (Tricycle: pay only if it comes true, and give exactly what you promised).
+
+SOURCES:
+- https://en.wikipedia.org/wiki/Thai_lottery (drawn on the 1st and 16th)
+- https://www.bangkokpost.com/thailand/special-reports/3105489/when-superstition-meets-the-lottery-thai-traditions-of-prediction (rubbing bark with talcum powder until a number appears)
+- https://www.khaosodenglish.com/news/2017/02/16/spirit-tree-trunks-inspire-lottery-numbers-possess-woman-photos/ (Nang Ta-khian; 145, 500, 572, 79)
+- https://thethaiger.com/news/national/villagers-hope-for-lottery-luck-from-century-old-takian-trees (15 Dec 2024: twin century-old takhian trees, Prachinburi, earlier wins, Thai garments, three-coloured fabric, red drinks)
+- https://tricycle.org/article/thai-wish-making/ (kae bon: repay only if the wish comes true; 2014 winner's 10,000 garlands)
+- https://www.scmp.com/lifestyle/article/2174719/lottery-fever-thai-temples-public-worship-tree-trunks-and-scour-them-lucky (Nang Ta-khian in every takhian tree)
+
+ART: Google Flow (Nano Banana), 8 images, archived in studio images/art/lottery-ghost/. No banknotes, lottery tickets, coins, royal images or portraits; people only as hands or from behind (no faces).
+Spec: studio images/carousel_specs/2026-12-06-lottery-ghost-bold.py (bold_carousel.py, text_top, Montserrat).
+Booking: isAigc true (AI-generated images).
+
+Score: 8.8 (cover hook 9, readability 9, art 9, facts and labels 9, ending 8.5, rules 9)/10
+QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 slides; covers checked at thumbnail size.
+Made by: TTP (cloud), 4 Dec 2026.

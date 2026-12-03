@@ -1,0 +1,34 @@
+STATUS: Ready to schedule
+Type: carousel (8 slides, 1080x1920)
+Series: Thailand's Sacred Mysteries (carousel, no part number)
+Title: The Scroll Thai Men Wear Under Their Shirts
+Slot: a 10:00 slot 6-9 Dec (SSM books).
+Brief: studio images/briefs/2026-12-04-ttp-two-money-carousels.md (carousel B)
+
+CAPTION:
+The scroll some Thai men wear under their shirts 📿 It's called a takrut: a thin metal sheet a monk inscribes, rolls up and threads on a cord. Here are the rules, and why some are worn on the waist. Would you wear one? Yes or no 👇
+Send this to a friend who wears an amulet.
+
+Fact check 🔎 FACT: a takrut is a sheet of metal (or leaf, paper, bamboo) inscribed with sacred script and rolled into a tube; it is worn on a cord at the chest or around the waist, and monks often wear them under their robes. FACT: takrut are commonly worn on the same chain as Buddha amulets. BELIEF: that inscribing while chanting and consecration empower it; neck for authority, waist for protection. HOW TO: like amulets, take it off to bathe and keep it high and clean. AI-generated images.
+
+Thailand's Sacred Mysteries
+#takrut #thaiamulet #thaibuddhism #thaiculture #thailand
+
+CHANGES FROM THE BRIEF (sourcing rule):
+- "Rule 4 is the one people break" had no source: cover sub is now "Some wear it on the waist. Here's why." and the caption says "why some are worn on the waist".
+- Rule 2 does not contradict "Never Wear These Amulets Together" (16 Dec): that post separates Buddhist amulets from Hindu/other charms; takrut beside Buddha amulets is sourced as fine.
+
+SOURCES:
+- https://en.wikipedia.org/wiki/Takrut (protective amulet; worn at chest or waist)
+- https://www.realthaiamuletscenter.com/content/7566/takrut-the-sacred-incantation-scroll (metal, leaf, paper, bamboo; waist cord for protection, neck for authority; often accompanies amulets on neck chains; "no known restriction" with amulets)
+- https://www.meritmessenger.com/en/articles/thai-takrut-scrolls-ancient-protection-guide (monk chants while inscribing; rolled, sealed, consecrated; threaded beside pendant amulets; remove before bathing, store elevated)
+- https://thaitattooyant.com/thai-amulets-and-takruts/ (neck or waist; monks often wear them under their robes)
+- https://www.amuletcity.com/faq (takrut with a Buddha image worn above the waist)
+
+ART: Google Flow (Nano Banana), 8 images, archived in studio images/art/takrut/. No banknotes, lottery tickets, coins, royal images or portraits; people only as hands or from behind (no faces).
+Spec: studio images/carousel_specs/2026-12-07-takrut-rules-bold.py (bold_carousel.py, text_top, Montserrat).
+Booking: isAigc true (AI-generated images).
+
+Score: 8.6 (cover hook 8.5, readability 9, art 9, facts and labels 8.5, ending 8.5, rules 9)/10
+QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 slides; covers checked at thumbnail size.
+Made by: TTP (cloud), 4 Dec 2026.
