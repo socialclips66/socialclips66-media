@@ -4,13 +4,6 @@ Title: Real or Fake? Part 1: The Certificate
 Booking: isAigc true, 8 Dec 21:00
 Instagram: day after TikTok (object/money/rule carousel)
 
-LAYOUT NOTE FOR SMM (decide before booking): storyline v4 has 9 slides, but its slides 2 and 7 do not fit one 9:16 slide at the
-50 px body minimum (text would end at y 1425 and 1544; the limit is 1220 with art, 1520 with none). Each is split in two with the
-same words: 02 = card + CHAPTER 1 + the want and the Facebook post; 03 = rule line + "He sent the money."; 08 = checks 1-2;
-09 = checks 3-4 + "Plus". So 11 TikTok slides, THE END? on 10, Part 2 hook on 11. Instagram takes 10 at most: slide 11 (Part 2
-hook) is left off IG and goes in the IG caption. IG slides use shortened copy (ig_body / ig_sub in the spec) to keep text <= 470 px.
-On-screen: "👇" after "Would you have paid?" is drawn as "↓" (Montserrat has no emoji); the caption keeps 👇.
-
 === TikTok caption (storyline v4; Reviewer fix 7 Dec: "The amulet was fake. So was the paper.") ===
 He paid tens of thousands for an amulet with a "certified" paper. The amulet was fake. So was the paper. A or B, which one would you have bought? 👇
 Save this before you buy your next amulet 📌
