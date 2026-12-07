@@ -5,7 +5,7 @@ Title: She Paid 100 Baht to Free a Bird
 Brief: studio videos/briefs/2026-12-07-storyline-merit-birds.md (v6 + SMM's 7 Dec fixes to beats 10-11: "ONE year" / "a year", because the study's figure is an annual estimate, not a 13-month total)
 
 CAPTION:
-She paid 100 baht to free a bird. Then the cages filled again.
+She paid 100 baht to free a bird. Then the cages refilled.
 Nok wanted quick merit before her exam. Watch what the seller does after dark, and what Grandma tells her.
 Rice or birds? One word 👇
 Save this for your next temple visit, or send it to a friend who has freed a bird 🕊️
@@ -15,6 +15,8 @@ Fact check 🔎 BELIEF: Thai Buddhists make merit (tham bun) three ways: giving,
 
 Thailand's Sacred Mysteries, Part 16
 #thaiculture #makingmerit #thaibuddhism #thailand #birds
+
+Booking: isAigc false (code-drawn pixel art, no AI imagery)
 
 ON SCREEN (exact words, brief v6 + approved fixes): hook "SHE PAID 100 BAHT / TO FREE A BIRD"; ribbon "THAILAND'S SACRED MYSTERIES · PART 16"; name tags Nok / Grandma / Bird Seller; MERIT bar; 10 bubbles as in the beat table; rewind card "1 HOUR EARLIER · QUEST: Merit before the exam" + "A THAI BELIEF"; quest-hint card "3 ways to make merit: 1 Give 2 Keep precepts 3 Meditate" + BELIEF; shop window "Bird Seller" + item "Caged Bird x2 (100 baht)"; system message "Bird Seller restocked: Caged Bird x50"; guess "Birds sold like this in ONE city, ONE year? Guess" + pixel down-arrow (stands in for 👇); FACT card "One study, Phnom Penh, Cambodia: about 688,675 birds a year" (number counts up, lands with a thud); "+100 MERIT" (gold, coin) and "+MERIT" at dawn (white, no number, no coin); last card "Rice or birds?" + pixel down-arrow, then 0.8 s of picture.
 TIMING: every bubble 1 s + 0.3 s/word, min 2.5 s, one at a time (checked by tl.py check()); frame 1 held 4.0 s, rewind card 3.4 s, FACT card 4.5 s; guess card 37.4 s (67%).
@@ -28,6 +30,7 @@ SOURCES:
 - Dropped: the Bangkok Post Erawan Shrine photo (its page now redirects and shows no date).
 
 CHECKS: frame 1 = Nok holding the open cage, bird escaping, "+100 MERIT", hook, ribbon (logo top y 192, ribbon y 194-248, left of the MERIT bar at x 620); safe area tested on the UI layer of all 1671 frames (nothing above y 190, below y 1520, or right of x 920 between y 840-1600: 0 violations); contact sheet with safe lines (studio videos/shorts/merit-birds-pixel/out/contact_sheet.jpg, not committed: out/ is ignored); sound-off pass: all 10 bubbles and 5 cards readable for their full time; faces checked at full size (pixel sprites, no warping); ffprobe 1080x1920, 30/1, 55.700 s; longest static span 0.63 s; brief UI boxes measured: hook y 341-557, cards and windows inside x 140-900, y 410-970. Sound checked by measurement only (levels per section, silence 27.4-28.9 s); not listened to.
+Reviewer FIX pass (7 Dec, FAIL 8.7 on craft): headline 'refilled'; Grandma calm and serious in beats 9b and 12 (smile, no laugh, in 9a); dawn Nok with half-closed eyes, dark grey-purple bags, a small yawn and a yawn puff (no red, no blush); Nok removed from the 31.8-34.3 s close shot (no edge cut); frame 1 tighter (bigger Nok, cage and bird) with flowers on the grass; restock sack redrawn (bulge, tie, bird peeking). Timing, words and audio unchanged.
 Score: 8.9/10 (hook/frame 1 9, story clarity 9, game layer 9, art 8.5, sound 8.5, rules/facts 9.5)
 Note: the brief has no "Next" line or "3 things" caption block; built as briefed (SMM to decide).
 QA: passed (contact sheet checked)
