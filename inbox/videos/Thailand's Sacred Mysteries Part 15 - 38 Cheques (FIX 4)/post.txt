@@ -1,4 +1,4 @@
-564 real amulets went out. 38 cheques came back.
+564 real amulets went out. 38 cheques came in.
 Would you have taken the cheques?
 Send this to someone who still accepts cheques.
 
@@ -13,3 +13,4 @@ Full episode: Thai Money Mysteries #2 "49 of 50" (YouTube, https://youtu.be/ygMY
 Slot: TikTok 16 Dec 10:00 SGT, after Real or Fake Part 2 (12 Dec); YouTube Short after TikTok (ops/calendar.py)
 AI label: on (isAigc: true)
 QA: passed (contact sheet checked)
+Reviewer: PASS 8.9 (7 Dec, FIX 4; caption "came in" fix by SMM). Booked Buffer TikTok 16 Dec 10:00.
