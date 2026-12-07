@@ -1,0 +1,27 @@
+Type: carousel (11 slides)
+Series: Thai Ghost Files (carousel, no part number)
+Title: 3 People Took a Piece of a Thai Temple. All 3 Sent It Back.
+Slot: Fri 18 Dec 2026 21:00 SGT (Buffer). AI label on (isAigc / Buffer "AI-Generated").
+
+Caption:
+3 people took a piece of a Thai temple home. All 3 mailed it back 📦 One wrote "something supernatural has been occurring." One fell sick. One begged: "return them to the owner." Who do you think the owner is? 👇
+Send this to the friend who collects rocks on holiday.
+
+Fact check 🔎 FACT: AFP, Dec 2003 (glass tile mailed back to Wat Phra Kaew with a letter); Khaosod and Thai PBS, Feb 2018 (3 brick pieces from Wat Mahathat, Ayutthaya, mailed from England); Bangkok Post via SCMP, Apr 2018 (brick returned to Ayutthaya Historical Park with offerings). AS TOLD BY: collectors' own posts on Pantip. BELIEF: that spirits want them back. AI-generated scenes.
+
+Thai Ghost Files
+
+#ThaiGhost #Ayutthaya #ThaiTemple #TrueStory #Thailand
+
+Sources:
+- Al Jazeera (AFP), "Temple shard returned after 'bad luck'", 2 Dec 2003: https://www.aljazeera.com/news/2003/12/2/temple-shard-returned-after-bad-luck
+- Khaosod, 3 Feb 2018: https://www.khaosod.co.th/around-thailand/news_737013
+- Thai PBS: https://www.thaipbs.or.th/news/content/269935
+- Mothership, Feb 2018: https://mothership.sg/2018/02/thai-ayutthaya-temple-stolen-returned/
+- SCMP (Bangkok Post), 26 Apr 2018: https://www.scmp.com/news/asia/southeast-asia/article/2143486/thief-sends-back-brick-he-stole-thai-temple-saying-it
+- Pantip 40485858 (2021), collectors' accounts: https://pantip.com/topic/40485858
+Notes: the German tourist is not named. His "bad luck" wording is written as "everything went wrong" (channel rule). No event added beyond the reports.
+Score: FIX pass 7 Dec, Reviewer to grade (was 8.7). Story score 8.9 (3 people, escalating chapters, sourced hints, owner mystery to the last slide)
+QA: passed (contact sheet checked with safe lines 190/1520/x920; changed slides viewed at 390 px; safe area clear; hand and brick checked at full size; no face shown)
+Made by: TT Media Manager, 30 Nov 2026; FIX by TTP, 7 Dec 2026
+FIX 7 Dec (Reviewer 8.7): new fear-standard cover: a hooded figure, back turned, face never shown, lifts an old temple brick lit by lantern light, large in the top half; art made with Draw Things (local API), picture runs to the bottom edge (no dark band); title now 3 lines. Last slide adds the hook to the next Ghost Files carousel (20 Dec): "Sunday: a woman pays 10,000 baht to burn her spirit doll." Slides 1 and 11 re-rendered; slides 2-10 are byte-identical to the booked set. Not for Instagram (ghost story): no ig/ set, as before.
