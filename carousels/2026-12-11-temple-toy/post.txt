@@ -1,10 +1,10 @@
 Type: carousel (10 slides)
 Series: Thai Ghost Files (carousel, no part number)
-Title: His Son Took One Toy From a Temple. Then Something Came Home With It.
+Title: Never Take This From a Thai Temple. His Son Did.
 Slot: Fri 11 Dec 2026 21:00 SGT (Buffer). AI label on (isAigc / Buffer "AI-Generated").
 
 Caption:
-His son took one toy from a Thai temple. Then a large man started walking through their house almost every night 😨 Based on a true story from Nakhon Nayok. Swipe to the end. What's the one thing you've ever taken home from a temple? 👇
+Never take this from a Thai temple. His son did, and his family said they saw a large man walking through their house almost every night 😨 Based on a true story from Nakhon Nayok. Swipe to the end. What's the one thing you've ever taken home from a temple? 👇
 Send this to the friend who pockets everything on holiday.
 
 Fact check 🔎 FACT: reported by Thaiger (22 Jan 2024, from Sanook): after a temple visit in Nakhon Nayok the boy took a toy home, fell ill repeatedly and dislocated his arm; the father's mother and girlfriend said they saw a large figure in the house at night; the father returned the toy. BELIEF: that a spirit caused it. AI-generated scenes.
@@ -15,7 +15,7 @@ Thai Ghost Files
 
 Sources:
 - Thaiger, "Thai man returns temple toy after son sees ghosts", 22 Jan 2024: https://thethaiger.com/news/national/thai-man-returns-temple-toy-after-son-sees-apparitions (from Sanook)
-Notes: the father is not named. No event added beyond the report. Toy drawn as an unbranded figure.
-Score: 8.8 (binge standard: person, choice, cost, consequence; 6 chapters; numbered how-to; THE END? + question + hook to 18 Dec)
-QA: passed (contact sheet checked; safe area 190/1520/x920 clear; faces above y 1450)
-Made by: TT Media Manager, 30 Nov 2026
+Notes: FIX = new object-led cover only; slides 2-10 are byte-identical to the booked set. Thaiger re-checked 7 Dec ("large figure roaming around their house almost every night"). Not for Instagram (ghost story): no ig/ set. The father is not named. No event added beyond the report. Toy drawn as an unbranded figure.
+Score: 8.8 (FIX cover v3 after Reviewer 8.6: bottom filled, figure 1.2x and darker with right-shoulder rim; toy large and readable at phone size, half-seen figure in the haze behind the altar, rule-led hook; story slides unchanged)
+QA: passed (contact sheet checked; cover beside slides 2 and 9 with safe lines 190/1520/x920 drawn, all clear; no FACT tag on the cover; no face shown)
+Made by: TT Media Manager, 30 Nov 2026; cover FIX by TTP, 7 Dec 2026 (brief images/briefs/2026-12-07-ttp-temple-toy-cover.md)
