@@ -11,8 +11,8 @@ same words: 02 = card + CHAPTER 1 + the want and the Facebook post; 03 = rule li
 hook) is left off IG and goes in the IG caption. IG slides use shortened copy (ig_body / ig_sub in the spec) to keep text <= 470 px.
 On-screen: "👇" after "Would you have paid?" is drawn as "↓" (Montserrat has no emoji); the caption keeps 👇.
 
-=== TikTok caption (storyline v4, verbatim) ===
-He paid tens of thousands for an amulet with a "certified" paper. Both were fake. A or B, which one would you have bought? 👇
+=== TikTok caption (storyline v4; Reviewer fix 7 Dec: "The amulet was fake. So was the paper.") ===
+He paid tens of thousands for an amulet with a "certified" paper. The amulet was fake. So was the paper. A or B, which one would you have bought? 👇
 Save this before you buy your next amulet 📌
 Send this to the friend who trusts "certified".
 
@@ -21,14 +21,14 @@ Fact check 🔎 BASED ON A POLICE CASE: Crime Suppression Division arrests, 4 Ma
 Real or Fake?, Part 1
 #thaiamulet #amulet #thailand #truestory #collectibles
 
-=== Instagram caption (TTP draft from the storyline's words, IG formula; SMM to approve) ===
-He paid tens of thousands for a "certified" amulet. Both were fake.
+=== Instagram caption (TTP draft, approved by SMM 7 Dec with the Reviewer fixes) ===
+He paid tens of thousands for a "certified" amulet. The amulet was fake. So was the paper.
 Swipe to the paper that made him trust it, then the 4 checks before you pay.
-A or B, which one is fake?
 Save this before you buy your next amulet 📌 Send it to the friend who trusts "certified".
-Part 2: he lent 890 million against amulets. He trusted one man's word.
+Part 2: he lent 890 million baht against amulets. He trusted one man's word.
 Follow @socialclips66 for a new Thai mystery every night 🕯️
 Based on a police case (Post Today, 4 Mar 2021); the buyer's scenes are dramatised. AI-generated images.
+A or B? 👇
 #thaiamulet #amulet #thailand #truestory #collectibles
 
 === Sources (re-checked by TTP with Firecrawl, 7 Dec 2026) ===
@@ -43,19 +43,13 @@ Based on a police case (Post Today, 4 Mar 2021); the buyer's scenes are dramatis
   https://en.thairath.co.th/lifestyle/amulet/2927380 and https://en.thairath.co.th/lifestyle/amulet/2934019
 - Part 2 hook (890 million in loans against amulets): MGR Online, 30 May 2024: https://mgronline.com/local/detail/9670000046316
 
-Art: A/B pair = SMM's Google Flow take (cover_flow_1), B's face softened slightly in post so the tell is exact; marked ILLUSTRATION
-on 01 and 07. Slide 08 = a different Flow take (cover_flow_3), crisp close-up. Buyer, phone, parcel, certificate, shop, neck and lab
-shots = Draw Things (FLUX schnell, 8 steps, cfg 1, API only); all readable/pseudo text blurred (phone listing, certificate card,
-shop sign and labels). Every slide has its own image or crop. No cash, no banknotes, no monks, no named seller/shop/temple.
-Faces checked at full size (buyer: clean; shopkeeper head cropped out of frame; neck shot cropped below the mouth). Horror grade applied.
+Art: A/B pair = SMM's Google Flow take (cover_flow_1); on 01 B keeps only Flow's own slight softness, on 07 (the reveal, circled)
+B's face is softened a little more; ILLUSTRATION on 01 and 07. Slides 04-05 = SMM's Flow parcel takes (parcel_phone, parcel_closeup).
+Slide 08 = Flow take cover_flow_3, slide 09 = Flow take cover_flow_2 (crisp close-ups). Slide 11 text sits on the solid panel. Buyer, phone, certificate, neck and lab
+shots = Draw Things (FLUX schnell, 8 steps, cfg 1, API only); all readable/pseudo text blurred (phone listing, certificate card).
+Every slide has its own image or crop. No cash, no banknotes, no monks, no named seller/shop/temple.
+Faces checked at full size (buyer: clean; parcel hands clean; neck shot cropped below the mouth). Horror grade applied.
 Spec: socialclips66-studio images/carousel_specs/2026-12-08-real-or-fake-01-bold.py (build: images/art/real-or-fake-01/build.sh)
 Contact sheets (studio repo, 390 px per slide): images/contact_real_or_fake_01.jpg (TikTok, safe lines y190/y1520/x920 drawn),
 images/contact_real_or_fake_01_ig.jpg (IG, 470 px text line and 3:4 grid crop drawn)
-OPEN ART ITEM: slides 04-05 show the tablet in his palm (phone face down), not yet "beside the phone photo" (SMM v4 change 1).
-Two Draw Things tries failed (statue on screen, pseudo-text, two amulets). Flow prompt for SMM, 9:16: "Top-down night photo of a
-dark wooden desk under a warm desk lamp: a man's open palm holding one small flat dark-bronze Thai votive amulet tablet (rounded
-arched top, seated Buddha in low relief, slightly soft detail), torn brown parcel paper around it; beside the hand a smartphone lying
-face up, its screen filled by a sharp, crisp macro photo of a similar amulet tablet. No writing anywhere, no cash." Drop as
-images/art/real-or-fake-01/flow/parcel_phone.jpg and rerun images/art/real-or-fake-01/build.sh (04 = wide, 05 = tight crop).
-TTP self-score: 8.8/10 (picture craft 8.8 pending the 04-05 swap; story/labels/rules 9)
 QA: passed (contact sheet checked)
