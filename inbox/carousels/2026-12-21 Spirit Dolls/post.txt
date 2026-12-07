@@ -38,4 +38,14 @@ Build notes (for SMM):
 Score: TTP self-score 8.8 (Reviewer to grade)
 QA: passed (contact sheet checked: 390 px with safe lines 190/1520/x920; IG sheet with the 35% line and the 3:4 grid; faces and hands checked at full size; no monk, no cash, no fire, no King; her doll has no yantra)
 Made by: TTP, 8 Dec 2026. Art: Draw Things API (cover, chair, doorway, bench, nursery, nursery at night) + reused 20 Dec takes (table, dumped dolls) + Cursed Curve tree.
-FIX 1, 8 Dec (SMM: order is Curve 16 Dec, Dolls 21 Dec, Stones 2 Jan): slide 10 teaser now "Next: a temple tile in a stranger's pocket. Years later, a parcel came back." (art: the Temple Stones tile-and-parcel take). Only slide 10 re-rendered; IG unchanged (the teaser is TikTok only). Safe area rechecked at 390 px. SMM accepted the IG cuts (the caption carries the source line).
+FIX 1, 8 Dec (SMM: order is Curve 16 Dec, Dolls 21 Dec, Stones 2 Jan): slide 10 teaser now "Next: a temple tile in a stranger's pocket. Years later, a parcel came back." (art re-rolled in FIX 2). Only slide 10 re-rendered; IG unchanged (the teaser is TikTok only). Safe area rechecked at 390 px. SMM accepted the IG cuts (the caption carries the source line).
+FIX 2, 8 Dec (Reviewer FAIL 8.6, all 8 points applied; inbox overwritten, not booked yet):
+1. Slide 9 (and IG 10): "Her 10,000 baht went to a new hall."
+2. Slide 5: "1 Feb 2016: she offered the temple 10,000 baht to have its cremation man burn it." (on IG the headline is THE CREMATION MAN, with THE TEMPLE'S ACCOUNT as an inline pill so it fits in 470 px).
+3. Slide 2: BELIEF pill before the rule; "In 2016, Thais raised dolls like children."
+4. IG 07: headline "WHERE IT WENT", closer crop on the toys beside her doll.
+5. Slide 9: rebuilt from the slide-6 nursery take of the same checked-shirt doll, night grade. Slide 4 re-rolled in the same outfit (chair_21, night grade, face checked at full size).
+6. Slide 10: one glass temple tile in an open parcel, no letter; the label and book at the bottom are faded to shadow. The tile sits at x ~530-850, y ~900-1090.
+7. Slide 3: a shadow on a wall only, no person or child visible.
+8. Cover: re-rolled as a toy doll (stiff plastic hands, toy proportions, checked shirt), back turned, a woman's hand letting go; inside the safe area.
+QA: passed (contact sheet re-checked at 390 px with safe lines; IG sheet with the 35% line; all text minimums kept). Self-score 8.9.
