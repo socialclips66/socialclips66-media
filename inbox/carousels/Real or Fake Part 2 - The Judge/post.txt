@@ -1,0 +1,38 @@
+Type: TikTok carousel (9 slides, 1080x1920) + Instagram 4:5 set (ig/01-09.jpg, 1080x1350, rebuilt, not cropped)
+Series: Real or Fake?, Part 2
+Title: Real or Fake? Part 2: The Judge
+Booking: isAigc true, 12 Dec 21:00
+Instagram: day after TikTok (object/money/rule carousel)
+
+=== TikTok caption ===
+He lent 890 million baht against amulets. He trusted one man's word.
+Swipe to see whose word it was, and what the lab found. Would you have tested first? 👇
+Send this to the friend who says "he's a big name, it's fine".
+
+Fact check 🔎 BASED ON A TRUE STORY. The lender's account (MGR Online, 30 May 2024): 93 loans, Aug 2017-2020, 890.1 million baht; he says 49 of 50 tested pieces were fake. News reports describe the borrower as a former member of an amulet association's judging committee. Cheque Act conviction, 9 Apr 2024, 4 years (CH-News); handed back from Laos 25 May 2024. No court verdict on the fakes has been reported. Nobody is named. AI-generated images.
+
+Real or Fake?, Part 2
+#thaiamulet #amulet #thailand #truestory #collectibles
+
+=== Instagram caption (TTP draft from the brief's words, IG formula; SMM to approve) ===
+He lent 890 million baht against amulets. He trusted one man's word.
+Swipe to see whose word it was. He says 49 of the 50 pieces he tested were fake.
+Before big money changes hands: test independently, test before you pay or lend, and if one piece fails, test them all.
+Would you have trusted a judge's word? Yes or no?
+Send this to the friend who says "he's a big name, it's fine".
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Based on a true story, the lender's account (MGR Online, 30 May 2024). No court verdict on the fakes has been reported. Nobody is named. AI-generated images.
+#thaiamulet #amulet #thailand #truestory #collectibles
+
+=== Sources (re-checked by TTP with Firecrawl, 7 Dec 2026) ===
+- MGR Online, 30 May 2024 (opened, Thai text read): https://mgronline.com/local/detail/9670000046316
+  93 pawn loans from Aug 2017, 890,100,000 baht; 50 pawned pieces sent to an authentication institute, 49 fake, the one real piece of little value; borrower a former judging-committee member of an amulet association; 564 of the lender's amulets taken against 38 cheques of 10 million baht, which bounced from the first.
+- Thairath, 26 May 2024 (via SMM research file): https://www.thairath.co.th/news/crime/2788451  (564 amulets, 380 million, 38 cheques; fakes "at several places")
+- CH-News, 27 May 2024 (opened): https://www.ch-newsthailand.com/87432/  (Cheque Act, 9 Apr 2024, 4 years; fled to Laos Jan 2024; handed back 25 May 2024)
+- Part 3 teaser, Thairath amulet column, 2 Sep 2026: https://en.thairath.co.th/lifestyle/amulet/2956888 ("valued at around 100 million baht")
+
+Art: Google Flow (cover, ledger, lab, judging table); slides 3-4, 7-9 are crops of the same takes. No cash, no banknotes, no faces (borrower seen from behind only). Horror grade applied.
+Spec: socialclips66-studio images/carousel_specs/2026-12-12-real-or-fake-02-bold.py
+Contact sheets (studio repo): images/art/real-or-fake-02/qa/contact_390.jpg, contact_safe_lines.jpg, ig_contact_390.jpg
+TTP self-score: 8.8/10 (Reviewer decides)
+QA: passed (contact sheet checked)
