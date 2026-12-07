@@ -9,7 +9,7 @@ He lent 890 million baht against amulets. He trusted one man's word.
 Swipe to see whose word it was, and what the lab found. Would you have tested first? 👇
 Send this to the friend who says "he's a big name, it's fine".
 
-Fact check 🔎 BASED ON A TRUE STORY. The lender's account (MGR Online, 30 May 2024): 93 loans, Aug 2017-2020, 890.1 million baht; he says 49 of 50 tested pieces were fake. News reports describe the borrower as a former member of an amulet association's judging committee. Cheque Act conviction, 9 Apr 2024, 4 years (CH-News); handed back from Laos 25 May 2024. No court verdict on the fakes has been reported. Nobody is named. AI-generated images.
+Fact check 🔎 BASED ON A TRUE STORY. The lender's account (MGR Online, 30 May 2024): 93 loans, Aug 2017-2020, 890.1 million baht; he says 49 of 50 tested pieces were fake. News reports describe the borrower as a former member of an amulet association's judging committee. Cheque Act conviction, 9 Apr 2024, 4 years (CH-News); handed back from Laos 25 May 2024. No court verdict on the fakes has been reported. Nobody is named. AI-generated scenes.
 
 Real or Fake?, Part 2
 #thaiamulet #amulet #thailand #truestory #collectibles
@@ -18,10 +18,10 @@ Real or Fake?, Part 2
 He lent 890 million baht against amulets. He trusted one man's word.
 Swipe to see whose word it was. He says 49 of the 50 pieces he tested were fake.
 Before big money changes hands: test independently, test before you pay or lend, and if one piece fails, test them all.
-Would you have trusted a judge's word? Yes or no?
+Would you have tested first? Yes or no?
 Send this to the friend who says "he's a big name, it's fine".
 Follow @socialclips66 for a new Thai mystery every night 🕯️
-Based on a true story, the lender's account (MGR Online, 30 May 2024). No court verdict on the fakes has been reported. Nobody is named. AI-generated images.
+Based on a true story, the lender's account (MGR Online, 30 May 2024). No court verdict on the fakes has been reported. Nobody is named. AI-generated scenes.
 #thaiamulet #amulet #thailand #truestory #collectibles
 
 === Sources (re-checked by TTP with Firecrawl, 7 Dec 2026) ===
@@ -34,5 +34,5 @@ Based on a true story, the lender's account (MGR Online, 30 May 2024). No court 
 Art: Google Flow (cover, ledger, lab, judging table); slides 3-4, 7-9 are crops of the same takes. No cash, no banknotes, no faces (borrower seen from behind only). Horror grade applied.
 Spec: socialclips66-studio images/carousel_specs/2026-12-12-real-or-fake-02-bold.py
 Contact sheets (studio repo): images/art/real-or-fake-02/qa/contact_390.jpg, contact_safe_lines.jpg, ig_contact_390.jpg
-TTP self-score: 8.8/10 (Reviewer decides)
+TTP self-score: 8.8/10 (v2 after Reviewer: TikTok PASS 8.8; IG set and IG caption fixed per Reviewer list, 7 Dec)
 QA: passed (contact sheet checked)
