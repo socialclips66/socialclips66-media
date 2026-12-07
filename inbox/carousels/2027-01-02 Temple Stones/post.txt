@@ -7,7 +7,7 @@ Brief: images/briefs/2026-12-07-storyline-temple-stones-v2.md (v2.3, Gaston appr
 Spec: images/carousel_specs/2027-01-02-temple-stones-v2.py; build: images/art/temple-stones-v2/build.sh
 
 == TikTok caption ==
-He took one glass chip from a Thai temple. Years later he mailed it back.
+He took a glass chip from a Thai temple. Then mailed it back.
 Swipe for his letter. Cursed or coincidence? 👇
 Send this to the friend who brings home "just a little stone" from every trip.
 
@@ -19,7 +19,7 @@ Thai Temple Guide, Part 4
 Booking: isAigc true (TikTok AI label).
 
 == Instagram caption ==
-He took one glass chip from a Thai temple. Years later he mailed it back.
+He took a glass chip from a Thai temple. Then mailed it back.
 Swipe for his letter. Would you keep it? 👇
 Save this before your next temple visit 📌
 Based on a true story (AFP 2003, Khaosod 2018). AI-generated scenes.
@@ -39,7 +39,7 @@ Follow @socialclips66 for a new Thai mystery every night 🕯️
 
 IG: 10 slides, native 4:5 (text block <= 470 px, max 35%); rules use the SMM-approved shorter lines (8 Dec); IG-only cuts approved by SMM.
 Sheets: images/contact_temple_stones_v2.jpg (TT, safe lines), images/contact_temple_stones_v2_ig.jpg (IG, 470 px line + 3:4 grid), checked at 390 px.
-Self-score: 8.8
+Self-score: 8.8 (Reviewer FIX 8 Dec: one emerald tile on cover, slides 3 and 5; Thai wall with one missing tile; desk lamp; bricks above the panel; text fixes)
 QA: passed (contact sheet checked)
 
 On-screen notes: the tourist is never named; the 👇 emoji is in the captions only (the slide font has no emoji); the letter in the
