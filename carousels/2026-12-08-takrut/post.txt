@@ -33,4 +33,4 @@ Score: 8.6 (cover hook 8.5, readability 9, art 9, facts and labels 8.5, ending 8
 QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 slides; covers checked at thumbnail size.
 Made by: TTP (cloud), 4 Dec 2026.
 
-IG cover v2 (7 Dec): NOT DELIVERED, on hold. The art cannot reach 8.8: the t1 scroll has no engraved marks and a 3.3x zoom is soft. Needs a new macro render. ig/01.jpg unchanged.
+IG cover v2 (7 Dec): 8.8 (rolled scroll ~56% of the frame width, engraved curls, metal highlights brightest, red cord on a shirt opening, nothing above the neckline; title at the bottom; Draw Things FLUX schnell img2img from t1; brief 2026-12-07-ttp-ig-covers-lottery-takrut). Only ig/01.jpg changed; words, slides 2-8 and the TikTok set unchanged.
