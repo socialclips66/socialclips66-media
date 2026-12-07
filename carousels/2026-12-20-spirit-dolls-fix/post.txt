@@ -23,3 +23,4 @@ Score: FIX pass 7 Dec, Reviewer to grade (was 8.0). Story score 8.8 (so-what tes
 QA: passed (contact sheet checked with safe lines 190/1520/x920; changed slides viewed at 390 px; safe area clear; cover subject moved above the title)
 Made by: TT Media Manager, 30 Nov 2026; FIX by TTP, 7 Dec 2026
 FIX 7 Dec (Reviewer 8.0): banned b-word (channel rule) removed. Slide 4: "a sacred doll becomes a joke"; slide 2: "a monk's ritual put a child's spirit inside" (same word was on slide 2). Slide 11 teaser now "Tomorrow: Bangkok's Cursed Curve." (follows the 21 Dec retitle). Slides 2, 4, 11 re-rendered; the other 8 are byte-identical to the booked set. Not for Instagram (ghost story): no ig/ set, as before.
+FIX 2, 7 Dec (SMM, Story Standard v2): end title now "WOULD YOU KEEP ONE IN YOUR ROOM?" (sub unchanged). Slide 11 re-rendered.
