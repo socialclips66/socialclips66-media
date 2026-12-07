@@ -1,0 +1,55 @@
+Type: TikTok carousel (11 slides, 1080x1920) + Instagram 4:5 set (ig/01-10.jpg, 1080x1350, rebuilt, not cropped)
+Series: Real or Fake?, Part 1
+Title: Real or Fake? Part 1: The Certificate
+Booking: isAigc true, 8 Dec 21:00
+Instagram: day after TikTok (object/money/rule carousel)
+
+LAYOUT NOTE FOR SMM (decide before booking): storyline v4 has 9 slides, but its slides 2 and 7 do not fit one 9:16 slide at the
+50 px body minimum (text would end at y 1425 and 1544; the limit is 1220 with art, 1520 with none). Each is split in two with the
+same words: 02 = card + CHAPTER 1 + the want and the Facebook post; 03 = rule line + "He sent the money."; 08 = checks 1-2;
+09 = checks 3-4 + "Plus". So 11 TikTok slides, THE END? on 10, Part 2 hook on 11. Instagram takes 10 at most: slide 11 (Part 2
+hook) is left off IG and goes in the IG caption. IG slides use shortened copy (ig_body / ig_sub in the spec) to keep text <= 470 px.
+On-screen: "👇" after "Would you have paid?" is drawn as "↓" (Montserrat has no emoji); the caption keeps 👇.
+
+=== TikTok caption (storyline v4, verbatim) ===
+He paid tens of thousands for an amulet with a "certified" paper. Both were fake. A or B, which one would you have bought? 👇
+Save this before you buy your next amulet 📌
+Send this to the friend who trusts "certified".
+
+Fact check 🔎 BASED ON A POLICE CASE: Crime Suppression Division arrests, 4 Mar 2021 (Post Today): 13 victims, forged association certificates bearing experts' signatures, fakes costing 1,500-2,000 baht sold for tens of thousands. The buyer's scenes are dramatised. Warning signs: Thairath amulet guides, 2026; no single checklist is official. AI-generated images.
+
+Real or Fake?, Part 1
+#thaiamulet #amulet #thailand #truestory #collectibles
+
+=== Instagram caption (TTP draft from the storyline's words, IG formula; SMM to approve) ===
+He paid tens of thousands for a "certified" amulet. Both were fake.
+Swipe to the paper that made him trust it, then the 4 checks before you pay.
+A or B, which one is fake?
+Save this before you buy your next amulet 📌 Send it to the friend who trusts "certified".
+Part 2: he lent 890 million against amulets. He trusted one man's word.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Based on a police case (Post Today, 4 Mar 2021); the buyer's scenes are dramatised. AI-generated images.
+#thaiamulet #amulet #thailand #truestory #collectibles
+
+=== Sources (re-checked by TTP with Firecrawl, 7 Dec 2026) ===
+- Post Today, 4 Mar 2021 (opened, Thai text read): https://www.posttoday.com/social/general/647031
+  CSD arrested two men (warrants from Phitsanulok and Nakhon Sawan courts); Facebook pages posted photos of genuine amulets found
+  online (mostly Luang Phor Ngern) with forged amulet-association certificates "signed" by famous experts; transfer first, then a fake
+  was posted. 15 offences, 13 victims since 2020. Fakes and certificates bought for 1,500-2,000 baht; genuine pieces worth hundreds of
+  thousands to millions, sold at tens of thousands. More than 500,000 baht through their account, May-Oct 2020 (six months).
+- Khaosod amulet column, forged association cards / check the card number with the association (snippet only; page returned 403):
+  https://www.khaosod.co.th/amulets/news_2389111
+- Thairath amulet guides, 2026 (checks: sharp detail, the back, price far below market, buy from a real shop):
+  https://en.thairath.co.th/lifestyle/amulet/2927380 and https://en.thairath.co.th/lifestyle/amulet/2934019
+- Part 2 hook (890 million in loans against amulets): MGR Online, 30 May 2024: https://mgronline.com/local/detail/9670000046316
+
+Art: A/B pair = SMM's Google Flow take (cover_flow_1), B's face softened slightly in post so the tell is exact; marked ILLUSTRATION
+on 01 and 07. Slide 08 = a different Flow take (cover_flow_3), crisp close-up. Buyer, phone, parcel, certificate, shop, neck and lab
+shots = Draw Things (FLUX schnell, 8 steps, cfg 1, API only); all readable/pseudo text blurred (phone listing, certificate card,
+shop sign and labels). Every slide has its own image or crop. No cash, no banknotes, no monks, no named seller/shop/temple.
+Faces checked at full size (buyer: clean; shopkeeper head cropped out of frame; neck shot cropped below the mouth). Horror grade applied.
+Spec: socialclips66-studio images/carousel_specs/2026-12-08-real-or-fake-01-bold.py (build: images/art/real-or-fake-01/build.sh)
+Contact sheets (studio repo, 390 px per slide): images/contact_real_or_fake_01.jpg (TikTok, safe lines y190/y1520/x920 drawn),
+images/contact_real_or_fake_01_ig.jpg (IG, 470 px text line and 3:4 grid crop drawn)
+TTP self-score: 8.8/10 (picture craft 8.8: slide 06 shows more lamp than certificate; story/labels/rules 9)
+QA: passed (contact sheet checked)
