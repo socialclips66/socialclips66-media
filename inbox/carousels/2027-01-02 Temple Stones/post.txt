@@ -1,0 +1,46 @@
+Type: carousel (TikTok 9:16, 10 slides; slide 7 split 7a/7b, SMM 8 Dec) + Instagram 4:5 copy in ig/ (native rebuild, not cropped)
+Series: Thai Temple Guide, Part 4
+Title: The Chip He Sent Back
+Slot: TikTok 2 Jan 2027 21:00 (Instagram the day after, 19:13)
+Ribbon: THAI TEMPLE GUIDE · PART 4
+Brief: images/briefs/2026-12-07-storyline-temple-stones-v2.md (v2.3, Gaston approved 8 Dec 00:00); slide 9 hook per SMM 8 Dec.
+Spec: images/carousel_specs/2027-01-02-temple-stones-v2.py; build: images/art/temple-stones-v2/build.sh
+
+== TikTok caption ==
+He took one glass chip from a Thai temple. Years later he mailed it back.
+Swipe for his letter. Cursed or coincidence? 👇
+Send this to the friend who brings home "just a little stone" from every trip.
+
+Fact check 🔎 BASED ON A TRUE STORY. AFP via Al Jazeera, 2 Dec 2003: a German tourist returned a glass tile from Wat Phra Kaew with a letter of apology (his account). Khaosod, 3 Feb 2018: 3 pieces of Ayutthaya brick returned from England; tourism authority staff wrote that the person who took them 'could not live in peace'. Belief: taking from a temple brings misfortune. AI-generated scenes.
+
+Thai Temple Guide, Part 4
+#thaitemple #thailand #truestory #thaibelief #bangkok
+
+Booking: isAigc true (TikTok AI label).
+
+== Instagram caption ==
+He took one glass chip from a Thai temple. Years later he mailed it back.
+Swipe for his letter. Would you keep it? 👇
+Save this before your next temple visit 📌
+Based on a true story (AFP 2003, Khaosod 2018). AI-generated scenes.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+#thaitemple #thailand #truestory #thaibelief #bangkok
+
+== Sources (checked by TTP 8 Dec via Firecrawl) ==
+- AFP via Al Jazeera, 2 Dec 2003: https://www.aljazeera.com/news/2003/12/2/temple-shard-returned-after-bad-luck
+  (tiny glass tile chipped off a wall at Wat Phra Kaew, 2-3 years earlier; tour guide said he could take it home as a souvenir;
+  letter quote "Whether I have been cursed or not, I don't know, but something supernatural has been occurring"; personal and work
+  life; returned to the Tourism Authority of Thailand; promised a donation to the temple to apologise)
+- Khaosod, 3 Feb 2018: https://www.khaosod.co.th/around-thailand/news_737013
+  (parcel from England to TAT, 3 small pieces of brick and mortar; note: return them to a temple in Ayutthaya "because the person who
+  took them could not live in peace"; Ayutthaya TAT officer: the 2nd time; some bring them back in person and won't say what happened,
+  only say sorry; TAT guide warns against climbing and taking bricks)
+- Thai PBS (background): https://www.thaipbs.or.th/news/content/269935
+
+IG: 10 slides, native 4:5 (text block <= 470 px, max 35%); rules use the SMM-approved shorter lines (8 Dec); IG-only cuts approved by SMM.
+Sheets: images/contact_temple_stones_v2.jpg (TT, safe lines), images/contact_temple_stones_v2_ig.jpg (IG, 470 px line + 3:4 grid), checked at 390 px.
+Self-score: 8.8
+QA: passed (contact sheet checked)
+
+On-screen notes: the tourist is never named; the 👇 emoji is in the captions only (the slide font has no emoji); the letter in the
+art is blurred so no words read; no Emerald Buddha, no King, no banknotes; face never shown.
