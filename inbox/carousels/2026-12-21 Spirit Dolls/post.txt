@@ -1,0 +1,40 @@
+Type: carousel (10 slides TikTok 9:16; 10 slides Instagram 4:5 in ig/)
+Series: Thailand's Sacred Mysteries
+Ribbon: THAILAND'S SACRED MYSTERIES (no part number). Object/stakes carousel.
+Title: She Paid 10,000 Baht to Burn It. Did It Burn?
+Slot: TikTok Mon 21 Dec 2026 21:00 SGT; Instagram the day after (object carousel).
+Brief: images/briefs/2026-12-07-storyline-spirit-dolls-v2.md (v2.2, Gaston approved 8 Dec 00:00 SGT)
+Spec: images/carousel_specs/2026-12-21-spirit-dolls-v2.py
+
+TikTok caption:
+She paid a temple 10,000 baht to burn her spirit doll.
+Swipe to see if it burned. Would you have kept it? 👇
+Send this to the friend who still has a doll "from that time".
+
+Fact check 🔎 BASED ON A TRUE STORY. Sanook (Spring News) and MGR Online, Feb 2016: a woman asked a Nakhon Pathom temple's cremation man to burn her luk thep doll and offered 10,000 baht (the temple's account). More than 20 dolls were dumped at another temple. Belief: a spirit is invited into the doll; some owners feared the yantra symbols inked on them (MGR). AI-generated scenes.
+
+Thailand's Sacred Mysteries
+#luktep #spiritdoll #thailand #truestory #thaibelief
+
+Instagram caption:
+She paid a temple 10,000 baht to burn her spirit doll.
+Swipe to see if it burned. Would you have kept it? 👇
+Save this for anyone who still has a doll from 2016 📌
+Based on a true story (Sanook, MGR, Feb 2016). AI-generated scenes.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+#luktep #spiritdoll #thailand #thaibelief #thaighost
+
+Booking: AI label on (isAigc: true).
+
+Sources (checked by TTP 8 Dec via WebFetch; Firecrawl out of credits):
+- Sanook, 3 Feb 2016: https://www.sanook.com/news/1942594/ (abbot told on the evening of 1 Feb; 10,000 baht offered to the cremation man; family disgust, she no longer dared keep it; not burned, placed with the temple's kuman thong; abbot: bring unwanted dolls to the temple; other temple: one missing of more than 20)
+- MGR Online, 6 Feb 2016: https://mgronline.com/daily/detail/9590000013219 (refused to burn; kuman thong nursery; the 10,000 baht went to the fund for a new vihara (hall); dolls left under bodhi trees; owners feared the yantra designs)
+- Coconuts Bangkok, 2 Feb 2016: https://coconuts.co/bangkok/news/end-look-thep-mania-child-angels-dumped-orphans-temple/ (around 20 dolls dumped under the temple's bodhi tree)
+Notes: nobody and no temple named; no monk shown; envelope, no cash; no fire in the art (candles only, per brief); dolls generic, her doll has no yantra.
+Build notes (for SMM):
+- TikTok has 10 slides: the brief's slide 7 (3 rules) runs 262 px past the text_top limit at the minimum sizes, so the same words in the same order go on slides 7-8 (rule 1 + FACT / rules 2-3).
+- Headlines are the brief's own words (DISGUSTED, NOT IN THE BIN, DID IT BURN?). Emoji stay in the captions only (the font has none).
+- Instagram is rebuilt in 4:5, with the text at 26-35% of the height, and has 10 slides. Its copy is trimmed to a headline plus 1-2 lines. Dropped on IG: the slide-2 and slide-5 cliffhangers, the abbot's advice, the hall line, the bodhi-tree FACT and the next-part hook. Slide 6 splits into 2.
+Score: TTP self-score 8.8 (Reviewer to grade)
+QA: passed (contact sheet checked: 390 px with safe lines 190/1520/x920; IG sheet with the 35% line and the 3:4 grid; faces and hands checked at full size; no monk, no cash, no fire, no King; her doll has no yantra)
+Made by: TTP, 8 Dec 2026. Art: Draw Things API (cover, chair, doorway, bench, nursery, nursery at night) + reused 20 Dec takes (table, dumped dolls) + Cursed Curve tree.
