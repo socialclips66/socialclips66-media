@@ -51,5 +51,11 @@ Faces checked at full size (buyer: clean; shopkeeper head cropped out of frame; 
 Spec: socialclips66-studio images/carousel_specs/2026-12-08-real-or-fake-01-bold.py (build: images/art/real-or-fake-01/build.sh)
 Contact sheets (studio repo, 390 px per slide): images/contact_real_or_fake_01.jpg (TikTok, safe lines y190/y1520/x920 drawn),
 images/contact_real_or_fake_01_ig.jpg (IG, 470 px text line and 3:4 grid crop drawn)
-TTP self-score: 8.8/10 (picture craft 8.8: slide 06 shows more lamp than certificate; story/labels/rules 9)
+OPEN ART ITEM: slides 04-05 show the tablet in his palm (phone face down), not yet "beside the phone photo" (SMM v4 change 1).
+Two Draw Things tries failed (statue on screen, pseudo-text, two amulets). Flow prompt for SMM, 9:16: "Top-down night photo of a
+dark wooden desk under a warm desk lamp: a man's open palm holding one small flat dark-bronze Thai votive amulet tablet (rounded
+arched top, seated Buddha in low relief, slightly soft detail), torn brown parcel paper around it; beside the hand a smartphone lying
+face up, its screen filled by a sharp, crisp macro photo of a similar amulet tablet. No writing anywhere, no cash." Drop as
+images/art/real-or-fake-01/flow/parcel_phone.jpg and rerun images/art/real-or-fake-01/build.sh (04 = wide, 05 = tight crop).
+TTP self-score: 8.8/10 (picture craft 8.8 pending the 04-05 swap; story/labels/rules 9)
 QA: passed (contact sheet checked)
