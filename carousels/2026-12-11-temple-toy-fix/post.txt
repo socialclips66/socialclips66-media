@@ -1,0 +1,22 @@
+Type: carousel (10 slides)
+Series: Thai Ghost Files (carousel, no part number)
+Title: Never Take This From a Thai Temple. His Son Did.
+Slot: Fri 11 Dec 2026 21:00 SGT (Buffer). AI label on (isAigc / Buffer "AI-Generated").
+
+Caption:
+Never take this from a Thai temple. His son did, and his family said they saw a large man walking through their house almost every night 😨 Based on a true story from Nakhon Nayok. Swipe to the end. What's the one thing you've ever taken home from a temple? 👇
+Send this to the friend who pockets everything on holiday.
+
+Fact check 🔎 FACT: reported by Thaiger (22 Jan 2024, from Sanook): after a temple visit in Nakhon Nayok the boy took a toy home, fell ill repeatedly and dislocated his arm; the father's mother and girlfriend said they saw a large figure in the house at night; the father returned the toy. BELIEF: that a spirit caused it. AI-generated scenes.
+
+Thai Ghost Files
+
+#ThaiGhost #ThaiTemple #TrueStory #Haunted #Thailand
+
+Sources:
+- Thaiger, "Thai man returns temple toy after son sees ghosts", 22 Jan 2024: https://thethaiger.com/news/national/thai-man-returns-temple-toy-after-son-sees-apparitions (from Sanook)
+Notes: FIX = new object-led cover only; slides 2-10 are byte-identical to the booked set. Thaiger re-checked 7 Dec ("large figure roaming around their house almost every night"). Not for Instagram (ghost story): no ig/ set. The father is not named. No event added beyond the report. Toy drawn as an unbranded figure.
+Score: FIX pass 7 Dec, Reviewer to grade (was 8.6).
+QA: passed (contact sheet checked with safe lines 190/1520/x920; cover and slide 10 viewed at 390 px; no FACT tag on the cover; no face shown)
+Made by: TT Media Manager, 30 Nov 2026; cover FIX by TTP, 7 Dec 2026 (brief images/briefs/2026-12-07-ttp-temple-toy-cover.md); FIX 2 by TTP, 7 Dec 2026
+FIX 2, 7 Dec (Reviewer 8.6): slide 10 "His last words to reporters" -> "What he told reporters" (he did not die; Thaiger: "He concluded ... reported Sanook", re-checked 7 Dec). Cover: the empty dark band at the bottom is now picture: a sharp temple floor with fallen marigolds (Draw Things local API, images/art/temple-toy/make_t11_floor.py) blended in under the text panel; toy, altar and figure unchanged; the panel fade under the text is shorter (reveal_fade 90) so the floor shows. Slides 1 and 10 re-rendered; slides 2-9 are byte-identical to the booked set. Next-week teaser kept (Temple Stones, 18 Dec). Not for Instagram (ghost story): no ig/ set, as before.
