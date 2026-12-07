@@ -1,0 +1,37 @@
+STATUS: Ready to schedule (Instagram only, 10 Dec 19:13; GROWTH-PLAN decision 4 slideshow-Reel test)
+Type: Instagram Reel, slideshow of the 6 Dec Nang Kwak carousel (8 slides, 1080x1920, 28.4 s, H.264 30 fps, AAC 48 kHz)
+Series: Thailand's Sacred Mysteries (carousel, no part number)
+Title: The Lady Who Calls Money Into Thai Shops
+Source slides: media carousels/2026-12-06-nang-kwak/ (unchanged text and story)
+
+CAPTION:
+Every Thai shop keeps her by the till. Most visitors never notice.
+She's Nang Kwak, the lady whose raised hand calls customers in. Watch to the last slide: a Japanese cat is taking her place.
+Her or the cat? One word 👇
+Save this for your next Thai market, or send it to a friend who runs a shop 🛍️
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+
+Fact check 🔎 FACT: Nang Kwak ("the beckoning lady") is kept in Thai shops, usually near the cashier or on the counter, with daily offerings such as water, rice, flowers, garlands and incense. FACT: many newer shops display the Japanese maneki-neko (waving cat) instead. LEGEND: Supawadee the merchant's daughter; the defender of a king in the Ramakien. BELIEF: that she draws customers and trade. AI-generated images.
+
+Thailand's Sacred Mysteries
+#nangkwak #thaiculture #thaibeliefs #thaishop #thailand
+
+Booking: Instagram Reel (Composio), not TikTok. Same caption on screen as above.
+
+SOUND: no narration, no music. Freesound CC0 (no credit needed): 450661 (OleSouWester, low night air), 244765 (plymrphx, night insects); plus a soft 110-220 Hz drone made in the build script. -14.1 LUFS integrated, true peak -1.9 dBTP (measured on video.mp4).
+TIMING: slides start 0.0 / 2.6 / 5.8 / 9.5 / 13.2 / 16.6 / 20.3 / 24.0 s; 0.2 s crossfades; 4% push-in per slide; last 1.0 s held still. Slide 1 at full opacity on frame 0.
+
+SOURCES (claims unchanged from the 6 Dec carousel; same sources):
+- https://en.wikipedia.org/wiki/Nang_Kwak
+- https://www.spurlock.illinois.edu/blog/p/featured-object-nang/88
+- https://thailex.info/THAILEX/THAILEXENG/LEXICON/nang%20kwak%20(นางกวัก).htm
+- https://www.pattayaunlimited.com/nang-kwak-thailands-beckoning-lady/
+- https://www.thaizer.com/mae-nang-kwak-the-little-lady-who-is-good-for-business/
+- https://thethaiger.com/guides/best-of/lifestyle/lucky-cat-thailand-maneki-neko-meaning
+
+Build: studio images/reels/nang_kwak_reel.py; contact sheet studio images/contact_reel_nang_kwak.jpg (frames every 2 s, Reels safe lines y1560 and x930 drawn).
+Score: 8.8/10 (hook/cover 8.5, reading time 9, motion 9, sound 8.5, caption 9, rules 9)
+Note: the cover still shows the carousel's "SWIPE >>" pill (text unchanged by brief).
+QA: passed (contact sheet checked)
+Series: Thailand's Sacred Mysteries
+Made by: TTP, 7 Dec 2026.
