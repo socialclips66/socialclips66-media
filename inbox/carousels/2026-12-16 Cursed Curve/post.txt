@@ -32,5 +32,6 @@ Fact check 🔎 A Bangkok district official's own account (Thairath, 8 Jan 2015)
 Nobody is named; no crash scene, no wreckage, no signs, no banknotes. Art: Draw Things local API (cover, hands, dashboard, rebuilt curve, tree at 3 a.m.; garbled lettering softened, mirror shape added on the cover) + v1 city shots (overpass, offerings, the tap) + v1 Spirit Dolls art for the next-episode hook (SMM 8 Dec: hook to Spirit Dolls, 21 Dec).
 Instagram (ig/, 4:5, rebuilt natively, text <= 35%): TikTok slide 7 is split into a FACT slide and two numbered-rules slides (2 rules each); ig/01 has its own bodhi-tree cover; the next-episode hook (slide 9) moves out of the IG set.
 FIX 1 (8 Dec, Reviewer FAIL 8.0): caption headline; numbered rules one per line (TT 07, ig/08-09) + sweeper hand-off line on TT 07, darker 07; bottle script removed (03); IG 03 zebra line back; all car shots mirrored to right-hand drive, keep left; readable pale shape in the cover mirror; new IG cover.
+FIX 2 (8 Dec, Reviewer PASS 8.9 polish): TT 07 hand-off in past tense; ig/09 on the tree-roots shot; bottles darkened (no smear). The hand-off line does not fit ig/09 within 470 px, so it stays on TT 07 only.
 Self-score: 8.8/10 (TTP; Reviewer still to check).
 QA: passed (contact sheet checked)
