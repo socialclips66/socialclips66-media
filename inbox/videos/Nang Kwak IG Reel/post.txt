@@ -2,7 +2,7 @@ STATUS: Ready to schedule (Instagram only, 10 Dec 19:13; GROWTH-PLAN decision 4 
 Type: Instagram Reel, slideshow of the 6 Dec Nang Kwak carousel (8 slides, 1080x1920, 28.4 s, H.264 30 fps, AAC 48 kHz)
 Series: Thailand's Sacred Mysteries (carousel, no part number)
 Title: The Lady Who Calls Money Into Thai Shops
-Source slides: media carousels/2026-12-06-nang-kwak/ (unchanged text and story)
+Source slides: media carousels/2026-12-06-nang-kwak/ (unchanged text and story; slide 1 without the SWIPE pill)
 
 CAPTION:
 Every Thai shop keeps her by the till. Most visitors never notice.
@@ -30,8 +30,8 @@ SOURCES (claims unchanged from the 6 Dec carousel; same sources):
 - https://thethaiger.com/guides/best-of/lifestyle/lucky-cat-thailand-maneki-neko-meaning
 
 Build: studio images/reels/nang_kwak_reel.py; contact sheet studio images/contact_reel_nang_kwak.jpg (frames every 2 s, Reels safe lines y1560 and x930 drawn).
-Score: 8.8/10 (hook/cover 8.5, reading time 9, motion 9, sound 8.5, caption 9, rules 9)
-Note: the cover still shows the carousel's "SWIPE >>" pill (text unchanged by brief).
+Score: 8.9/10 (hook/cover 9, reading time 9, motion 9, sound 8.5, caption 9, rules 9)
+Slide 1: re-rendered without the carousel's "SWIPE >>" pill (SMM, 7 Dec; layout fix, words unchanged), studio images/art/nang-kwak/reel/01_no_swipe.jpg. Slides 2-8 are the posted files.
 QA: passed (contact sheet checked)
 Series: Thailand's Sacred Mysteries
 Made by: TTP, 7 Dec 2026.
