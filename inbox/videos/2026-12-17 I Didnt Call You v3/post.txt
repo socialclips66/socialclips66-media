@@ -1,4 +1,4 @@
-STATUS: built 9 Dec 01:35 SGT, first delivery. Not booked; SMM reviews and books.
+STATUS: (FIX 1) built 9 Dec ~02:15 SGT after Reviewer FAIL 8.4: word captions off under the "SHOULD HE WAIT?" panel (42.2-43.4 s); new feet_bed still from Flow (Beam ref): grey bare feet at the foot of his mattress, lit warm from the half-open door, brightest thing in the frame, figure above the ankles lost in dark, Beam frozen staring; zoom only, no fill strip or seam (53.05-55.67 s); mum_asleep and mum_eyes regenerated with mum_ref (same thin face and bun; blank still stare, mouth in shadow) (26.3-30.3 s). 59.7 s, -14.5 LUFS. Not booked; SMM reviews and books.
 Type: TikTok video, 1080x1920, 59.7 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
 Series: Thai Ghost Files, Part 29
 Title: It Called Him In Grandma's Voice
@@ -17,9 +17,9 @@ Thai Ghost Files, Part 29
 
 Booking: isAigc true, autoAddMusic false
 
-ART: 16 Google Flow stills (free, 0 credits, never Upgrade/4K), true 2K. Three shots graded to night (work/grade_night.py); feet still shifted 200 px left (work/lift_feet.py). No King, no cash, no logos, no text in the art; the ghost is only feet and a voice.
+ART: 16 Google Flow stills (free, 0 credits, never Upgrade/4K), true 2K. Three shots graded to night (work/grade_night.py); feet_bed and mum_eyes graded in work/grade_fix1.py (feet brightest; mouth in shadow). No fill strips, no seams. No King, no cash, no logos, no text in the art; the ghost is only feet and a voice.
 SOUND: Cruz take 1, all 121 words right on asr; voice ends 54.84 s; -14.5 LUFS, peak -3.0 dBFS.
-CHECKS: contact sheet (contact_sheet.jpg, one frame every 2.5 s) checked at phone size; ffprobe 1080x1920 30 fps 59.7 s; build QA found no black or frozen spans.
+CHECKS: contact sheet (contact_sheet.jpg, one frame every 2.5 s) checked at phone size; ffprobe 1080x1920 30 fps 59.7 s; build QA found no black or frozen spans. FIX 1: frames every 0.5 s checked at full size through 26.4-29.9 s (mum faces), 42.3-43.3 s (panel, no word captions under it) and 53.1-55.6 s (feet: 5 toes each, no warping; Beam's eyes at y ~1490, above y 1520; ending panel y 700-1030 clear of feet and face); 390 px contact sheet redone.
 QA: passed (contact sheet checked)
 Series: Thai Ghost Files, Part 29
 Made by: SMM worker (Track B), finished by SMM, 9 Dec 2026.
