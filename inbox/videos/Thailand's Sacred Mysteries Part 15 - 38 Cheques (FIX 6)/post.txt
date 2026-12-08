@@ -1,0 +1,20 @@
+564 real amulets went out. 38 cheques came back.
+Would you have taken the cheques?
+Send this to someone who still accepts cheques.
+
+Fact check 🔎 True story: Nakhon Sawan, Thailand, 2024 (Bangkok Post, Thairath, MGR Online, court verdict 9 Apr 2024). AI-generated scenes. Full story on our YouTube.
+
+Thailand's Sacred Mysteries, Part 15
+#thailand #amulet #thaiamulet #truestory #collectibles
+
+Series: Thailand's Sacred Mysteries, Part 15
+Post name: Thailand's Sacred Mysteries Part 15 - 38 Cheques (FIX 6)
+Full episode: Thai Money Mysteries #2 "49 of 50" (YouTube, https://youtu.be/ygMYRrBFxqE; set it as the Short's Related video)
+Slot: TikTok Wed 16 Dec 10:00 (Buffer, SMM rebooks)
+AI label: on (isAigc: true)
+Sources:
+- Story: Bangkok Post, Thairath (26 May 2024), MGR Online (as in the episode description)
+- Court verdict 9 Apr 2024: CH-News Thailand, 26 May 2024
+- Cheque Act B.E. 2534 (1991) s.4 (Tilleke & Gibbins)
+- Thai PBS World, 20 Sep 2024, Cabinet endorses removing criminal liability for bad cheques: https://old.thaipbsworld.com/cabinet-endorses-removing-criminal-liability-from-writing-bad-cheques
+QA: passed (contact sheet checked: 390 px sheet every 2 s, full-size frames at 0/3.7/19/38/41/44 s, -13.9 LUFS, true peak -1.6 dBTP, no dips under -45 dB except the final fade, ASR of the re-voiced sentence matches)
