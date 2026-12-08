@@ -1,0 +1,27 @@
+STATUS: Ready for the Reviewer (do not book before the Reviewer passes it). Slot: Sat 12 Dec 18:30.
+Type: TikTok video, 1080x1920, 54.3 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+Series: Thai Ghost Files, Part 25
+Title: She Took Off Her Boots. Something Got In.
+Brief: studio videos/briefs/2026-12-08-phi-pop-v2-flow.md; storyline images/briefs/2026-12-08-storyline-phi-pop-v2.md (v1.5, Reviewer PASS 8.9)
+
+CAPTION:
+She kicked off her boots to save her rice. A week later, the village blamed a ghost.
+In 2017, a real Isan village paid 124 baht a house to catch phi pop.
+Would you walk it barefoot? 👇
+Boots in floodwater, soap after, and a doctor if a fever comes within 2 weeks.
+Send this to someone who works the fields.
+
+Fact check 🔎 Kalasin village 2017: phi pop ceremony and a grass barrier at the gate (Thairath, Thai PBS); 2 of the 4 who were lost tested positive for leptospirosis and the others had other illnesses (Thai PBS). Dao is a dramatised character. AI-generated scenes.
+
+Thai Ghost Files, Part 25
+#thaighost #phipop #isan #thailand #thaiculture
+
+Booking: isAigc true
+
+ON SCREEN: ribbon "THAI GHOST FILES · PART 25" (0-5 s); hook "SHE TOOK OFF / HER BOOTS. / SOMETHING GOT IN."; BELIEF badge "Phi pop gets in through bare feet" + "THEY SAY..." card; "CHAPTER 1 · THE FIELD"; "CHAPTER 2 · THE FEVER"; FACT badge "Kalasin, 2017: a real village" + FACT card "2017, Kalasin: a real village blamed phi pop. Every house paid 124 baht to catch it."; question "WOULD YOU LET THE HEALER NEAR HER? 👇" (31.0 s, 57%); twist flash cut 33.55 s with "BASED ON A TRUE STORY · KALASIN, 2017" + FACT badge "Officers tested the sick"; SCREEN card "It lives in floodwater. Calf pain. Red eyes. Two of its signs."; "WOULD YOU WALK IT BAREFOOT? 👇"; THE END?; STAY SAFE "1. Boots in floodwater. 2. Soap after. 3. Fever within 2 weeks? See a doctor. Say you waded."; "NEXT: the ghost that sits on your chest." held to the end. Word captions throughout (Phi pop spelled on screen; "Pee pop" only in the voice script).
+SOUND: voice Cruz (AI Studio, style box per ANIMATION-STANDARD), synthesized drone + far rain/insects, floodwater slosh, cut whooshes, low pulse into the twist, soft hit on the flash cut. No music track. Voice at least 7 dB over the bed everywhere (worst 7.3 dB). -14.3 LUFS, peak -3.1 dBFS.
+ART: 13 Google Flow stills (Nano Banana, free, 8 Dec), 6 at 2K, 7 at 1K upscaled locally (Lanczos + light sharpen). Faces checked at full size: grandma, shutter eyes, gate healer, hall officers; no warping. No cash, no King, no logos.
+CHECKS: ffprobe 1080x1920 30/1, 54.300 s; freeze/black detect: none; contact sheet with safe lines at 390 px (studio videos/shorts/phi-pop-v2/out/contact_sheet.jpg, not committed): no marks above y 190, below y 1520 or right of x 920 in y 840-1600.
+QA: passed (contact sheet checked)
+Series: Thai Ghost Files, Part 25
+Made by: SMM worker (Track B), 8 Dec 2026.
