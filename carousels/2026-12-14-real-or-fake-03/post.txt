@@ -16,7 +16,18 @@ Fact check 🔎 FACT: the Wat Rakang Somdej called "Uncle Phut" is estimated at 
 Real or Fake?, Part 3
 #thaiamulet #amulet #phrasomdej #thailand #collectibles
 
-Instagram note: the IG set skips slide 9 (10-slide cap after splitting slides 2 and 7 for the 470 px text limit). Put the Part 4 hook in the IG caption: "Part 4: who would fool the head of an amulet association?"
+=== Instagram caption ===
+One amulet is estimated at 100 million baht. How would you know yours is real?
+Swipe to see why every mark wasn't enough.
+Would you have paid? 👇
+📌 Save this before you buy a famous amulet, and send it to the friend who trusts a checklist.
+Part 4: who would fool the head of an amulet association?
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Dramatised story, real facts (Thairath, 2 Sep 2026). Not every seller of an old amulet is dishonest. AI-generated scenes.
+Real or Fake?, Part 3
+#thaiamulet #amulet #phrasomdej #thailand #collectibles
+
+(IG set: 10 slides; slide 9 is not in it, its Part 4 hook is in the caption above.)
 
 Sources (checked 8 Dec 2026; Firecrawl out of credits, read with WebFetch):
 - Thairath, 2 Sep 2026, "Decoding the Wat Rakang Somdej Amulet ... Uncle Phut": https://en.thairath.co.th/lifestyle/amulet/2956888
@@ -24,7 +35,8 @@ Sources (checked 8 Dec 2026; Firecrawl out of credits, read with WebFetch):
 - Buyer checks: Chiang Mai City Life, 23 Sep 2020 (association head: demand provenance, consult experts, avoid buying online): https://www.chiangmaicitylife.com/citynews/local/victims-say-they-lost-ten-million-baht-in-amulet-scam
 - Thaiger, 14 May 2024 (seller "guaranteed" authenticity of a fake sold online): https://thethaiger.com/news/national/bangkok-scam-youth-nabbed-for-fake-amulet-auction
 - Certificate check: Part 1 sources; Thairath amulet section https://en.thairath.co.th/lifestyle/amulet/2899524
-Notes: buyer and seller invented, labelled DRAMATISED STORY · REAL FACTS. The Uncle Phut owner is not named. All tablets are generic Flow illustrations (not a real mould); no monk, no King, no cash; seller's hands only; the printed list and the magazine pages are blurred and illegible. On-screen changes for layout only: slide 6 emoji dropped (no glyph; kept in caption); slide 8 question is the title and repeated in full in the sub. IG copy cut to fit 470 px (see spec ig_body).
-Score: TTP self-score 8.8 (8 Dec); Reviewer to grade.
+Notes: buyer and seller invented, labelled DRAMATISED STORY · REAL FACTS. The Uncle Phut owner is not named. All tablets are generic Flow illustrations (not a real mould); no monk, no King, no cash; seller's hands only; the printed list and the magazine pages are blurred and illegible. On-screen changes for layout only: slide 6 emoji dropped (no glyph; kept in caption); slide 8 title "ONE SENTENCE." (SMM), the question ends the body. IG copy per SMM (FIX 1).
+FIX 1, 8 Dec (Reviewer TT 8.9 PASS / IG 8.0 FAIL; SMM fix list): ig/03 FACT pill removed (CHAPTER 1 only); IG 04/05/06 copy per SMM (IG 04 runs 4 rows: "Old families don't know prices, he thought." is too wide for one row at 50 px); slide 3 (TT + IG) new Flow take: the buyer's tablet with its seated-figure relief, same design as 06; slide 4 (TT + IG) new Flow take with the same stepped-base tablet, papers blurred so nothing reads; TT 08 / IG 10 title "ONE SENTENCE.", body ends on "Who owned it before you?". Instagram caption added.
+Score: TTP self-score 8.9 (8 Dec, FIX 1); Reviewer to grade.
 QA: passed (contact sheet checked) - TT and IG sheets at 390 px with safe lines: studio images/art/real-or-fake-03/qa/
 Made by: TTP, 8 Dec 2026 (spec images/carousel_specs/2026-12-14-real-or-fake-03-bold.py, build images/art/real-or-fake-03/build.sh)
