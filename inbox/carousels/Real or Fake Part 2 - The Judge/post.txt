@@ -31,8 +31,8 @@ Based on a true story, the lender's account (MGR Online, 30 May 2024). No court 
 - CH-News, 27 May 2024 (opened): https://www.ch-newsthailand.com/87432/  (Cheque Act, 9 Apr 2024, 4 years; fled to Laos Jan 2024; handed back 25 May 2024)
 - Part 3 teaser, Thairath amulet column, 2 Sep 2026: https://en.thairath.co.th/lifestyle/amulet/2956888 ("valued at around 100 million baht")
 
-Art: Google Flow (cover, ledger, lab, judging table); slides 3-4, 7-9 are crops of the same takes. No cash, no banknotes, no faces (borrower seen from behind only). Horror grade applied.
+Art: Google Flow (cover, ledger, hand passing a cased amulet, stamped cheques, lab, judging table); slides 7-9 are crops of the same takes. 8 Dec fix: new Flow takes for slides 3 and 4 (hands checked at full size; a "$" on the cheque retouched out). No cash, no banknotes, no faces (borrower seen from behind only). Horror grade applied.
 Spec: socialclips66-studio images/carousel_specs/2026-12-12-real-or-fake-02-bold.py
-Contact sheets (studio repo): images/art/real-or-fake-02/qa/contact_390.jpg, contact_safe_lines.jpg, ig_contact_390.jpg
-TTP self-score: 8.8/10 (v2 after Reviewer: TikTok PASS 8.8; IG set and IG caption fixed per Reviewer list, 7 Dec)
+Contact sheets (studio repo, 8 Dec fix): images/art/real-or-fake-02/qa/contact_safe_lines_v3.jpg, ig_contact_390_v3.jpg
+TTP self-score: 8.8/10 (v3, 8 Dec, after Reviewer FAIL TT 8.0 / IG 8.6: cover hook 100 px with outline, IG 02-03 copy, TT 6 head clear, TT 8 IG framing, new art for 3-4)
 QA: passed (contact sheet checked)
