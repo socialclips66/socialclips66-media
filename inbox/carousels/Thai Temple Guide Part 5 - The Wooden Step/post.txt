@@ -11,7 +11,7 @@ Would you have noticed the sign? Yes or no 👇
 Save this for your Thailand trip 📌
 Send this to the friend who takes temple selfies.
 
-Fact check 🔎 FACT: step over, never on, the temple threshold (Tourism Authority of Thailand). BELIEF: a guardian spirit lives in the threshold (Thailand Foundation, 2024; Thairath, 2026). FACT: the raised sill kept water, dust and animals out of wooden houses (Thairath, 2026). FACT: Grand Palace dress code (official site). FACT: two tourists were detained and fined in 2017 over disrespectful photos at Wat Arun (The Star, 29 Nov 2017). The visitor's scenes are dramatised. AI-generated images.
+Fact check 🔎 FACT: step over, never on, the temple threshold (Tourism Authority of Thailand). BELIEF: a guardian spirit lives in the threshold (Thailand Foundation, 2024; Thairath, 2026). FACT: the raised sill kept water, dust and animals out of wooden houses (Thairath, 2026). FACT: Grand Palace dress code (official site). FACT: two tourists were detained and fined in 2017 over disrespectful photos at a Bangkok temple (The Star, 29 Nov 2017). The visitor's scenes are dramatised. AI-generated scenes.
 
 Thai Temple Guide, Part 5
 #thailand #thaitemple #templeetiquette #travelthailand #thaiculture
@@ -23,7 +23,7 @@ Part 6 next: the one thing you should never do with your back to a Buddha.
 Would you have noticed the sign? Yes or no?
 Save this for your Thailand trip 📌
 Follow @socialclips66 for a new Thai mystery every night 🕯️
-Belief and facts: Tourism Authority of Thailand, Thailand Foundation, Thairath, Grand Palace official site, The Star (2017). The visitor's scenes are dramatised. AI-generated images.
+Why the sill matters: in old raised wooden houses it also kept out water, dust and crawling animals (Thairath). Belief and facts: Tourism Authority of Thailand, Thailand Foundation, Thairath, Grand Palace official site, The Star (2017). The visitor's scenes are dramatised. AI-generated scenes.
 #thailand #thaitemple #templeetiquette #travelthailand #thaiculture
 
 === Sources ===
@@ -37,10 +37,10 @@ Belief and facts: Tourism Authority of Thailand, Thailand Foundation, Thairath, 
 Notes:
 - Slide 7 (7 rules) runs over two TikTok slides (07 rules 1-3, 08 rules 4-7): the storyline's words do not fit one 9:16 slide at the 50 px body minimum. So the TikTok set has 10 slides, words unchanged.
 - On-screen "Would you have stepped on it? 👇": emoji left off the slide (Montserrat has no emoji glyph); the words are unchanged.
-- IG rules lines are shortened ("shrines" for "sacred things"; "or a person", the robe and the offering detail and the shoes nuance dropped) to fit 470 px; SMM to approve or supply lines.
-- IG set: 10 slides (cover, 2, 3, 4, 5, slide 6 split BELIEF/FACT, rules 1-3, rules 4-7, end). Part 6 hook moved to the IG caption (10-slide cap). IG body copy shortened from the storyline's words (1-2 lines per slide); SMM to approve.
+- IG rule lines (SMM-approved 8 Dec): 1. Step over the sill, never on it. 2. Shoes off in Buddha halls. 3. Cover shoulders and knees. 4. Never point feet at a Buddha or people. 5. Never touch anyone's head. 6. Walk clockwise round shrines. 7. Women: never touch a monk; set offerings down.
+- IG set (fix pass 8 Dec): 10 slides = cover, 02, 03, 04, 05, 06 BELIEF, rules 1-3, rules 4-5, rules 6-7, 10 THE END?|FACT. The approved longer rules 4 and 7 need 6 lines, so rules 4-7 run over two IG slides; to stay at the 10-item Instagram API cap, the house-sill FACT moved from its own IG slide to the IG caption, and IG 10 drops "A stare is the gentle version." (the headline THE GENTLE VERSION carries it; 2017 line + end question kept verbatim). IG 04 drops "Then at him." (470 px cap, as SMM allowed). Part 6 hook in the IG caption.
 - No real temple named on screen except "Grand Palace" (rule 3) and "a Bangkok temple" (slide 9). No monks, the elder's face not shown, no King, no banknotes, no "luck"/"blessing".
-- Art: Google Flow (Nano Banana 2.1, 9:16, 2K upscales), 2 takes per shot, better kept; slide 3 regenerated so the visitor wears the gate outfit (black tee, olive backpack); end slide = empty hall (a back-to-the-Buddha pose would give away Part 6); feet and hands checked at full size (5 toes on every foot). IG 06b uses the second sill take (1K).
+- Art: Google Flow (Nano Banana 2.1, 9:16, 2K), 2 takes per shot, better kept. Fix pass 8 Dec: 02/03/04 = same man (black tee, olive canvas backpack; barefoot on the sill in 03 and 04); 03 adds kneeling worshippers' heads (backs only); 04 head-shaking man faces away, elder's foot kept in floor shadow; 09 = empty carved sill at night (no stairs after the two shoe/stair rules slides); end slide = empty hall. Feet and hands checked at full size.
 Spec: socialclips66-studio images/carousel_specs/2026-12-08-temple-guide-05-bold.py
 Contact sheets (studio repo): images/art/temple-guide-05/sheets/contact_tt_390_safe.jpg, contact_ig_390.jpg
 TTP self-score: 8.8/10
