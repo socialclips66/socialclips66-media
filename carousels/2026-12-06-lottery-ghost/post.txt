@@ -35,3 +35,4 @@ QA: passed (contact sheet checked) - safe lines y190/y1520/x920 clear on all 8 s
 Made by: TTP (cloud), 4 Dec 2026.
 
 IG cover v2 (7 Dec): 8.9 (object large and lit in the top 60%, title at the bottom, BELIEF tag; brief 2026-12-07-ttp-ig-covers-lottery-takrut). Only ig/01.jpg changed; words, slides 2-8 and the TikTok set unchanged.
+IG cover v2 FIX (8 Dec, after Reviewer FAIL 8.5): self-score 8.9. New Draw Things art (FLUX schnell, seed 1205): turmeric-yellow powder pressed into the bark under a hand, red/yellow cloth and marigold garlands on the trunk, candlelight from below; native 1024x1280 (no upscale smear); no SWIPE pill on IG (text block starts ~y 830). Title, yellow LOTTERY NUMBERS., BELIEF pill and sub unchanged. No digits, text, cash or King.
