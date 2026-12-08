@@ -32,14 +32,15 @@ Belief and facts: Tourism Authority of Thailand, Thailand Foundation, Thairath, 
 - Thairath, 16 Jul 2026 (sill as home of guardian spirits; "misfortune"; practical origin in raised wooden houses: water, dust, crawling animals): https://en.thairath.co.th/lifestyle/culture/2945914
 - Grand Palace official site (no sleeveless, see-through, short or torn clothes): https://royalgrandpalace.th/en/visit/practical-information
 - The Star, 29 Nov 2017 (two tourists detained at a Bangkok airport and fined over photos at Wat Arun): https://www.thestar.com.my/news/regional/2017/11/29/us-tourists-held-for-baring-bums-at-bangkoks-famous-wat-arun
-- TTP re-check 8 Dec (Firecrawl out of credits, WebSearch used): 2017 case confirmed by multiple outlets (detained at Don Mueang airport, fined, Fortune / CBS / SCMP / Bangkok Post); threshold belief confirmed (TAT, Thailand Foundation, Thairath listed in results). Thairath practical-origin line taken from SMM's research file (docs/research/2026-12-08-storyline-facts.md, section A); not re-opened today.
+- TTP re-check 8 Dec (Firecrawl out of credits; pages opened with WebFetch): Thairath ("misfortune", and the sill kept out "water, dust, soil debris, reptiles" in raised wooden houses), TAT ("stepped over and not on"; feet; clockwise; women/monks, pass via a man or set it down), Thailand Foundation (guardian spirit; shoes off where Buddha images are housed, may stay on in the grounds; feet; heads), Grand Palace page (no sleeveless, see-through, short, torn ... ) all confirmed. 2017 case confirmed by WebSearch (detained at Don Mueang airport, fined; Fortune, CBS, SCMP, Bangkok Post).
 
 Notes:
 - Slide 7 (7 rules) runs over two TikTok slides (07 rules 1-3, 08 rules 4-7): the storyline's words do not fit one 9:16 slide at the 50 px body minimum. So the TikTok set has 10 slides, words unchanged.
 - On-screen "Would you have stepped on it? 👇": emoji left off the slide (Montserrat has no emoji glyph); the words are unchanged.
+- IG rules lines are shortened ("shrines" for "sacred things"; "or a person", the robe and the offering detail and the shoes nuance dropped) to fit 470 px; SMM to approve or supply lines.
 - IG set: 10 slides (cover, 2, 3, 4, 5, slide 6 split BELIEF/FACT, rules 1-3, rules 4-7, end). Part 6 hook moved to the IG caption (10-slide cap). IG body copy shortened from the storyline's words (1-2 lines per slide); SMM to approve.
 - No real temple named on screen except "Grand Palace" (rule 3) and "a Bangkok temple" (slide 9). No monks, the elder's face not shown, no King, no banknotes, no "luck"/"blessing".
-- Art: Google Flow (Nano Banana 2.1, 9:16, 2K upscales), 2 takes per shot, better kept; feet and hands checked at full size (5 toes on every foot). IG 06b uses the second sill take (1K).
+- Art: Google Flow (Nano Banana 2.1, 9:16, 2K upscales), 2 takes per shot, better kept; slide 3 regenerated so the visitor wears the gate outfit (black tee, olive backpack); end slide = empty hall (a back-to-the-Buddha pose would give away Part 6); feet and hands checked at full size (5 toes on every foot). IG 06b uses the second sill take (1K).
 Spec: socialclips66-studio images/carousel_specs/2026-12-08-temple-guide-05-bold.py
 Contact sheets (studio repo): images/art/temple-guide-05/sheets/contact_tt_390_safe.jpg, contact_ig_390.jpg
 TTP self-score: 8.8/10
