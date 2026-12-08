@@ -1,0 +1,27 @@
+STATUS: DELIVERED for review, not booked. Built 9 Dec 2026 ~06:10 SGT by the SMM Track B worker. Slot: Tue 22 Dec 18:30 SGT (SMM books after Reviewer PASS 8.8+ and the SMM look check). Instagram Reel 23 Dec.
+Type: TikTok video, 1080x1920, 55.5 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+Series: Thai Ghost Files, Part 30
+Title: This Thai Ghost Starts as a Root
+Brief: studio videos/briefs/2026-12-12-phi-phong-v5-flow.md; storyline images/briefs/2026-12-08-storyline-phi-phong-v3.md (v5d, Reviewer PASS 8.8, approved by Gaston 8 Dec)
+
+CAPTION:
+This Thai ghost starts as a root the seller sold cheap.
+Her husband potted it by their bed. In northern Thailand they call it Phi Phong. Watch the pot.
+Would you buy it? 👇
+Send this to the friend who buys every plant they see.
+
+Fact check 🔎 A northern Thai folk belief (Thai Wikipedia, ผีโพง): a certain wan turns its keeper into Phi Phong. Noi, Mek, Grandma, her saying and everything that happens to them are dramatised. AI-generated scenes.
+
+Thai Ghost Files, Part 30
+#thaighost #phiphong #northernthailand #thailand #thaiculture
+
+Booking: isAigc true, autoAddMusic false
+
+ART: 18 Google Flow stills (project "Dec 09 - 05:25"; free, 0 credits, never Upgrade/4K), true 2K. Hero refs for Noi, Mek and Grandma used as the image reference for every shot of them; the root look locked on the cover and passed as the ingredient for every later root shot. potting_a/potting_b are two Flow edits of the same potting still (leaves upright / the tallest leaf arcing toward Noi in the doorway), joined by a 0.6 s dissolve (work/post.py). One grade for all (work/grade.py): cold, desaturated, crushed blacks; the oil lamp and the green glow kept at full strength; soft shadows over bodies in the right rail and Noi's lower hand on the veranda; grip_dark = the grip still with every green tint removed, then 0.35-0.6x brightness (the light goes out). The nose light breathes in a post-pass on its own pixels (1.4 s, no box). No King, no cash, no logos, no text in the art, no gore; the ghost is only a glow at the nose and the breath.
+SOUND: Cruz take 3 of 3, all 113 words heard right on asr (Pee Pohng as "Peepong", Noi as "Noy", Mek as "Mech", mapped in words.py); voice ends 48.87 s; -14.1 LUFS, peak -3.0 dBFS. Drone, insects, canal drips under the wet hand, a splash on the throw, a faint glow tone breathing with the nose light, silence 37.80-38.25 s then a low hit on the cut to dark.
+CHECKS: overlay_check.py with measured face/hand/arm boxes for every shot (4 shots explicitly "none"): 0 overlaps. Frames every 0.5 s viewed at full size through every face and hand shot (3.8-42.35 s). Root/glow crop sheet (work/root_sheet.py): one pale twisted root and one cold green in every shot. 390 px contact sheet (contact_sheet.jpg) checked with the safe lines: nothing marked above y 190 or below y 1520, nothing right of x 920 in y 840-1600 (bodies there sit in graded shadow); hands and faces above y 1520. Silent cards: THE END? + rules + BELIEF 3.0 s, next card 2.75 s (9 words). Captions off under every panel and on hand close-ups. ffprobe 1080x1920 30 fps 55.45 s; build QA found no black or frozen spans.
+QA: passed (contact sheet checked)
+Series: Thai Ghost Files, Part 30
+Made by: SMM worker (Track B), 9 Dec 2026.
+
+Sources: Thai Wikipedia, ผีโพง (all BELIEF: the wan, the firefly light at the nostrils, normal by day and roaming at night, passing it on through saliva, death once named), https://th.wikipedia.org/wiki/ผีโพง; TrueID Intrend (Phrae), "เรื่องเล่าของ โพงไพร" (the nose light, normal by day, death once called out), https://intrend.trueid.net/north/phrae/เรื่องเล่าของ-โพงไพร-trueidintrend_7805. Dramatised: Noi, Mek, Grandma, her saying "Name one, he's gone. Or you're next.", every quoted line, the market, the canal, the empty mat and the shoot.
