@@ -1,0 +1,28 @@
+STATUS: DRAFT for SMM, not reviewed, not booked. Slot Tue 15 Dec 18:30 SGT; Instagram Reel 16 Dec.
+Type: TikTok video, 1080x1920, 58.7 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+Series: Thai Ghost Files, Part 27
+Title: He Brought the Stump Home
+Brief: studio videos/briefs/2026-12-08-stump-v2-flow.md; storyline images/briefs/2026-12-08-storyline-stump-v2.md (v2.4, Reviewer PASS 8.8)
+
+CAPTION:
+He snapped the shoot off the dead stump. By morning, it was back.
+A real family in Buriram brought one home this year. It ended up at a temple.
+Would you keep it? 👇
+Send this to the friend who collects driftwood.
+
+Fact check 🔎 Nang Rong, Buriram (Workpoint News, Nov 2026); the navy's Mae Ya Nang homage (The Nation, 2019). Lung Chai is a dramatised character. AI-generated scenes.
+
+Thai Ghost Files, Part 27
+#thaighost #thaighoststory #isan #thailand #thaiculture
+
+Booking: isAigc true
+
+ON SCREEN: ribbon "THAI GHOST FILES · PART 27" (0-3.8 s); hook "HE CUT IT OFF. / IT GREW BACK / BY MORNING." over the stump with the new shoot and the snapped shoot on its cut top; "THEY SAY..." card + BELIEF badge "Old takhian belongs to someone" and speaker tag "HIS WIFE:" (7.3 s); "CHAPTER 1: THE STUMP" + speaker tag "LUNG CHAI:" (11.2 s); "She'd never gone against him." (13.9 s); calm boat beat 15.4-20.2 s: BELIEF "She stays in the wood. Even boats.", FACT "In 2019, Thailand's navy honoured the boat spirit."; question "SPIRIT OR CHANCE? 👇" (34.4 s); flash cut 36.7 s, then "CHAPTER 2: GIVING HER BACK" (36.9 s); "WOULD YOU KEEP IT? 👇" (52.5 s); THE END? with STAY SAFE "1. Leave wood from spirit trees. 2. Ask first. 3. Already took it? Give it back, with respect." (54.5-57.5 s); "Next Ghost File: something woke him at the curve." (57.5 s to the end). Word captions throughout (takhian and Nang Ta-khian spelled on screen; "tah-KEE-un" only in the voice script). No Buriram on screen.
+SOUND: voice Cruz (Google AI Studio speech, standard settings), trimmed to 0.5 s gaps with two held silences (6.2 s after "Nobody lives in it", 0.7 s after "steps"), leveled with level_voice.py. Music and every effect (cut whooshes, snap crack, dog growls, faint humming, scooter clatter, wooden thud, heartbeat 31-36 s, reverse swell + sub hit at the 36.7 s flash, C# drone, crickets, river lapping, temple bells) synthesized in audio_v3.py: original, nothing downloaded. Music drops out around the flash. Ducked under the voice (worst voiced margin 7.6 dB at 3.5 s, all others 10.5 dB+). -14.5 LUFS integrated, true peak -3.3 dBTP, LRA 12.1 LU (measured on video.mp4).
+ART: 17 Google Flow stills (Nano Banana 2.1, free, 0 credits, 8 Dec), all downloaded at true 2K 1536x2752, none upscaled locally. One face per character: hero portraits of Lung Chai and his wife were made first and used as the image reference for every shot of them (house, snap, pickup, bed, porch; wife, pickup cab, kneel). Nang Ta-khian is only a pale hand on the bark behind the candles, face never shown. Plain fishing boats, no insignia; pickup tailgate emblem patched out (art/raw/pickup_flow.jpg is the original). No cash, no King, no logos, no text in the art. Faces and hands checked at full size.
+CHECKS: 390 px contact sheet (one frame per shot plus every card) with safe lines: nothing above y=190 (ribbon top about y 385), no text below y=1520, nothing right of x=920 in 840-1600; no panel over a face. Full-size frames checked: cover and the pale hand at the stump; bed and end cards on the sheet. Captions never cross a cut (assert in captions.py, HARD_CUTS at every cut and the flash). ASR: all 108 words match the script. ffprobe 1080x1920 30 fps 58.7 s, faststart, no black or frozen spans. Captions read on the sheet with no sound; not watched end to end with sound off.
+QA: passed (contact sheet checked)
+Series: Thai Ghost Files, Part 27
+Made by: SMM worker (Track B), 8 Dec 2026.
+
+Sources: Workpoint News, 6 Nov 2026, the Nang Rong family case (https://www.workpointtv.com/news/video/15782); The Nation, 2019, the Royal Thai Navy's Mae Ya Nang homage (https://www.nationthailand.com/news/30379342); Mae Ya Nang (https://en.wikipedia.org/wiki/Mae_Yanang); Nang Ta-khian (https://en.wikipedia.org/wiki/Nang_Takian).
