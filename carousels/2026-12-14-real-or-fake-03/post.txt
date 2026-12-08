@@ -1,0 +1,30 @@
+Type: carousel (9 slides TikTok 9:16; 10 slides Instagram 4:5 in ig/)
+Series: Real or Fake?, Part 3
+Title: Real or Fake? Part 3: The Checklist
+Slot: TikTok Mon 14 Dec 2026 21:00 SGT. Instagram the day after via ig-queue (SMM books).
+AI label on (isAigc: true / Buffer "AI-Generated").
+
+Caption (TikTok):
+One amulet is estimated at 100 million baht. How would you know yours is real?
+He checked every mark himself. Swipe to see why that wasn't enough.
+Would you have paid? Yes or no 👇
+Save this before you buy a famous amulet 📌
+Send this to the friend who trusts a checklist.
+
+Fact check 🔎 FACT: the Wat Rakang Somdej called "Uncle Phut" is estimated at around 100 million baht and has been kept by the same owner since 1977 (Thairath, 2 Sep 2026). The buyer and seller are a dramatised story, not a real case. Not every seller of an old amulet is dishonest; check before you pay. AI-generated scenes.
+
+Real or Fake?, Part 3
+#thaiamulet #amulet #phrasomdej #thailand #collectibles
+
+Instagram note: the IG set skips slide 9 (10-slide cap after splitting slides 2 and 7 for the 470 px text limit). Put the Part 4 hook in the IG caption: "Part 4: who would fool the head of an amulet association?"
+
+Sources (checked 8 Dec 2026; Firecrawl out of credits, read with WebFetch):
+- Thairath, 2 Sep 2026, "Decoding the Wat Rakang Somdej Amulet ... Uncle Phut": https://en.thairath.co.th/lifestyle/amulet/2956888
+  ("around 100 million baht"; enshrined by the same owner "since 1977"; marks published in a collectors' magazine in 1996; the article prints 11 key + 6 additional defects = 17 points, for one mould subtype)
+- Buyer checks: Chiang Mai City Life, 23 Sep 2020 (association head: demand provenance, consult experts, avoid buying online): https://www.chiangmaicitylife.com/citynews/local/victims-say-they-lost-ten-million-baht-in-amulet-scam
+- Thaiger, 14 May 2024 (seller "guaranteed" authenticity of a fake sold online): https://thethaiger.com/news/national/bangkok-scam-youth-nabbed-for-fake-amulet-auction
+- Certificate check: Part 1 sources; Thairath amulet section https://en.thairath.co.th/lifestyle/amulet/2899524
+Notes: buyer and seller invented, labelled DRAMATISED STORY · REAL FACTS. The Uncle Phut owner is not named. All tablets are generic Flow illustrations (not a real mould); no monk, no King, no cash; seller's hands only; the printed list and the magazine pages are blurred and illegible. On-screen changes for layout only: slide 6 emoji dropped (no glyph; kept in caption); slide 8 question is the title and repeated in full in the sub. IG copy cut to fit 470 px (see spec ig_body).
+Score: TTP self-score 8.8 (8 Dec); Reviewer to grade.
+QA: passed (contact sheet checked) - TT and IG sheets at 390 px with safe lines: studio images/art/real-or-fake-03/qa/
+Made by: TTP, 8 Dec 2026 (spec images/carousel_specs/2026-12-14-real-or-fake-03-bold.py, build images/art/real-or-fake-03/build.sh)
