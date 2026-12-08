@@ -1,5 +1,5 @@
-STATUS: FIX 1 after Reviewer FAIL 8.5 (caption spoiler, CHAPTER 2 hold, rat still, calves still) (do not book before the Reviewer passes it). Slot: Sat 12 Dec 18:30.
-Type: TikTok video, 1080x1920, 54.3 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+STATUS: Reviewer PASS 8.8 (8 Dec, FIX 1); caption hard cuts at 21.68 and 33.52 applied after review. QA: passed (contact sheet checked)
+Type: TikTok video, 1080x1920, 53.0 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
 Series: Thai Ghost Files, Part 25
 Title: She Took Off Her Boots. Something Got In.
 Brief: studio videos/briefs/2026-12-08-phi-pop-v2-flow.md; storyline images/briefs/2026-12-08-storyline-phi-pop-v2.md (v1.5, Reviewer PASS 8.9)
