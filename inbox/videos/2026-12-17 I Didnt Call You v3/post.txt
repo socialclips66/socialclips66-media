@@ -1,0 +1,27 @@
+STATUS: built 9 Dec 01:35 SGT, first delivery. Not booked; SMM reviews and books.
+Type: TikTok video, 1080x1920, 59.7 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+Series: Thai Ghost Files, Part 29
+Title: It Called Him In Grandma's Voice
+Brief: studio videos/briefs/2026-12-10-didnt-call-you-v3-flow.md; storyline images/briefs/2026-12-08-storyline-didnt-call-you-v3.md (Reviewer PASS 8.9, approved by Gaston)
+
+CAPTION:
+Ghosts call your name once. This one used Grandma's voice.
+His name came closer to his room each time.
+Should he wait? 👇
+Send this to the one who always says "yes?" in the dark.
+
+Fact check 🔎 A Thai folk belief told in online retellings (versions differ): a ghost calls your name only once. Riak khwan, calling a frightened soul back (Phya Anuman Rajadhon, Siam Society, 1962). Beam is a dramatised character. AI-generated scenes.
+
+Thai Ghost Files, Part 29
+#thaighost #thaibelief #thailand #thaiculture #isan
+
+Booking: isAigc true, autoAddMusic false
+
+ART: 16 Google Flow stills (free, 0 credits, never Upgrade/4K), true 2K. Three shots graded to night (work/grade_night.py); feet still shifted 200 px left (work/lift_feet.py). No King, no cash, no logos, no text in the art; the ghost is only feet and a voice.
+SOUND: Cruz take 1, all 121 words right on asr; voice ends 54.84 s; -14.5 LUFS, peak -3.0 dBFS.
+CHECKS: contact sheet (contact_sheet.jpg, one frame every 2.5 s) checked at phone size; ffprobe 1080x1920 30 fps 59.7 s; build QA found no black or frozen spans.
+QA: passed (contact sheet checked)
+Series: Thai Ghost Files, Part 29
+Made by: SMM worker (Track B), finished by SMM, 9 Dec 2026.
+
+Sources: Phya Anuman Rajadhon, "The Khwan and its Ceremonies", JSS 50.2 (1962), https://thesiamsociety.org/wp-content/uploads/1962/03/JSS_050_2d_PhyaAnumanRajadhon_KhwanAndItsCeremonies.pdf; Pantip 40841383 (AS TOLD BY, "I didn't call you"), https://pantip.com/topic/40841383; folk retellings of "a ghost calls once, a person calls twice" (BELIEF, versions differ): YouTube 4xY2Cww7RLM, TbSwDvmpXrY. Dramatised: Beam, every quoted line, the dog, the doorway scene, Grandma losing her voice, the second call.
