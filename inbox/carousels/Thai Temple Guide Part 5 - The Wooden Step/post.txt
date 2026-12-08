@@ -1,0 +1,46 @@
+Type: TikTok carousel (10 slides, 1080x1920) + Instagram 4:5 set (ig/01-10.jpg, 1080x1350, rebuilt, not cropped)
+Series: Thai Temple Guide, Part 5
+Title: Thai Temple Guide Part 5: The Wooden Step
+Booking: isAigc true (not booked; SMM books)
+Instagram: yes, day after TikTok (practical-rules carousel)
+
+=== TikTok caption (storyline v2.1, verbatim) ===
+He stood on one wooden step for a photo. An old woman stopped praying and walked away.
+Swipe to see why she moved away from him.
+Would you have noticed the sign? Yes or no 👇
+Save this for your Thailand trip 📌
+Send this to the friend who takes temple selfies.
+
+Fact check 🔎 FACT: step over, never on, the temple threshold (Tourism Authority of Thailand). BELIEF: a guardian spirit lives in the threshold (Thailand Foundation, 2024; Thairath, 2026). FACT: the raised sill kept water, dust and animals out of wooden houses (Thairath, 2026). FACT: Grand Palace dress code (official site). FACT: two tourists were detained and fined in 2017 over disrespectful photos at Wat Arun (The Star, 29 Nov 2017). The visitor's scenes are dramatised. AI-generated images.
+
+Thai Temple Guide, Part 5
+#thailand #thaitemple #templeetiquette #travelthailand #thaiculture
+
+=== Instagram caption (TTP draft from the storyline's words, IG formula; SMM to approve) ===
+He stood on one wooden step for a photo. An old woman stopped praying and walked away.
+Swipe to see why she moved away from him, then the 7 door rules for your next temple.
+Part 6 next: the one thing you should never do with your back to a Buddha.
+Would you have noticed the sign? Yes or no?
+Save this for your Thailand trip 📌
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Belief and facts: Tourism Authority of Thailand, Thailand Foundation, Thairath, Grand Palace official site, The Star (2017). The visitor's scenes are dramatised. AI-generated images.
+#thailand #thaitemple #templeetiquette #travelthailand #thaiculture
+
+=== Sources ===
+- Tourism Authority of Thailand (TAT News, Aug 2018), step over the threshold, shoes, feet, clockwise, women and monks: https://www.tatnews.org/2018/08/observing-temple-and-sacred-site-etiquette-while-in-thailand/
+- Thailand Foundation, 16 Feb 2024 (guardian spirit in the threshold; shoes off in halls with Buddha images, not always the whole grounds; feet and head): https://thailandfoundation.or.th/?p=518467
+- Thairath, 16 Jul 2026 (sill as home of guardian spirits; "misfortune"; practical origin in raised wooden houses: water, dust, crawling animals): https://en.thairath.co.th/lifestyle/culture/2945914
+- Grand Palace official site (no sleeveless, see-through, short or torn clothes): https://royalgrandpalace.th/en/visit/practical-information
+- The Star, 29 Nov 2017 (two tourists detained at a Bangkok airport and fined over photos at Wat Arun): https://www.thestar.com.my/news/regional/2017/11/29/us-tourists-held-for-baring-bums-at-bangkoks-famous-wat-arun
+- TTP re-check 8 Dec (Firecrawl out of credits, WebSearch used): 2017 case confirmed by multiple outlets (detained at Don Mueang airport, fined, Fortune / CBS / SCMP / Bangkok Post); threshold belief confirmed (TAT, Thailand Foundation, Thairath listed in results). Thairath practical-origin line taken from SMM's research file (docs/research/2026-12-08-storyline-facts.md, section A); not re-opened today.
+
+Notes:
+- Slide 7 (7 rules) runs over two TikTok slides (07 rules 1-3, 08 rules 4-7): the storyline's words do not fit one 9:16 slide at the 50 px body minimum. So the TikTok set has 10 slides, words unchanged.
+- On-screen "Would you have stepped on it? 👇": emoji left off the slide (Montserrat has no emoji glyph); the words are unchanged.
+- IG set: 10 slides (cover, 2, 3, 4, 5, slide 6 split BELIEF/FACT, rules 1-3, rules 4-7, end). Part 6 hook moved to the IG caption (10-slide cap). IG body copy shortened from the storyline's words (1-2 lines per slide); SMM to approve.
+- No real temple named on screen except "Grand Palace" (rule 3) and "a Bangkok temple" (slide 9). No monks, the elder's face not shown, no King, no banknotes, no "luck"/"blessing".
+- Art: Google Flow (Nano Banana 2.1, 9:16, 2K upscales), 2 takes per shot, better kept; feet and hands checked at full size (5 toes on every foot). IG 06b uses the second sill take (1K).
+Spec: socialclips66-studio images/carousel_specs/2026-12-08-temple-guide-05-bold.py
+Contact sheets (studio repo): images/art/temple-guide-05/sheets/contact_tt_390_safe.jpg, contact_ig_390.jpg
+TTP self-score: 8.8/10
+QA: passed (contact sheet checked)
