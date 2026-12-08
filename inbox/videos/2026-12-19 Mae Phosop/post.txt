@@ -1,4 +1,4 @@
-STATUS: (FIX 4) Review 4 fixes done (FAIL 8.0: caption over the fingers; plus spirit fade patch, fingertip grain, pole_swing grains, ladder_down pile, BELIEF length), re-delivered for review (not booked). Built 9 Dec 2026 ~05:13 SGT by the SMM Track B worker. Slot planned: Sat 19 Dec 18:30 SGT. Part number 18 is provisional (SMM sets it at booking). 59.85 s, -13.8 LUFS.
+STATUS: BOOKED Metricool 459950622, 19 Dec 18:30 SGT, Part 18 (Reviewer PASS 8.8, SMM look check OK). (FIX 4) Review 4 fixes done (FAIL 8.0: caption over the fingers; plus spirit fade patch, fingertip grain, pole_swing grains, ladder_down pile, BELIEF length), re-delivered for review (not booked). Built 9 Dec 2026 ~05:13 SGT by the SMM Track B worker. Slot planned: Sat 19 Dec 18:30 SGT. Part number 18 is provisional (SMM sets it at booking). 59.85 s, -13.8 LUFS.
 Type: TikTok video, 1080x1920, 59.85 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Daro (Google AI Studio).
 Series: Thailand's Sacred Mysteries, Part 18
 Title: The Widow Who Hit the Rice
