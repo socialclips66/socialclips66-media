@@ -1,0 +1,46 @@
+STATUS: FIX 1 DELIVERED 9 Dec (after review 8.0), not booked (SMM reviews and books). TikTok Sun 20 Dec 18:30 SGT; Instagram Reel Mon 21 Dec.
+Type: TikTok video, 1080x1920, 57.85 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Daro (Google AI Studio, take 2).
+Series: Thailand's Sacred Mysteries, Part 19
+Title: She Sold Fallen Lanterns
+Storyline: studio images/briefs/2026-12-09-storyline-fallen-lanterns-v2.md (approved by Gaston 9 Dec, Reviewer PASS 8.8). Source: studio videos/shorts/fallen-lanterns/.
+
+CAPTION:
+She sold fallen sky lanterns as new. Her mother had warned her.
+Northern Thai belief: a fallen lantern carries someone's sorrow. Look closely at her patches.
+Ever let one go? 👇
+Send this to the friend who wants to see Yi Peng.
+
+Fact check 🔎 Northern Thai belief: releasing a lantern floats misfortune away (Fine Arts Dept, Chiang Mai National Museum). In 2013, 1,425 fallen lanterns were found on Chiang Mai's runway. Releasing one in Chiang Mai needs permission under a 2016 provincial notice (both Mangozero). Nim and her story are dramatised. AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 19
+#yipeng #chiangmai #thaibelief #thaiculture #skylantern
+
+INSTAGRAM REEL (Mon 21 Dec, same file, isAiGenerated true):
+She sold fallen sky lanterns as new. Her mother had warned her.
+Northern Thai belief: a fallen lantern carries someone's sorrow. Look closely at her patches.
+Ever let one go? 👇
+📌 Save this before Yi Peng, and send it to the friend who wants to see the lanterns.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+BELIEF: a released lantern floats misfortune away. FACT: in Chiang Mai, releasing one needs permission. Nim is dramatised. AI-generated scenes.
+Thailand's Sacred Mysteries, Part 19
+#yipeng #chiangmai #thaibelief #thaiculture #skylantern
+
+Booking: isAigc true, autoAddMusic false
+
+TIMING (from the real voice, work/words.json): voice 0.08-50.08 s; "Sell them?" ends 39.24 s (68%); the first lantern comes back from 29.95 s (52%); THE END? 50.95-51.75 s (0.8 s), STAY SAFE rules 51.75-55.55 s (3.8 s), next card 55.55-57.85 s (2.3 s). Handwriting match (her hand on "Take my debts." 43.55 s, cut to the SOLD OUT card 44.95-45.75 s) holds 2.2 s.
+VOICE: Daro, ANIMATION-STANDARD style box (Sacred swap). asr.py: every word right ("Chee-ang My" heard as "Chiang Mai"). Pauses set by work/hold_voice.py: ordinary gaps 0.35 s inside a beat and 0.40 s between beats (Mae Phosop precedent; 0.45/0.6 would push the video past 60 s), storyline holds on top. level_voice.py: four short phrases needed +6.9 to +7.5 dB (0.1 s "Nim sold...", 12.2 s, 13.0 s, 49.2 s "Ever written on one?"), slightly over the ~+6 dB guide: Gaston should hear those spots before booking.
+ART: 21 Google Flow stills (Nano Banana 2.1, 0 credits, 1K originals, cubic to 1536x2752, never 2K/4K/Upgrade), Flow project "Dec 09 - 16:28". One Nim (portrait used as the reference image), one mother (half in shadow). Every readable word is a composited overlay (work/grade.py): SOLD OUT and her beat-11 "Take my debts." in one round marker hand (Marker Felt Wide); the strangers' lines in two other hands (Bradley Hand, blue biro / Noteworthy, pencil grey); the phone shows a fictional "Lanna Trust Bank", no logo, missed call. No cash, no King, no monk, no repair/how-to steps, no fire, no gore. Faces checked at full size (Nim x5, mother): no warping.
+SOUND: synthesized stems (crowd murmur, far drum, dawn birds, paper rustles, landing thump, shutter presses, phone buzz, low hit on her handwriting). -14.0 LUFS, peak -2.9 dBFS; mix_duck.py: voice at least 10.0 dB over all backing in every voiced window.
+FIX 1 (review 8.0, 9 Dec): (1) MOTHER panel moved above her head (60,280)-(900,520); her face is clear at 11.1 and 12.2 s. (2) Right rail: BELIEF, THE END?, STAY SAFE and next card now end at x 900; no panel crosses x 920 between y 840 and 1600 (safe-area overlay checked on every panel frame). (3) "Ever written on one?" moved to (60,300)-(620,500), 46 px; Nim on the ladder is clear. (4) Phone screen: text perspective-warped onto the four detected corners of the blank screen, inside the bezel. (5) "Ever written on one?" lowered 3 dB: -19.7 dB RMS vs -18.3/-22.7/-20.0 for the lines before it; whole mix -14.0 LUFS. Checks: 2 fps frame-by-frame sound-off pass of the final file, 390 px sheet, full-size frames at 11-15 s and 49-51 s with safe lines.
+QA: passed (contact sheet checked)
+Series: Thailand's Sacred Mysteries, Part 19
+Made by: Track B builder for SMM, 9 Dec 2026.
+
+Sources:
+- Fine Arts Department, Chiang Mai National Museum, "โคมยี่เป็ง" (releasing a lantern floats misfortune away): https://www.finearts.go.th/promotion/view/32538-
+- Pantip 32821955 (2014): a fallen lantern means someone floated their sorrow to you; make merit: https://pantip.com/topic/32821955
+- madchima.org, "ลอยโคม .. ความเชื่อของคนล้านนา": https://www.madchima.org/forum/index.php?topic=1676.0;wap2
+- Mangozero (30 Oct 2020): 1,425 fallen lanterns on Chiang Mai's runway in 2013; 2016 provincial notice requires permission: https://www.mangozero.com/floating-lantern/
+- The Thaiger (8 Oct 2025): Chiang Mai's 2025 Yi Peng rules, permission through the district: https://thethaiger.com/news/chiang-mai/chiang-mai-bans-lanterns-in-red-zones-during-yi-peng-festival
+- Thairath (23 Nov 2018), backup for the runway fact: https://www.thairath.co.th/news/local/north/1428246
+Dramatised: Nim, her mother, the patches, the return, the handwriting and the loan.
