@@ -27,7 +27,7 @@ Beliefs and collectors' sayings from Thairath; the 200 million baht offer is one
 #thaiamulet #thailand #thaiculture #amulet #thaighost
 
 === Sources ===
-- Amulet keeping rules (never walk under a drying line of sarongs/lower garments; keep it chest-high or higher, never on the floor): https://www.thairath.co.th/lifestyle/amulet/2959800 (note: the page gives these as rules for amulets in general, not only Phra Somdej)
+- Chest-high rule and the drying-line rule (slides 03 and 08: wear it at the neck or carry it chest-high, store it high, never on the floor; never walk under a drying line of sarongs/lower garments): Thairath https://www.thairath.co.th/lifestyle/amulet/2959800 (rules for amulets in general, hence "Like any amulet")
 - 200 million baht offer, owner has not sold (Thairath columnist Mor Krit, about the Somdej "Ong Khru Uea"): https://www.thairath.co.th/horoscope/belief/2690639
 - Rahu black offerings; offering given to send bad fortune away is not to be eaten, or you take it back: https://www.thairath.co.th/horoscope/belief/2973498 (the article softens it: eating by mistake is forgiven, intent matters). Wat Sisa Thong Rahu, Nakhon Pathom: https://www.nakhonpathom.go.th/travel_top10/detail/4 (not re-opened today, fetch blocked; Khaosod on 8 black items at Wat Sisa Thong: https://www.khaosod.co.th/around-thailand/news_10480581)
 - Kuman Thong family account near Bangkok (toy car running at night; talk to him, keep promises on time, a release rite rather than giving him away): https://www.thairath.co.th/lifestyle/life/2018401
@@ -38,7 +38,9 @@ Beliefs and collectors' sayings from Thairath; the 200 million baht offer is one
 Notes:
 - Other TikTok words are the storyline's. Instagram copy shortened for the 470 px (35%) text cap; see the IG list in the TTP report. No FACT pill sits on an invented line (the only FACT is the 100-shells rate).
 - Art: Google Flow Nano Banana 3, native 9:16 framing filling the width, plain bicubic resize, no upscaler, no grade, no side fills. FIX 1 (9 Dec, after the 8.0 review): cover = Gilded_statue_lit_by_candle_797b830d (#3 statue large and lit in front, biggest pill; #1, #2, #4 on the tray behind; all pills above y 1500); 04 = v2_Coconut_amulet_and_solar_eclipse_ffb335e0 (whole circle); 05 = v2_Statue_and_child_shadow_on_69eb3288 (statue, shadow and toy car; the car sits below y 1520 as artwork); 07 = Exploded_view_of_cowrie_shell_7e78122b (candle reflection in the ball); 09 = v2_Extinguished_candle_and_child_fo_d11e7619 (edit of the slide-08 tray, #3 gone).
-- TikTok lines shortened to fit native framing: 05 "Talk to him daily. Keep every promise. Never give him away." and "Number 4 has no rules. Almost."; 03 opens "Like any amulet:" (a third pill would break the 2-pill rule).
+- TikTok lines shortened to fit native framing: 05 "Talk to him daily. Keep every promise. Never give him away." and "Number 4 has no rules. Almost."; 03 reads "Like any amulet: carry it chest-high. Never walk under a line of drying sarongs." (SMM, review 2); 08 rule 1 = "1. Worn at the neck or carried chest-high." (SMM, review 2).
+- Review 2 art (9 Dec): 03 = v3_Amulet_on_cloth_river_scene_470055e1 (arched gold case, matches the tray); 06 = v3_Talisman_on_wet_sand_d929bcb8 (whole, sealed Bia Gae, matches the tray).
+- IG: 05 = CHAPTER 3 pill, "AS TOLD BY A FAMILY NEAR BANGKOK" inline + "Talk to him daily. Never give him away." + "At night, his toy car moves."; rules split 1-2 / 3-5 so the longer rule 1 fits.
 - No people's faces (slide 02 cropped at the neck); no King, no banknotes, no monk, no "luck"/"blessing", no gambling word.
 Spec: socialclips66-studio images/carousel_specs/2026-12-09-pick-one-01-bold.py
 Contact sheets (studio repo): images/art/pick-one-01/sheets/contact_tt_390_safe.jpg, contact_tt_390.jpg, contact_ig_390.jpg
