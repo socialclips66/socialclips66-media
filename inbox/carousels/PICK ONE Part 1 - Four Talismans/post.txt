@@ -15,11 +15,10 @@ Fact check 🔎 Beliefs and collectors' sayings from Thairath; the price is one 
 PICK ONE, Part 1
 #thaiamulet #thailand #thaiculture #amulet #thaighost
 
-No pinned reply. If someone asks what Kuman Thong are made of, reply only: "Today's figures are made of clay and holy soil." (never pin it; see source note below)
-
 === Instagram caption (TTP draft from the storyline's words, IG formula; SMM to approve) ===
 Four Thai talismans. Each one asks for something. Pick one before you swipe.
-Number 2 wants your bad days. Number 3's keepers can never give him away. Swipe to the rule each one asks for, then the 5 ways Thais keep any talisman.
+Number 1 is the one people break by accident. Number 2 wants something stranger. Number 3's keepers can never give him away. Number 4 has no rules. Almost.
+Swipe to the rule each one asks for, then the 5 ways Thais keep any talisman. Cowries were money here once: about 100 shells = 1 at.
 Which number? 1, 2, 3 or 4?
 Save this before you bring one home 📌
 Follow @socialclips66 for a new Thai mystery every night 🕯️
@@ -31,15 +30,15 @@ Beliefs and collectors' sayings from Thairath; the 200 million baht offer is one
 - Amulet keeping rules (never walk under a drying line of sarongs/lower garments; keep it chest-high or higher, never on the floor): https://www.thairath.co.th/lifestyle/amulet/2959800 (note: the page gives these as rules for amulets in general, not only Phra Somdej)
 - 200 million baht offer, owner has not sold (Thairath columnist Mor Krit, about the Somdej "Ong Khru Uea"): https://www.thairath.co.th/horoscope/belief/2690639
 - Rahu black offerings; offering given to send bad fortune away is not to be eaten, or you take it back: https://www.thairath.co.th/horoscope/belief/2973498 (the article softens it: eating by mistake is forgiven, intent matters). Wat Sisa Thong Rahu, Nakhon Pathom: https://www.nakhonpathom.go.th/travel_top10/detail/4 (not re-opened today, fetch blocked; Khaosod on 8 black items at Wat Sisa Thong: https://www.khaosod.co.th/around-thailand/news_10480581)
-- Kuman Thong family account near Bangkok (toy car running at night; talk to him, keep promises on time, a release rite rather than giving him away): https://www.thairath.co.th/lifestyle/life/2018401 ("clay and holy soil" was NOT found on this page; SMM to source or drop the comment reply)
+- Kuman Thong family account near Bangkok (toy car running at night; talk to him, keep promises on time, a release rite rather than giving him away): https://www.thairath.co.th/lifestyle/life/2018401
 - Bia Gae (mercury in a cowrie, sealed, wrapped in lead and bound; rattles when shaken, quieter on hot days): https://www.thairath.co.th/lifestyle/life/1685643 ; crack it and the mercury runs out and its power goes: https://www.thairath.co.th/lifestyle/culture/2932342
-- Cowries as money, 100 bia = 1 at: https://en.wikipedia.org/wiki/Thai_baht (pre-1897 units: 8 fueang, 8 at per fueang, 100 bia per at; rates varied by era); Fine Arts Department on bia as money: https://www.finearts.go.th/chantaburilibrary/view/59568 . The Wat Nai Rong page (watnairong.com) was reachable but gives no rate.
+- Cowries as money, about 100 bia = 1 at: Wat Nai Rong temple page (watnairong.com, วัตถุมงคล > เบี้ยแก้วัดนายโรงหลวงปู่รอด) and https://en.wikipedia.org/wiki/Thai_baht (pre-1897 units: 100 bia per at; the rate varied by era, so the slide says "About"). Fine Arts Department on bia as money: https://www.finearts.go.th/chantaburilibrary/view/59568
 - Checked 9 Dec with Firecrawl (Thairath pages, Wikipedia, Fine Arts Dept).
 
 Notes:
-- Words on the TikTok slides are the storyline's, unchanged. Instagram copy shortened for the 470 px (35%) text cap; see the IG list in the TTP report. No FACT pill sits on an invented line (the only FACT is the 100-shells rate).
-- Art: Google Flow Nano Banana 3, plain bicubic resize, no upscaler, no grade. SMM art swaps 9 Dec: cover = Cabinet_1 (pills 1 Somdej, 2 Rahu, 4 Bia Gae, 3 Kuman Thong with the handprint uncovered); 04 = split amulet/eclipse; 07 = exploded cowrie. Slide 09 uses Altar_tray_with_talismans_and_f9f42a22 (not 8ea7db53): its cream candle and lead-cased cowrie match slide 08.
-- Slides 04, 05, 07 and the IG cover are fitted to keep the whole subject (full circle, statue + shadow + toy car, whole stack), with the art's own dark edges extended at the sides.
+- Other TikTok words are the storyline's. Instagram copy shortened for the 470 px (35%) text cap; see the IG list in the TTP report. No FACT pill sits on an invented line (the only FACT is the 100-shells rate).
+- Art: Google Flow Nano Banana 3, native 9:16 framing filling the width, plain bicubic resize, no upscaler, no grade, no side fills. FIX 1 (9 Dec, after the 8.0 review): cover = Gilded_statue_lit_by_candle_797b830d (#3 statue large and lit in front, biggest pill; #1, #2, #4 on the tray behind; all pills above y 1500); 04 = v2_Coconut_amulet_and_solar_eclipse_ffb335e0 (whole circle); 05 = v2_Statue_and_child_shadow_on_69eb3288 (statue, shadow and toy car; the car sits below y 1520 as artwork); 07 = Exploded_view_of_cowrie_shell_7e78122b (candle reflection in the ball); 09 = v2_Extinguished_candle_and_child_fo_d11e7619 (edit of the slide-08 tray, #3 gone).
+- TikTok lines shortened to fit native framing: 05 "Talk to him daily. Keep every promise. Never give him away." and "Number 4 has no rules. Almost."; 03 opens "Like any amulet:" (a third pill would break the 2-pill rule).
 - No people's faces (slide 02 cropped at the neck); no King, no banknotes, no monk, no "luck"/"blessing", no gambling word.
 Spec: socialclips66-studio images/carousel_specs/2026-12-09-pick-one-01-bold.py
 Contact sheets (studio repo): images/art/pick-one-01/sheets/contact_tt_390_safe.jpg, contact_tt_390.jpg, contact_ig_390.jpg
