@@ -1,0 +1,41 @@
+STATUS: DELIVERED 9 Dec 2026 for Wed 23 Dec 18:30 SGT, waiting for SMM native-crop look check + Reviewer. Not booked. Instagram Reel 24 Dec 19:13.
+Type: TikTok video, 1080x1920, 59.85 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
+Series: Thai Ghost Files, Part 31
+Title: Never Step on the Threshold
+Brief: studio videos/briefs/2026-12-13-threshold-v6-flow.md; storyline images/briefs/2026-12-08-storyline-threshold-v3.md (v6e, approved)
+
+CAPTION:
+Never stand on a Thai threshold. Mint did, for Grandma's photo.
+Grandma's rule: step over it, or the earth swallows.
+Would you? 👇
+Send this to the friend who stands in every doorway.
+
+Fact check 🔎 Thai belief: the threshold is thoranee pratu, and thoranee means the earth (th.wikipedia), so it is "the earth of the door". Some link the threshold to Phra Mae Thoranee, the Earth Mother (Thairath). Mint is a dramatised character. AI-generated scenes.
+
+Thai Ghost Files, Part 31
+#thaighost #thaibelief #thailand #thaiculture #ayutthaya
+
+INSTAGRAM REEL (24 Dec, same file):
+Never stand on a Thai threshold. Mint did, for Grandma's photo.
+Grandma's rule: step over it, or the earth swallows.
+Would you? 👇
+Save this before you visit an old Thai house.
+
+Fact check 🔎 Thai belief: the threshold is thoranee pratu, "the earth of the door" (th.wikipedia). Some link the threshold to Phra Mae Thoranee, the Earth Mother (Thairath). Mint is a dramatised character. AI-generated scenes.
+
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+
+#thaighost #thaibelief #thailand #thaiculture #ayutthaya
+
+Booking: isAigc true, autoAddMusic false
+
+ART: 25 Google Flow stills (Nano Banana 2.1, free, 0 credits, never Upgrade/4K/2K upscale), 1K originals resized with plain cubic, no smoothing or unsharp. One grade (work/grade.py). One Mint, one Grandma (ref, memory, framed print) across all shots (prop sheet). s10_slip (42.04 s) is a new Flow edit of the old slip still: only the falling frame moved left (its right corner now at x ~890), hand, nail and wall unchanged (mean diff 4.4 outside the frame area). No King, no cash, no logos, no text in the art, no gore; the guardian is only one pale fingertip from the crack (s11c-s11d).
+LAYOUT (9 Dec): chain panels sit on the floor (y 560-715) clear of the trousers; "On a split board. / Should she?" at x 20; CHAPTER 2 card three lines top-left (20,200)-(345,430), clear of shins and frame; BELIEF three lines top-right over s05 (fy 0), clear of her raised hand; MINT "Sorry, Grandma." stacked in the dark gap left of her face. s06 (SMM option C): word captions off; top panels "The morning was hot." (22.80-24.32) and "Her breath came / out white." (24.32-26.32), 46 px bold dark on white, above her eyes. Word captions only on s03.
+SOUND: Cruz take, last word "down?" ends 52.97 s; -14.1 LUFS, peak -3.4 dBFS. mix_duck.py: every voiced window at least 10.0 dB over all backing (worst 10.0 dB at 29.5 s).
+CHECKS: overlay_check.py every 0.1 s: 0 overlaps, 0 safe-area edge hits, 0 right-rail bodies (with the waiver below). rail_sheet.py viewed. prop_sheet.py viewed: Mint's face, Grandma's face, frame, sill, crack and fingertip consistent. R-CHAIN on graded stills: same-set cuts s07a-s07b-s07c, s10b-s10c-s10d, s10d-s11c-s11d at median 1-2/255 (s01 -> s07a exempt); s10_catch -> s10_slip median 4/255. Max push 1.08. Native crops of new stills: five fingers, no warping. 390 px contact sheet checked with the safe lines. Sound-off read: captions per R-CAP; s06 lines read on the top panels; the question panel ends 39.69 s (66%); THE END? at 53.85 s (0.88 s after the last word). Banned-word grep clean. ffprobe 1080x1920 30 fps 59.85 s; build QA found no black or frozen spans.
+RAIL WAIVER (SMM option C, 9 Dec): trouser fabric (s10b-s11d, y 1290+) and the s06_breath hair knot bleed into x>920, y 840-1600 as artwork ("artwork may bleed; lines and marks may not"). No face, hand, foot, toe, prop or text is in the rail.
+QA: passed (contact sheet checked); rail waiver per SMM option C (trouser fabric s10b-s11d, s06_breath hair knot = artwork bleed)
+Series: Thai Ghost Files, Part 31
+Made by: SMM worker (Track B), 9 Dec 2026.
+
+Sources: Thairath, "ธรณีประตู คืออะไร ทำไมคนโบราณห้ามเหยียบธรณีประตู" (Mae Thoranee link, threshold spirits), https://www.thairath.co.th/lifestyle/culture/2945914; Thai Wikipedia, ธรณี (a synonym for earth), https://th.wikipedia.org/wiki/ธรณี; madchima.org (door guardian, "thoranee soop"), https://www.madchima.org/forum/index.php?topic=25445.0;wap2; Thai Wikipedia, Devadatta ("ถูกธรณีสูบ", background only). Dramatised: Mint, Grandma's rule as spoken, the truck, the photo, the knocks, the split and the fingertip.
