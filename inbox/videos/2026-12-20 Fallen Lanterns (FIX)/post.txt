@@ -1,4 +1,4 @@
-STATUS: FIX 1 DELIVERED 9 Dec (after review 8.0), not booked (SMM reviews and books). TikTok Sun 20 Dec 18:30 SGT; Instagram Reel Mon 21 Dec.
+STATUS: BOOKED 9 Dec 17:15 SGT: TikTok Sun 20 Dec 18:30 SGT, Metricool 460522121 (Reviewer PASS 8.8 on FIX 1 + SMM look check). Instagram Reel Mon 21 Dec 19:13 via ig-queue.
 Type: TikTok video, 1080x1920, 57.85 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Daro (Google AI Studio, take 2).
 Series: Thailand's Sacred Mysteries, Part 19
 Title: She Sold Fallen Lanterns
