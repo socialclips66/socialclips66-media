@@ -1,0 +1,44 @@
+Type: TikTok carousel (9 slides, 1080x1920) + Instagram 4:5 set (ig/01-09.jpg, 1080x1350, rebuilt, not cropped)
+Series: Thailand's Sacred Mysteries (ribbon on the slides, no part number)
+Title: Never Eat This If You Wear an Amulet
+Booking: TikTok Sat 19 Dec 21:00 SGT (isAigc true, autoAddMusic true). Instagram Fri 25 Dec 19:13 SGT (object/rule carousel). Not booked by TTP.
+Instagram: yes
+
+=== TikTok caption (storyline, verbatim) ===
+His amulet had one rule: no winter melon. Then Grandma cooked lunch.
+Thai amulet keepers still pass this rule on. Swipe to his night shift.
+Do you wear one? 👇
+Send this to the friend who never takes his amulet off.
+
+Fact check 🔎 BELIEF: old Thai teachers often forbade fak (winter melon) to students keeping a sacred object, fearing it washes out its power (Thairath, 21 Jul 2026). FACT: Thai traditional medicine often bars fak with some medicines (same page). Ton's story is a dramatised Thai legend. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+#thaiamulet #amulet #thaibelief #thaiculture #thailand
+
+=== Instagram caption (storyline IG caption + IG formula; SMM to approve) ===
+His amulet had one rule: no winter melon. Then Grandma cooked lunch.
+Swipe to see what one bowl did on his night shift.
+Do you wear one? 👇
+Save this for the friend who never takes his amulet off 📌
+Belief and Thai medicine facts: Thairath, 21 Jul 2026. Dramatised Thai legend. AI-generated scenes.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Next: she paid a temple to burn her doll. Did it burn?
+#thaiamulet #amulet #thaibelief #thaiculture #thailand
+
+=== Sources ===
+- Thairath Online, "ไขความจริง "กินฟักแล้วของเสื่อม" ข้อห้ามคนเล่นของ กุศโลบายหรือวิทยาศาสตร์", 21 Jul 2026: https://www.thairath.co.th/lifestyle/culture/2945111
+  - Slide 2 BELIEF + caption: past teachers often forbade students with a personal sacred object to eat fak, fearing it washes out its sacredness (ครูบาอาจารย์ในอดีตจึงมักสั่งห้ามศิษย์ ... ของดีประจำตัว).
+  - Slide 8 item 1 BELIEF: fuzzy gourd and starfruit are often in the same rule (แฟง หรือมะเฟือง).
+  - Slide 8 item 2 FACT + caption: Thai traditional medicine often bars fak with some medicines (ห้ามคนไข้กินฟักเวลารับประทานยาบางชนิด; "ล้างยา").
+- Checked 9 Dec 2026 by TTP (page fetched with curl; all four quoted strings present).
+
+Notes:
+- TikTok words are the storyline's, verbatim. The washed-blank back is dramatised and carries no tag.
+- Instagram copy cut for the 470 px (35%) cap with every causal link kept: the rule and why (BELIEF), why he wore it (night shift), guards quit / woman on cameras / Ton never saw her, Grandma's lunch, why he ate (saying no meant explaining the job she feared), each closer sign (car-park camera, lobby, screen empty, hand on his glass, booth screen hand on his shoulder), the cost (booth empty, amulet blank) and the one-word question. NEXT hook moved to the IG caption. BELIEF/FACT pills only on the sourced lines.
+- Art: Google Flow Nano Banana 2.1 at 0 credits plus composites. Ton: grey T-shirt by day (02, 04), light-blue guard shirt at night (03, 05, 06); the lobby woman always long black hair over an unlit face; one clay amulet on a red cord (front on 01/02; its back washed pale and blank on 07/09).
+- Composites (studio repo images/art/winter-melon/): blank_comp.py moves the booth-camera monitor (woman's hand on his shoulder) down behind the palm on 07, so screen and blank amulet share the frame; end_clean.py removes a stray second amulet from the back desk on 09; dawn_grade.py greys slide 8 toward dawn, lamp kept warm.
+- Faces: Grandma's face out of frame (04); Ton seen from behind; the woman's face never shown. Hands checked at full size. No King, no banknotes, no monk, no temple or maker named, no "luck"/"blessing", no gore.
+Spec: socialclips66-studio images/carousel_specs/2026-12-19-winter-melon-bold.py
+Contact sheets (studio repo): images/art/winter-melon/sheets/contact_tt_390_safe.jpg, contact_tt_390.jpg, contact_ig_390.jpg
+TTP self-score: 8.8/10
+QA: passed (contact sheet checked)
