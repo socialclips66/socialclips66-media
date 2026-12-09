@@ -1,0 +1,45 @@
+Type: TikTok carousel (9 slides, 1080x1920) + Instagram 4:5 set (ig/01-09.jpg, 1080x1350, rebuilt, not cropped)
+Series: Thailand's Sacred Mysteries (ribbon on the slides, no part number)
+Title: His Amulet Chain Snapped. He Drove Anyway.
+Booking: TikTok Sun 13 Dec 18:30 SGT (isAigc true, autoAddMusic true). Instagram: day after TikTok or as SMM books (object/rule carousel). Not booked by TTP.
+Instagram: yes
+
+=== TikTok caption (storyline v1.2, verbatim) ===
+His amulet chain snapped on his mother's step. He drove anyway.
+Thai belief has one rule for that moment. Swipe to the rule he skipped.
+Do you wear an amulet? 👇
+Send this to the friend who never waits.
+
+Fact check 🔎 BELIEF (Thairath, 21 Jul 2026): a chain that snaps as you leave is a travel warning, and an amulet that cracks for no reason took a misfortune for its owner. Thairath also gives the plain reason: chains wear out. Krit and his story are dramatised. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+#thaiamulet #thaibelief #thailand #thaiculture #amulet
+
+=== Instagram caption (storyline IG copy + IG formula; SMM to approve) ===
+His amulet chain snapped on his mother's step. He drove anyway.
+Thai belief has one rule for that moment. Swipe to the rule he skipped. He'd stayed for her birthday lunch; his new job started at 7 p.m., 600 km away.
+Do you wear one? 👇
+Save this for your next long drive.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Next: something woke him at the curve.
+
+Fact check 🔎 BELIEF (Thairath, 21 Jul 2026): a chain that snaps as you leave is a travel warning, and an amulet that cracks for no reason took a misfortune for its owner. Thairath also gives the plain reason: chains wear out. Krit and his story are dramatised. AI-generated scenes.
+#thaiamulet #thaibelief #thailand #thaiculture #amulet
+
+=== Sources ===
+- Thairath, "เช็ก 5 ลางบอกเหตุจากพระเครื่อง สิ่งศักดิ์สิทธิ์กำลังเตือนอะไร? พร้อมวิธีแก้เคล็ด", 21 Jul 2026: https://www.thairath.co.th/lifestyle/amulet/2944065
+  - Slide 3 BELIEF + slide 8 rules 1-2: a chain that snaps as you leave home: stop and wait a while (ให้หยุดรอสักครู่), or skip long travel that day.
+  - Slide 5 BELIEF: sudden heat on the chest where the amulet hangs (รู้สึกร้อนบริเวณหน้าอก) is a warning (the page ties it to obstacles, so the tag says only "a warning").
+  - Slide 7 BELIEF: a powder amulet that cracks though not dropped or struck took a great misfortune for its owner (รับเคราะห์ใหญ่แทนเจ้าของ).
+  - Caption plain reason: worn chains (สายสร้อยเสื่อมสภาพ).
+- Checked 9 Dec 2026 (page fetched; every quoted string present).
+
+Notes:
+- TikTok words are the storyline's, verbatim. "Mae · Missed call 2:15 PM" card composited on the road plate (images/art/amulet-chain/missed_call.py) so slide 4 shows the call he let ring.
+- Instagram copy cut for the 470 px (35%) cap, causal links kept: the choice (Krit: "Old chain. I'm late."; Mae kept the amulet, he drove), each sign (2:15 call he let ring, chest heat he ignored, lorry at 2:40), why he turns back ("Turn back?" then "He turned back. Day one lost."), the split at 2:40 and why it matters (BELIEF), the rules, and the end (same step, it already took one misfortune). Moved to the IG caption: birthday lunch, NEXT hook. Only BELIEF pills, each on a sourced belief line; no FACT pill.
+- Art: Google Flow Nano Banana 2.1 at 0 credits, 9:16, plain resize, no grade. Krit in the same navy short-sleeved shirt on every slide; Mae in the same maroon blouse and checked sarong; one amulet design (cream powder Buddha tablet in a gold case) whole on 01/03, split in two on 07/09. The amulet is never shown dropped by Krit: it is in his fist on the cover. Slide 9 shows the split amulet on the tile beside Mae's snapped chain, as the storyline's slide 9 describes.
+- Faces: Mae in profile (02), face in shadow (07); Krit never shows his face. Hands checked at full size. Lorry is a near-miss only, no impact. No King, no banknotes, no monk, no temple or maker named, no "luck"/"blessing".
+Spec: socialclips66-studio images/carousel_specs/2026-12-13-amulet-chain-bold.py
+Contact sheets (studio repo): images/art/amulet-chain/sheets/contact_tt_390_safe.jpg, contact_tt_390.jpg, contact_ig_390.jpg
+TTP self-score: 8.8/10
+QA: passed (contact sheet checked)
