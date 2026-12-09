@@ -1,4 +1,4 @@
-STATUS: REDELIVERED (FIX 2 after re-review 8.6) 9 Dec 2026 for Wed 23 Dec 18:30 SGT, waiting for SMM native-crop look check + Reviewer. Not booked. Instagram Reel 24 Dec 19:13.
+STATUS: BOOKED 9 Dec 14:31: Metricool 460383347, TikTok Wed 23 Dec 18:30 SGT (Reviewer PASS 8.9 after FIX 2; SMM look check OK). Instagram Reel 24 Dec 19:13 (ig-queue.md).
 Type: TikTok video, 1080x1920, 56.45 s, H.264 30 fps, AAC 48 kHz. Track B (Google Flow stills + fx engine), voice Cruz (Google AI Studio).
 Series: Thai Ghost Files, Part 31
 Title: Never Step on the Threshold
@@ -15,16 +15,14 @@ Fact check 🔎 Thai belief: the threshold is thoranee pratu, and thoranee means
 Thai Ghost Files, Part 31
 #thaighost #thaibelief #thailand #thaiculture #ayutthaya
 
-INSTAGRAM REEL (24 Dec, same file):
+INSTAGRAM REEL (24 Dec 19:13, same file, isAiGenerated true):
 Never stand on a Thai threshold. Mint did, for Grandma's photo.
 Grandma's rule: step over it, or the earth swallows.
 Would you? 👇
-Save this before you visit an old Thai house.
-
-Fact check 🔎 Thai belief: the threshold is thoranee pratu, "the earth of the door" (th.wikipedia). Some link the threshold to Phra Mae Thoranee, the Earth Mother (Thairath). Mint is a dramatised character. AI-generated scenes.
-
+📌 Save this before you visit an old Thai house, and send it to the friend who stands in every doorway.
 Follow @socialclips66 for a new Thai mystery every night 🕯️
-
+BELIEF: thoranee pratu, "the earth of the door". Mint is dramatised. AI-generated scenes.
+Thai Ghost Files, Part 31
 #thaighost #thaibelief #thailand #thaiculture #ayutthaya
 
 Booking: isAigc true, autoAddMusic false
