@@ -1,0 +1,38 @@
+Post: This Stupa Is an Apology
+Slot: TikTok Wed 16 Dec 2026 18:00 SGT (Instagram Reel the next day, 19:13)
+Series: Thailand's Sacred Mysteries, Part 22
+Booking: isAigc true (TikTok AI label on)
+Length: 83.2 s, 1080x1920, 30 fps, -14.0 LUFS integrated, peak -3.3 dBFS (measured on the mp4)
+QA: passed (contact sheet checked). Reviewer PASS 8.9 (round 3, 14 Dec); TTV self-check: phone sheet, faces at full size, right rail
+
+CAPTION
+120 metres tall. Legend says it's an apology 🛕
+A baby sent away in a basket. An old woman who kept the secret. A duel that should never have happened…
+Tell him or keep the secret? 👇
+
+Fact check 🔎 FACT: about 120 m, the tallest stupa in Thailand, rebuilt over the older stupa in the 1800s (Wikipedia, History Hit). LEGEND: Phraya Kong and Phraya Phan; versions differ (Ayutthaya Historical Research). AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 22
+#socialclips66 #ความเชื่อไทย #nakhonpathom #thailegend #thaiculture
+
+FIRST COMMENT (our own, first minute; reply to comments in the first hour)
+Grandma Hom knew. Tell him or keep the secret? 👇
+
+ON SCREEN
+Hook (0-3.9 s, voice says the same words from 0.0): THAILAND'S TALLEST STUPA IS AN APOLOGY. + ribbon THAILAND'S SACRED MYSTERIES · PART 22
+LEGEND A Thai legend (0-2.7 s) | PLACE Phra Pathom Chedi, Nakhon Pathom (2.8-7.5 s) | FACT About 120 m: Thailand's tallest stupa (4.2-11 s)
+CHAPTER 1 · THE BASKET | CHAPTER 2 · THE DUEL | CHAPTER 3 · THE APOLOGY | question card at the twist (59.4-62.7 s): GRANDMA HOM KNEW. TELL HIM, OR KEEP IT? 👇
+FACT Built over the old stupa in the 1800s (76.7-80.8 s) | THE END? + WOULD YOU FORGIVE HIM? 👇 (81.1-82.9 s)
+
+SOURCES
+- https://en.wikipedia.org/wiki/Phra_Pathommachedi (120.45 m; tallest stupa in Thailand; the legend of Phraya Gong and Phraya Phan: astrologer's prediction, baby abandoned, raised by Granny Hom, tames an elephant in rut, adopted by the lord of Ratchaburi, elephant duel, queen recognises him, Granny Hom executed; arhats: "a great stupa, one which is of great height that even a bird can not fly higher"; rebuilt in the Sri Lankan style "covering the old stupa", finished 1870)
+- https://ayutthaya-history.com/phra-pathom.html (Yai Hom raised ducks along the river, the basket, yearly tributes of gold and silver from Rat Buri, the queen recognised her son "at a scar on his forehead", versions differ)
+- https://en.wikipedia.org/wiki/Phraya_Pan ; https://www.historyhit.com/locations/phra-pathom-chedi/
+
+NOTES
+- Builder source fixes (SMM OK, 14 Dec): tribute = gold (source: gold and silver; no source for rice); no gold-tray telling, so "born with a small scar on his forehead"; visit tip dropped (the model in the grounds shows the pre-1853 stupa, not Phan's original).
+- The voice says "the astrologer whispers a warning" and "the ruler of the city" until the turn; no real Thai king shown or named; the 1800s rebuild has no name.
+- Art: Google Flow, Nano Banana 2.1 (0 credits; Nano Banana 3 was at its daily limit), 1K originals, Phan / Hom / Queen made from one reference portrait each.
+- Voice: Gemini TTS Daro, take 2, pauses trimmed to 0.45 s (no speed-up); level_voice: two phrases needed +9 dB ("Phan" onset, "He just did."), checked: they now sit at the same level as the rest.
+- Length 82.9 s: inside 60-90 s, above the 65-70 s aim; the approved script is 222 words and two takes at natural pace gave 95 and 91 s before pause trimming.
+- Faces checked at full size (queen, Phan x2, Hom x2, astrologer): no warping.
