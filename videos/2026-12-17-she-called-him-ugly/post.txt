@@ -31,3 +31,4 @@ BUILD NOTES
 - Whisper question "Would you whisper it? Yes, or no?" lands at 37.6 s (55%); the turn (net goes still) at 44.8 s, the Kob reveal at 64.9 s.
 - Art: Flow scenes/backgrounds (Nano Banana 3: cover, net; Nano Banana 2.1: the rest, 0 credits), Draw Things FLUX schnell chibi characters plus the piglet shot for "Moo, pig" (sc_pig_93).
 QA: passed (contact sheet checked): safe area asserted on every frame (0 violations), phone sheet at 390 px read, faces checked at full size, 68.5 s, -14.3 LUFS, -3.0 dBTP, no frozen or black spans. Independent Reviewer: PASS 8.8 (round 3, 14 Dec).
+SMM look check 14 Dec: passed (frame 1, faces, wall art, end card, -14 LUFS, 68.5 s, caption shape). Booked TikTok 17 Dec 18:00, Metricool.
