@@ -1,0 +1,33 @@
+Post: She Called Him Ugly. On Purpose.
+Slot: TikTok Thu 17 Dec 2026 18:00 SGT (Instagram Reel only if it passes 1k views on TikTok)
+Series: Thailand's Sacred Mysteries, Part 20
+Type card: A THAI BELIEF (family dramatised; Ploy and her grandma are not real people)
+Booking: isAigc true (Flow scenes, Draw Things characters, AI voice)
+
+CAPTION
+Grandma called her baby ugly every day. On purpose. 🐸
+Thai families believe spirits come for beautiful babies. Ploy said it out loud anyway…
+What was your childhood nickname? 👇
+Send this to the friend whose nickname is an animal.
+
+Fact check 🔎 Mae Sue (แม่ซื้อ) means "Mother of Buying"; the belief is that she buys the newborn to keep it from evil spirits. Nicknames like Moo (pig) and Kob (frog) are a real custom. The belief is real; Ploy's night is our story. AI-generated scenes and AI voice.
+
+Thailand's Sacred Mysteries, Part 20
+#socialclips66 #ความเชื่อไทย #แม่ซื้อ #thaiculture #thailand
+
+PINNED COMMENT
+What was your childhood nickname? Mine would be Kob 🐸 👇
+
+SOURCES
+- Mae Sue literally means "Mother of Buying"; "Mae Sue comes and buys the baby in order to keep it out of the reach of evil spirits": https://en.wikipedia.org/wiki/Mae_sue (also https://worddisk.com/wiki/Mae_sue)
+- Mae Sue teasing the newborn who cries: https://en.wikipedia.org/wiki/Childbirth_in_Thailand
+- Spirits drawn to beautiful babies, "ugly" as the loving word: https://www.timeout.com/bangkok/things-to-do/thai-superstitions-the-spooky-house-rules-explained
+- Undesirable nicknames (pig, dog, fat) to deter spirits: https://theculturetrip.com/thailand/articles/why-do-thai-people-have-nicknames ; Moo/Kob examples: Bangkok Post, "Introducing Fatty, Piggy and Mrs Frog" (2 Oct 2016), https://www.pressreader.com/thailand/bangkok-post/20161002/281818578326266
+
+BUILD NOTES
+- v2 (SMM call, 14 Dec): trimmed to the storyline's 60-75 s. Cut the rule explanation at the start, Grandma's speech and the spoken FACT line; the Mae Sue "Mother of Buying" card now shows silently during a 2.8 s hold after "the spirits come to look". Every story beat kept, in order.
+- Voice: Gemini TTS, Daro, one new take (cloud); gaps trimmed (0.45/0.6 s, holds after "quiet", the question, "smiled"); levelled within -2.0 to +6.8 dB. Phonetic voice spellings: Ee-sahn (Isan), Meh Sue (Mae Sue), Gop (Kob).
+- Binge standard: red kicker "A THAI BELIEF · FAMILY DRAMATISED" on frame 1, five CHAPTER tags. No "THE END?" card (no-horror week, SMM); the closing 👇 question replaces it.
+- Whisper question "Would you whisper it? Yes, or no?" lands at 37.6 s (55%); the turn (net goes still) at 44.8 s, the Kob reveal at 64.9 s.
+- Art: Flow scenes/backgrounds (Nano Banana 3: cover, net; Nano Banana 2.1: the rest, 0 credits), Draw Things FLUX schnell chibi characters plus the piglet shot for "Moo, pig" (sc_pig_93).
+QA: passed (contact sheet checked): safe area asserted on every frame (0 violations), phone sheet at 390 px read, faces checked at full size, 68.5 s, -14.3 LUFS, -3.0 dBTP, no frozen or black spans. Independent Reviewer: PASS 8.8 (round 3, 14 Dec).
