@@ -1,0 +1,26 @@
+Type: carousel (9 slides, TikTok photo post)
+Series: Thailand's Sacred Mysteries (guide carousel, ribbon, no part number)
+Title: 5 Secrets on a Tower of Broken Plates
+QA: passed (contact sheet checked). Independent Reviewer: 8.8/10 (round 2). Safe area, faces at full size and frame edges checked.
+Slot: Sat 19 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+5 secrets on a tower of broken plates 🍽️
+Wat Arun, Bangkok. Jen came down the steep steps the wrong way…
+
+Guess the height in metres 👇
+
+Fact check 🔎 FACT: porcelain ballast, Indra on Erawan, the wind-god towers, Mount Meru, the Emerald Buddha's stay, and the height figures (Wikipedia, Lonely Planet). Jen is dramatised. AI-generated scenes.
+
+Dress: covered shoulders, long trousers or a long skirt (Lonely Planet).
+
+Thailand's Sacred Mysteries
+#socialclips66 #watarun #bangkok #วัดอรุณ #thailandtravel
+
+=== First comment (same question) ===
+Guess the height in metres 👇
+
+=== Sources ===
+https://en.wikipedia.org/wiki/Wat_Arun (porcelain used as ballast by boats from China, with shells; "Over the second terrace are four statues of the Hindu god Indra riding on Erawan"; satellite prangs devoted to the wind god Phra Phai; central prang symbolises Mount Meru; Emerald Buddha transferred to Wat Phra Kaew in 1785; height reported between 66.8 m and 86 m)
+https://www.lonelyplanet.com/points-of-interest/wat-arun/407510 (82 m-high prang; steep stairs to the top; porcelain ballast; dress code)
+Builder checks: Wikipedia does not say visitors stand beside the Indra statues, so slide 4 says "on the tower above her". "Come down facing the stairs" is labelled as our tip. No king shown or named.
