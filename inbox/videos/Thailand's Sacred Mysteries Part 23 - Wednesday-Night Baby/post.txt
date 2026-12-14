@@ -1,0 +1,26 @@
+Wednesday-night baby? Your god eats the moon.
+Length: 75.2 s, 1080x1920, -14.2 LUFS / -3.6 dBTP
+Post: TikTok video, Sat 19 Dec 2026 18:00 SGT (booking by the "Fill this week's empty slots" thread)
+Series: Thailand's Sacred Mysteries, Part 23
+Booking: isAigc true (TikTok AI label)
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (round 2, 14 Dec; round 1 was 8.4, fixed)
+
+CAPTION
+Her god eats the moon. She brought him white 🌕
+Thais born on Wednesday night are said to have Rahu as their god. Nok's tray was the only white one…
+Which day were you born? 👇
+Fact check 🔎 BELIEF: Rahu and eclipses, the Wednesday-night god, eight black offerings on Wednesday evening, never on Buddhist holy days (Temples in Thailand, Thai World View). FACT: Wat Sisa Thong in Nakhon Pathom has a giant Rahu statue, said to be Thailand's biggest (Thai World View). Nok is dramatised. AI-generated scenes.
+Thailand's Sacred Mysteries, Part 23
+#socialclips66 #พระราหู #ความเชื่อไทย #nakhonpathom #thaiculture
+
+FIRST COMMENT (pin): Which day were you born? 👇
+
+SOURCES
+https://templesinthailand.com/?p=271
+https://thaiworldview.com/bouddha/animism3.htm
+https://en.thairath.co.th/horoscope/belief/2929155
+
+NOTES
+- Script v6 from docs/project/weekly/2026-W51-gap-fill.md, unchanged. Voice: Gemini TTS Daro, one take, gaps trimmed to 0.6 s.
+- Stills: Google Flow (Nano Banana 3 hit its daily limit, so all stills are Nano Banana 2.1, 0 credits; 8 round-2 stills are Flow 1K upscaled 2x because Flow's 2K download stopped working). The Rahu statue is an AI likeness of a giant black-and-gold Rahu holding the moon, not a photo of the real Wat Sisa Thong statue.
+- Voice level: some of Daro's phrases came out softer and were lifted up to +9 dB by level_voice.py ("Keep trouble off your wedding", "Which would you bring?"). Listen once on the phone.
