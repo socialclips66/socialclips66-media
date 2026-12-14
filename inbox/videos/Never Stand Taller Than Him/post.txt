@@ -1,0 +1,33 @@
+Post: Never Stand Taller Than Him
+Slot: TikTok Fri 18 Dec 2026 18:00 SGT (Instagram Reel the next day, 19:13)
+Series: Thailand's Sacred Mysteries, Part 21
+Booking: isAigc true (TikTok AI label on)
+Length: 70.9 s, 1080x1920, 30 fps, -14.1 LUFS integrated, true peak -3.4 dBTP (measured on final.mp4)
+QA: passed (contact sheet checked; Reviewer PASS 8.9, 14 Dec)
+
+CAPTION
+Never stand taller than this Buddha head 🌳
+At Wat Mahathat in Ayutthaya, a bodhi tree holds a stone Buddha head at ground level. One legend says someone once tried to take it…
+Which temple near you has a rule like this? 👇
+Send this to someone going to Ayutthaya.
+
+Fact check 🔎 The head and the squat rule are real; the man in the story is one legend, not history. Sandstone head, made in the 1600s, visitors advised to squat: Atlas Obscura. Ayutthaya fell to the Burmese army in 1767: Culture Trip. AI-generated scenes and AI voice.
+
+Thailand's Sacred Mysteries, Part 21
+#socialclips66 #ความเชื่อไทย #วัดมหาธาตุ #ayutthaya #thailandtravel
+
+FIRST COMMENT (our own, posted in the first minute; this account can't pin; reply to comments in the first hour)
+Which temple near you has a rule like this? Tell us the temple and the town 👇
+
+LABELS ON SCREEN
+PLACE Wat Mahathat, Ayutthaya | FACT Visitors are advised to squat for photos | FACT Head from the 1600s. Ayutthaya fell in 1767 |
+ONE TELLING card, CHAPTER 1 · THE BUNDLE, CHAPTER 2 · THE ROOTS, LEGEND One telling of how it got there |
+FACT The head is still in the roots today | RULE Squat. Head below his. Don't climb.
+
+SOURCES
+- https://www.atlasobscura.com/places/buddha-head-in-tree-roots (sandstone, "made in the 1600s", bodhi tree, "you are advised to squat so you wouldn't look down on the Buddha")
+- https://theculturetrip.com/asia/thailand/articles/wat-mahathats-buddha-head-sits-in-growing-tree-roots (Ayutthaya fell to the Burmese, 1767; mentions a thief who took the head to the roots: told here as LEGEND)
+- https://www.lonelyplanet.com/points-of-interest/wat-mahathat/481052 ("a sandstone Buddha head tangled within a bodhi tree's entwined roots")
+Art: Google Flow (Nano Banana 2.1, 0 credits). Voice: Gemini TTS, Daro (take 6, hook spoken first).
+Spoken question: one, the last line "Would you have tried to take it? Yes or no." (SMM 14 Dec); the temple question is in the caption and our first comment.
+Note: "Don't climb the ruins" is general visitor advice (RULE pill), not a quoted source.
