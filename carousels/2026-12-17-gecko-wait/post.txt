@@ -40,3 +40,4 @@ Notes:
 Contact sheets: sheets/contact_tt_390_safe.jpg, sheets/contact_ig_390.jpg
 TTP self-score: 8.9/10. Independent Reviewer: FAIL 8.6 -> fixes -> PASS 8.9 (14 Dec)
 QA: passed (contact sheet checked)
+SMM look check 14 Dec: wall portraits on 02 (one looked like a royal portrait with a sash) blurred to plain dark frames, per the no-King rule. ig/02-03 show the same wall: blur them the same way before the IG copy posts (IG is Reels-only until 28 Dec).

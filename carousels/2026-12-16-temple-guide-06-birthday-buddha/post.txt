@@ -43,3 +43,4 @@ Notes:
 Contact sheets: sheets/contact_tt_390_safe.jpg, sheets/contact_ig_390.jpg
 TTP self-score: 8.9/10. Independent Reviewer: FAIL 8.6 -> fixes -> PASS 8.9 (14 Dec)
 QA: passed (contact sheet checked)
+SMM look check 14 Dec: passed (facts, safe area, faces, words, captions). Booked TikTok 16 Dec 10:00.
