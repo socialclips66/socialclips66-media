@@ -1,0 +1,44 @@
+Type: TikTok carousel (8 slides, 1080x1920). No Instagram set (Instagram is Reels only until the 28 Dec review).
+Series: Thailand's Sacred Mysteries (rule carousel: ribbon, no part number)
+Title: He Won't Say Thank You (5 rules for giving food to a monk at dawn)
+Slot: Tue 15 Dec 2026 10:00 SGT, TikTok via Buffer, AI label on (isAiGenerated true)
+Hook: playbook template 12 (insider warning) + 4 (numbered guide). Previous days: Mon 21:00 price/real-or-fake amulet, Wed 10:00 #9 birth day, Thu 10:00 #5 gecko.
+
+=== TikTok caption ===
+The monk won't say thank you. On purpose 🙏
+Every dawn, Thais wait at the roadside with hot rice. Then not one word is said…
+
+Which rule didn't you know? Comment 1-5 👇
+
+Fact check 🔎 The alms-round customs (shoes off, food into the bowl, women not touching a monk, no words) are FACT, as described by ThaiWorldView, the Michelin Guide and Thai etiquette guides. Merit and the water rite are BELIEF; practice varies by temple and region. AI-generated scenes.
+Save this before your trip to Thailand 📌
+
+Thailand's Sacred Mysteries
+#socialclips66 #thailand #ความเชื่อไทย #ตักบาตร #thaiculture
+
+=== First comment (same question) ===
+Which rule didn't you know? Comment 1-5 👇
+
+=== Slides ===
+1 Cover: HE WON'T SAY THANK YOU. / 5 rules for giving food to a monk at dawn. Rule 4 explains why.
+2 FACT: Every dawn, barefoot: monks walk out in single file at about 5 to 6 am, carrying their bowls.
+3 HOW TO: 1. Take your shoes off before you give; you stand barefoot, like the monks.
+4 HOW TO|BELIEF: 2. Hot rice, your best food ("the warmer the rice, the more merit"); never alcohol, raw meat or money.
+5 HOW TO: 3. Go low, don't touch: women usually kneel, men often stand; food into the bowl; women never touch the monk or his bowl.
+6 BELIEF: 4. He won't say thank you: no words; the monk gave you the chance to make merit, so you wai to him.
+7 BELIEF: 5. Pour the water: after the chant, families pour water onto the earth to pass the merit to loved ones who have passed on.
+8 End: Which rule did you not know? Comment 1-5. Save this before your trip to Thailand.
+
+=== Sources ===
+- ThaiWorldView, "Giving food to the monks" (5-6 am; women kneel, men stand; women cannot touch monks or their belongings; "The monks do not thank for the food" because they give the chance to earn merit; "No words are said"; freshly cooked rice; pouring water over the finger to the soil after the chant to pass merit to deceased relatives via Mae Thorani; monks walk barefoot in single file; givers traditionally wai; "Food offered shall always be the best": rice, curries, sweets, fruit): https://www.thaiworldview.com/bouddha/ceremon7.htm
+- Michelin Guide, "Of food and faith" (dawn round, back by 7 am; laymen remove shoes; "the warmer the rice, the higher the merit"; sharing merit with departed loved ones): https://guide.michelin.com/en/article/features/of-food-and-faith
+- Theo Courant, "Giving to monks in Thailand" (remove shoes; never touch a monk, especially as a woman; do not offer raw meat, alcohol, tobacco or money; stay quiet; dress modestly): https://theo-courant.com/en/giving-to-monks-thailand/
+- Checked 14 Dec 2026 with WebFetch (Firecrawl out of credits).
+
+Notes:
+- Topic check: not on CONTENT-PLAN "Already posted", not in the playbook's covered list. Overlap: "7 temple mistakes" (2 Dec) and Temple Guide 5 each had one line on women not touching monks; this post is about the alms round itself.
+- Monks never shown with a face (chest down or from behind); no money, no King, no "luck"/"blessing"; no drug, lottery or horror.
+- Review 1 (Reviewer FAIL 8.0, capped for a monk's lips at the cover's top edge) fixed 14 Dec: cover and end re-cropped (no monk face, no half-faces at the edge), slide 7 shows the hand holding the pot, slide 2 'carrying their bowls', rules 1 and 3 tied to the alms round, caption line 2 ends on '…'.
+- Art: Google Flow (Nano Banana 2.1, 9:16, 2K), juice.py 0.8. Spec: socialclips66-studio images/carousel_specs/2026-12-15-alms-rules-bold.py
+Reviewer: PASS 8.9 (round 2, 14 Dec); TTP self-score 8.9; SMM-style look check at 390 px and full size done
+QA: passed (contact sheet checked)
