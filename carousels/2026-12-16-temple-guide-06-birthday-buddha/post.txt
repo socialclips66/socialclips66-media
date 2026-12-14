@@ -1,0 +1,46 @@
+Type: TikTok carousel (10 slides, 1080x1920) + Instagram 4:5 set (ig/01-10.jpg, 1080x1350, rebuilt, not cropped)
+Series: Thai Temple Guide, Part 6
+Title: Thai Temple Guide Part 6: Find the Day You Were Born. This Is Your Buddha.
+Slot: TikTok Wed 16 Dec 10:00 SGT (moved by Gaston 14 Dec). Booking: isAigc true (SMM books)
+Instagram: yes, day after TikTok (temple-rule guide)
+Pinned comment: Which day were you born? Comment it and I'll tell you your Buddha 👇
+
+=== TikTok caption (playbook "Captions and story beats", 14 Dec) ===
+Nok prayed to the wrong Buddha for 20 years. Find yours. 🛕
+Thais pray to the Buddha of the day they were born. Nok's birth paper said Wednesday, 7:40 pm…
+Which day were you born? 👇
+Save this before your next temple visit. Send it to a friend born on a Wednesday.
+
+Fact check 🔎 FACT: the day postures and day colours, and the Wednesday split at 6 pm (Phuket 101; Thailex). CUSTOM/BELIEF: praying to your birth-day Buddha. Nok's story is made up to show the custom. AI-generated scenes.
+
+Thai Temple Guide, Part 6
+#socialclips66 #วัดไทย #ความเชื่อไทย #thaibuddha #thailand
+
+=== Instagram caption (TTP draft, IG formula; SMM to approve) ===
+Nok prayed to the wrong Buddha for 20 years. Find yours. 🛕
+Swipe to find your day's Buddha. Born on a Wednesday? Check the time: there are 8, not 7.
+Which day were you born? 👇
+Save this before your next temple visit 📌
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Postures and colours: FACT (Phuket 101, Thailex). Praying to your day's Buddha: a Thai custom. Nok's story is made up. AI-generated scenes.
+#socialclips66 #วัดไทย #ความเชื่อไทย #thaibuddha #thailand
+
+=== Sources ===
+- Phuket 101, "Seven Buddha postures" (postures, day colours, Wednesday day/night split at 6 pm, Pang Pa Lelai with elephant and monkey, light green): https://www.phuket101.net/seven-buddha-postures/
+- Thailex, Phra prajam wan (two Wednesday images): https://www.thailex.info/THAILEX/THAILEXENG/lexicon/Lexicon%20-%20Phra%20prajam%20wan.htm
+- Wikipedia, Colors of the day in Thailand (day colours; Friday light blue, Monday yellow or cream): https://en.wikipedia.org/wiki/Colors_of_the_day_in_Thailand
+- mybuddha108.com, The 7 Days Buddha images (postures cross-check): https://mybuddha108.com/articles/7_days_buddha.html
+- TTP re-check 14 Dec (Firecrawl out of credits; pages opened with WebFetch): all postures and colours on the slides match Phuket 101. Small source differences: Wikipedia gives Friday as light blue; mybuddha108 starts Wednesday night at 7 pm (Phuket 101: 6 pm, as the brief). 7:40 pm is Wednesday night under both.
+
+Notes:
+- Brief slide 8 runs over TikTok 08 (cost) + 09 (how to + save line): one 9:16 slide could not hold it at the 50 px body minimum. Words unchanged; 10 TikTok slides.
+- Playbook beat (14 Dec): end slide adds the save reason ("Save this for your next temple visit.").
+- Day slides pair the two statues left to right in the order the text names them (Sun|Mon, Tue|Wed, Thu|Fri). Monday's raised hand is the statue's right hand.
+- Heads-up for SMM: Part 5's IG caption promised "Part 6 next: the one thing you should never do with your back to a Buddha." This Part 6 is a different topic.
+- No King, no banknotes, no "luck"/"blessing". Nok's face is never shown (same white blouse, green skirt, low bun on 02 and 08).
+- Review fix 14 Dec: 06 Saturday re-rolled with both hands in the lap; 08 re-rolled as Pang Pa Lelai (seated on a rock, legs down, elephant with water pot, monkey with honeycomb); ig/07 keeps "split at 6 pm"; cover line now "Nok prayed at the Wednesday Buddha for 20 years."
+- Art: Google Flow, 0 credits. Nano Banana 3 for the cover and the day statues Sun-Fri; Nano Banana 2.1 for the rest (NB3 hit its limit). 2 takes per shot, better kept. Spec: socialclips66-studio images/carousel_specs/2026-12-16-temple-guide-06-birthday-buddha.py; art prep images/art/w51-carousels/prep.py
+Contact sheets: sheets/contact_tt_390_safe.jpg, sheets/contact_ig_390.jpg
+TTP self-score: 8.9/10. Independent Reviewer: FAIL 8.6 -> fixes -> PASS 8.9 (14 Dec)
+QA: passed (contact sheet checked)
+SMM look check 14 Dec: passed (facts, safe area, faces, words, captions). Booked TikTok 16 Dec 10:00.

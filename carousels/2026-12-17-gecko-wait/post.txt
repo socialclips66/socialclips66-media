@@ -1,0 +1,43 @@
+Type: TikTok carousel (8 slides, 1080x1920) + Instagram 4:5 set (ig/01-10.jpg, 1080x1350, rebuilt, not cropped)
+Series: Thailand's Sacred Mysteries (rule carousel: ribbon, no part number)
+Title: If a Gecko Calls Behind You, Wait 15 Minutes
+Slot: TikTok Thu 17 Dec 10:00 SGT (moved by Gaston 14 Dec). Booking: isAigc true (SMM books)
+Instagram: yes, day after TikTok (practical rule)
+Pinned comment: Would you have waited? Yes or no 👇
+
+=== TikTok caption (playbook "Captions and story beats", 14 Dec) ===
+A gecko called behind him. He left anyway. 🦎
+In Thailand, a gecko calling from behind as you leave means wait. Beam had a job interview at 9:00…
+Would you have waited? Yes or no 👇
+Save this for the next time one calls. Send it to the friend who's always late.
+
+Fact check 🔎 BELIEF: what the gecko's direction and number of calls mean, and the 15-30 minute wait (Thairath). FACT: the tokay is one of the biggest geckos and is named for its call (Wikipedia; Nick's Wildlife). Beam's story is made up to show the belief. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+#socialclips66 #ความเชื่อไทย #ตุ๊กแก #thaibeliefs #thailand
+
+=== Instagram caption (TTP draft, IG formula; SMM to approve) ===
+A gecko called behind him. He left anyway. 🦎
+Swipe to see what 15 minutes cost Beam, then how to read the calls.
+Would you have waited? Yes or no 👇
+Save this for the next time one calls 📌
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+Gecko call meanings: Thai BELIEF (Thairath). Tokay facts: Wikipedia. Beam's story is made up. AI-generated scenes.
+#socialclips66 #ความเชื่อไทย #ตุ๊กแก #thaibeliefs #thailand
+
+=== Sources ===
+- Thairath English, 7 Jun 2026 (front/above good; left good news; right caution; behind = warning, delay 15-30 minutes; 1-3 calls take care, 4-6 moderate good sign, 7-9 the best): https://en.thairath.co.th/horoscope/belief/2937988
+- The Smart Local Thailand, 20 Thai superstitions (gecko calling behind you as you leave): https://thesmartlocal.co.th/20-thai-superstitions-explained/
+- Wikipedia, Tokay gecko (25-30 cm, some to 40 cm; third-largest gecko; "tokay" is onomatopoeia of its call): https://en.wikipedia.org/wiki/Tokay_gecko
+- Nick's Wildlife, Ten terrific tokay facts: https://nickswildlife.org/2017/02/22/ten-terrific-tokay-facts/
+- TTP re-check 14 Dec (Firecrawl out of credits; WebFetch): all belief lines match Thairath; "up to about 35 cm" sits inside Wikipedia's 25-40 cm range.
+
+Notes:
+- IG set: TikTok 02 and 07 each split over two IG slides (470 px text cap), second half on a second take of the same scene (same clothes). IG copy shortened, every causal link kept (the call, Grandpa's "15 minutes", he went to be early, storm, seat filled, Grandpa 15 min later and dry).
+- No lottery angle, never "luck". No horror grade (no-horror week); daylight art, one night end slide.
+- Beam: white shirt, dark trousers, black helmet, navy backpack on 02 and 06. Grandpa: white vest, blue checked sarong on 02 and 07.
+- Art: Google Flow, 0 credits. Nano Banana 3 for the cover; Nano Banana 2.1 for the rest. 2 takes per shot, better kept. Review fix 14 Dec: cover full bleed, moved down 90 px with a dark fade under the ribbon; slide 04 uses the clean take (gabove_1); slide 06 restores "he pushes it out" and "to the market". Spec: socialclips66-studio images/carousel_specs/2026-12-17-gecko-wait-bold.py
+Contact sheets: sheets/contact_tt_390_safe.jpg, sheets/contact_ig_390.jpg
+TTP self-score: 8.9/10. Independent Reviewer: FAIL 8.6 -> fixes -> PASS 8.9 (14 Dec)
+QA: passed (contact sheet checked)
+SMM look check 14 Dec: wall portraits on 02 (one looked like a royal portrait with a sash) blurred to plain dark frames, per the no-King rule. ig/02-03 show the same wall: blur them the same way before the IG copy posts (IG is Reels-only until 28 Dec).
