@@ -1,0 +1,38 @@
+Type: carousel (8 slides, TikTok photo post) + Instagram 4:5 set in ig/ (9 slides: slide 3 split in two for the 35% text cap)
+Series: Thailand's Sacred Mysteries (ribbon, no part number)
+Title: Guess the price. 5 Thai amulets. 2 are fakes.
+Slot: Thu 24 Dec 2026, 21:00 SGT (TikTok). Instagram copy the day after. AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines; every amulet A-E keeps one design on slides 1, 7, 8; no cash, no temple, no app logo).
+Answer, cheapest to priciest: C, E, A, D, B (slides 2-6 reveal in that order).
+
+=== Caption ===
+One fake came with a refund promise. It was still fake 😳
+5 amulets, from 49 baht to about 100 million. Rank them before you swipe…
+👇 How many in the right spot? 0-5
+Save this before you buy your next amulet, send it to the friend who just bought one online.
+Next: Saturday, would the Grand Palace let you in?
+Fact check 🔎 FACT: prices as reported by Thaiger (2024 auction case), Thaiger/Khaosod (2023), Thai press via Wikipedia (Jatukham, Benjapakee) and Thairath (Somdej, 2 Sep 2026). Reported prices, not valuations. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #amulet #thailand #fakeamulet
+
+=== First comment (same question) ===
+How many in the right spot? 0-5 👇
+
+=== Instagram caption ===
+One fake came with a refund promise. It was still fake 😳
+5 amulets, from 49 baht to about 100 million. Rank them A to E, cheapest first, before you swipe… Most dealers are honest: ask for the history before you pay.
+👇 How many in the right spot? 0-5
+Save this before you buy your next amulet, send it to the friend who just bought one online.
+Next: Saturday, would the Grand Palace let you in?
+Fact check 🔎 FACT: prices as reported by Thaiger (2024 auction case), Thaiger/Khaosod (2023), Thai press via Wikipedia (Jatukham, Benjapakee) and Thairath (Somdej, 2 Sep 2026). Reported prices, not valuations. AI-generated scenes.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+#socialclips66 #thaiamulet #amulet #thailand #fakeamulet
+(IG slide copy is cut to fit the 35% text cap; the cut lines are in this caption.)
+
+=== Sources ===
+E (auction fake): https://thethaiger.com/news/national/bangkok-scam-youth-nabbed-for-fake-amulet-auction (14 May 2024, checked 18 Dec): Luang Phor Thuad amulet, seller "guaranteed the authenticity... offering a 10,000 baht compensation if proven otherwise", won at 13,500 baht, a fake arrived; 23-year-old arrested on a fraud warrant, denied involvement.
+A (temple-site fakes): https://thethaiger.com/news/national/temple-scam-thai-abbot-chinese-nationals-caught-in-273-million-baht-fake-amulet-scheme (9 Aug 2023, checked 18 Dec): sold to Chinese tour groups inside a monastery, "costing a mere 400 baht each to produce... sold... for over 20,000 baht"; also https://www.khaosodenglish.com/news/2023/08/09/the-zero-coin-tour-invades-the-famous-temple-amulet-business/amp/ (SMM's source).
+C (Jatukham): https://en.wikipedia.org/wiki/Jatukham_Rammathep (checked 18 Dec): first batch 1987; "the price of the original 1987 medallion surged from just 49 baht"; FPO estimate ~22 billion baht circulation (post says only "billions"). 2007 craze: https://thailandjourney.bangkokpost.com/timeline/2007/magical-jatukham-talismans-set-off-national-craze
+D (Benjapakee): https://en.wikipedia.org/wiki/Thai_Buddha_amulet (checked 18 Dec): the five Benja Phakhi amulets "are valued at over 10 million baht" (cites Komchadluek).
+B (Somdej): https://en.thairath.co.th/lifestyle/amulet/2956888 (Thairath, 2 Sep 2026; SMM research, docs/project/research/real-or-fake-amulets.md): large-mould Somdej estimated around 100 million baht, same holder since 1977 (owner not named on the slide).
+Art: Draw Things (local API, flux schnell) renders + composites (studio repo images/art/w52-2100/comp.py). Prices are text only; the art shows amulets only. No cash, no recognisable temple, no real app or logo (the auction screen is our own plain mock-up).
