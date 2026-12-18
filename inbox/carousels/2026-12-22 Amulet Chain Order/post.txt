@@ -1,0 +1,34 @@
+Type: carousel (8 slides, TikTok photo post) + Instagram 4:5 set in ig/
+Series: Thailand's Sacred Mysteries (ribbon, no part number)
+Title: Your 3 amulets are in the wrong order.
+Slot: Tue 22 Dec 2026, 21:00 SGT (TikTok). Instagram copy the day after. AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size faces/edges checked; no faces in this post).
+HOLD (slide 4, needs SMM): the brief's line "The wearer's right (your left in the mirror)" is not right. Thairath says the wearer's right is the ONLOOKER's left ("ซ้ายของคนมอง"); in a mirror your right side shows on your right. Smallest fix, built as 04_PROPOSED_FIX.jpg / ig/04_PROPOSED_FIX.jpg: "The wearer's right (a friend's left as they face you) gets the senior monk." If SMM approves, rename 04_PROPOSED_FIX.jpg -> 04.jpg (both folders). There is no 04.jpg until then.
+
+=== Caption ===
+Your amulet chain has a ranking. Is yours upside down? 📿
+The Buddha goes in the middle. But which monk goes on your right…
+👇 Odd or even? Count yours: just the number
+Save this before you put your chain back on, send it to the friend with 5 amulets.
+Next: Thursday, guess the price of 5 amulets. 2 are fakes.
+Fact check 🔎 CUSTOM/BELIEF: how Thai collectors arrange several amulets (Thairath, 15 Jul 2026). AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #amulet #thailand #thaiculture
+
+=== First comment (same question) ===
+Odd or even? Count yours: just the number 👇
+
+=== Instagram caption ===
+Your amulet chain has a ranking. Is yours upside down? 📿
+The Buddha sits in the middle, closest to the heart; anywhere else reads as disrespect (BELIEF). Revered monks go either side, and the wearer's right outranks the left. Charms go lowest. Wearing 2 or 4? Collectors add a small takrut at the back to make it odd.
+👇 Odd or even? Count yours: just the number
+Save this before you put your chain back on, send it to the friend with 5 amulets.
+Next: Thursday, guess the price of 5 amulets. 2 are fakes.
+Fact check 🔎 CUSTOM/BELIEF: how Thai collectors arrange several amulets (Thairath, 15 Jul 2026). AI-generated scenes.
+Follow @socialclips66 for a new Thai mystery every night 🕯️
+#socialclips66 #thaiamulet #amulet #thailand #thaiculture
+(IG slide copy is cut to fit the 35% text cap; the cut lines are in this caption.)
+
+=== Sources ===
+https://www.thairath.co.th/lifestyle/amulet/2944066 (Thairath, 15 Jul 2026, checked 18 Dec via Firecrawl): powers of several amulets never clash; centre = a Buddha image (Somdej, Phra Phuttha Chinnarat, Emerald Buddha or the birth-day Buddha) because the Buddha ranks highest; next revered monks (e.g. Luang Pu Thuat, Luang Phor Koon) left and right; lowest / back of the neck: charms such as takrut; left-right counted from the wearer's chest, the wearer's right (the onlooker's left) slightly higher; odd numbers 1/3/5/7; with 2 or 4, collectors hang a takrut or small amulet at the back of the neck to make it odd; how you live matters more than number or price. Its line on images of royalty is left out on purpose.
+Art: Draw Things (local API, flux schnell) renders + composites (studio repo images/art/w52-2100/); slide 2 reuses real-or-fake-03/s7_ig2, slide 6 reuses amulet-together/a4_seven (warm grade). No cash, no royals, no faces.
