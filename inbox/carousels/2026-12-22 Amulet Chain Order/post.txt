@@ -2,7 +2,7 @@ Type: carousel (8 slides, TikTok photo post) + Instagram 4:5 set in ig/
 Series: Thailand's Sacred Mysteries (ribbon, no part number)
 Title: Your 3 amulets are in the wrong order.
 Slot: Tue 22 Dec 2026, 21:00 SGT (TikTok). Instagram copy the day after. AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size faces/edges checked; no faces in this post).
+QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size monk-relief faces checked). Rebuilt 18 Dec after Reviewer FAIL 8.1: new monk reliefs (robe, shaved head, whole faces, Thai frames) on 1/3/4/8; slide 3 its own picture; slide 4 arrow on the picture-left piece (front view = wearer's right); slide 8 chain coiled in the palm with the pieces ringed on it.
 Slide 4 fix (SMM approved 18 Dec): "The wearer's right (a friend's left as they face you) gets the senior monk." (Thairath: the wearer's right is the onlooker's left.)
 
 === Caption ===
@@ -31,4 +31,4 @@ Follow @socialclips66 for a new Thai mystery every night 🕯️
 
 === Sources ===
 https://www.thairath.co.th/lifestyle/amulet/2944066 (Thairath, 15 Jul 2026, checked 18 Dec via Firecrawl): powers of several amulets never clash; centre = a Buddha image (Somdej, Phra Phuttha Chinnarat, Emerald Buddha or the birth-day Buddha) because the Buddha ranks highest; next revered monks (e.g. Luang Pu Thuat, Luang Phor Koon) left and right; lowest / back of the neck: charms such as takrut; left-right counted from the wearer's chest, the wearer's right (the onlooker's left) slightly higher; odd numbers 1/3/5/7; with 2 or 4, collectors hang a takrut or small amulet at the back of the neck to make it odd; how you live matters more than number or price. Its line on images of royalty is left out on purpose.
-Art: Draw Things (local API, flux schnell) renders + composites (studio repo images/art/w52-2100/); slide 2 reuses real-or-fake-03/s7_ig2, slide 6 reuses amulet-together/a4_seven (warm grade). No cash, no royals, no faces.
+Art: Draw Things (local API, flux schnell) renders + composites (studio repo images/art/w52-2100/); slide 2 reuses real-or-fake-03/s7_ig2, slide 6 reuses amulet-together/a4_seven (warm grade). Chain built from separate renders (monk pieces m1/m2, Somdej s1, rope ch, palm hp). No cash, no royals, no human faces.
