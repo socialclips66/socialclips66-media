@@ -2,7 +2,7 @@ Type: carousel (8 slides, TikTok photo post) + Instagram 4:5 set in ig/
 Series: Thailand's Sacred Mysteries (ribbon, no part number)
 Title: Your 3 amulets are in the wrong order.
 Slot: Tue 22 Dec 2026, 21:00 SGT (TikTok). Instagram copy the day after. AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size monk-relief faces checked). Rebuilt 18 Dec after Reviewer FAIL 8.1: new monk reliefs (robe, shaved head, whole faces, Thai frames) on 1/3/4/8; slide 3 its own picture; slide 4 arrow on the picture-left piece (front view = wearer's right); slide 8 the cover chain on dark cloth (hand dropped after re-review); right piece clears x 920 on 1/3/4.
+QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size monk-relief faces checked). Rebuilt 18 Dec after Reviewer FAIL 8.1: new monk reliefs (robe, shaved head, whole faces, Thai frames) on 1/3/4/8; slide 3 its own picture; slide 4 arrow on the picture-left piece (front view = wearer's right); slide 8 the cover chain on a plain black background (hand dropped after re-review); right piece clears x 920 on 1/3/4.
 Slide 4 fix (SMM approved 18 Dec): "The wearer's right (a friend's left as they face you) gets the senior monk." (Thairath: the wearer's right is the onlooker's left.)
 
 === Caption ===
