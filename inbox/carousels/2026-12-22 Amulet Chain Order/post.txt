@@ -3,7 +3,7 @@ Series: Thailand's Sacred Mysteries (ribbon, no part number)
 Title: Your 3 amulets are in the wrong order.
 Slot: Tue 22 Dec 2026, 21:00 SGT (TikTok). Instagram copy the day after. AI label on when booking (isAigc: true).
 QA: passed (contact sheet checked). Builder self-score 8.8/10 (390 px sheet with safe lines, full-size faces/edges checked; no faces in this post).
-HOLD (slide 4, needs SMM): the brief's line "The wearer's right (your left in the mirror)" is not right. Thairath says the wearer's right is the ONLOOKER's left ("ซ้ายของคนมอง"); in a mirror your right side shows on your right. Smallest fix, built as 04_PROPOSED_FIX.jpg / ig/04_PROPOSED_FIX.jpg: "The wearer's right (a friend's left as they face you) gets the senior monk." If SMM approves, rename 04_PROPOSED_FIX.jpg -> 04.jpg (both folders). There is no 04.jpg until then.
+Slide 4 fix (SMM approved 18 Dec): "The wearer's right (a friend's left as they face you) gets the senior monk." (Thairath: the wearer's right is the onlooker's left.)
 
 === Caption ===
 Your amulet chain has a ranking. Is yours upside down? 📿
