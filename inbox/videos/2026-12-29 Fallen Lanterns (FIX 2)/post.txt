@@ -1,0 +1,39 @@
+STATUS: FIX 2 (label pass) for the booked post TikTok Tue 29 Dec 18:00 SGT, Metricool 467446722. SMM swaps the media and edits the caption on the booked post (an edit, not a re-booking).
+Type: TikTok video, 1080x1920, 57.83 s, H.264 30 fps, AAC (audio copied untouched from FIX 1).
+Series: Thailand's Sacred Mysteries, Part 33
+Title: She Sold Fallen Lanterns
+Brief: studio videos/briefs/2026-12-20-w53-videos.md item 2; storyline docs/project/weekly/2026-W53-W01-storylines.md "FL".
+
+WHAT CHANGED (only these frames; every other frame and the audio are the FIX 1 file):
+- 0-3.3 s ribbon: "THAILAND'S SACRED MYSTERIES · PART 33" (was 19). Ribbon 774 px wide, x 58-832, y 190-250.
+- 55.55-57.83 s next card: "Next: tomorrow," / "the god's mouse." (was "Next: the doll she paid to burn."), box x 80-900, y 600-900.
+- Method (lean rule): fx engine re-rendered frames 0-98 and 1666-1734 only, captions/labels/cards burned as in build.sh, spliced at the two shot cuts onto the decoded FIX 1 frames. Check: SSIM of the re-rendered frames vs the booked ones 0.95-0.98 (grain only); frame at 30 s identical to the booked file.
+
+CAPTION (TikTok, edited):
+She sold fallen sky lanterns as new. Her mother had warned her.
+Northern Thai belief: a fallen lantern carries someone's sorrow. Look closely at her patches.
+A: you'd let one go. B: never again 👇
+Send this to the friend who wants to see Yi Peng.
+
+Fact check 🔎 Northern Thai belief: releasing a lantern floats misfortune away (Fine Arts Dept, Chiang Mai National Museum). In 2013, 1,425 fallen lanterns were found on Chiang Mai's runway. Releasing one in Chiang Mai needs permission under a 2016 provincial notice (both Mangozero). Nim and her story are dramatised. AI-generated scenes.
+
+Next: tomorrow 6 pm, the pink god you don't talk to
+Thailand's Sacred Mysteries, Part 33
+#socialclips66 #yipeng #chiangmai #thaibelief #thaiculture
+
+FIRST COMMENT: A: you'd let one go. B: never again 👇
+
+Booking: isAigc true, autoAddMusic false
+
+QA: passed (contact sheet checked)
+Reviewer: PASS 9.0 (label pass: changed frames + caption), 20 Dec.
+Made by: TTV for SMM, 20 Dec 2026.
+
+Sources:
+- Fine Arts Department, Chiang Mai National Museum, "โคมยี่เป็ง" (releasing a lantern floats misfortune away): https://www.finearts.go.th/promotion/view/32538-
+- Pantip 32821955 (2014): a fallen lantern means someone floated their sorrow to you; make merit: https://pantip.com/topic/32821955
+- madchima.org, "ลอยโคม .. ความเชื่อของคนล้านนา": https://www.madchima.org/forum/index.php?topic=1676.0;wap2
+- Mangozero (30 Oct 2020): 1,425 fallen lanterns on Chiang Mai's runway in 2013; 2016 provincial notice requires permission: https://www.mangozero.com/floating-lantern/
+- The Thaiger (8 Oct 2025): Chiang Mai's 2025 Yi Peng rules, permission through the district: https://thethaiger.com/news/chiang-mai/chiang-mai-bans-lanterns-in-red-zones-during-yi-peng-festival
+- Thairath (23 Nov 2018), backup for the runway fact: https://www.thairath.co.th/news/local/north/1428246
+Dramatised: Nim, her mother, the patches, the return, the handwriting and the loan.
