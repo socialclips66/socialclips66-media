@@ -1,8 +1,8 @@
 Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
-Series: Thai Temple Guide, Part 11
+Series: Thai Temple Guide, Part 13
 Title: 5 things Thais won't do on 1 January
 Slot: Thu 31 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 2).
+QA: passed (contact sheet checked). Ribbon renumbered Part 11 -> 13 on 21 Dec (SMM; ribbon only). Independent Reviewer PASS 8.9 (21 Dec, round 2).
 
 === Caption ===
 Thais won't sweep the house on 1 January. Here's why 🧹
@@ -10,7 +10,7 @@ Lin planned a big New Year clean and a haircut. Her aunt stopped her at the broo
 Which one did you break last year? 1-5 👇
 Fact check 🔎 BELIEF: five things Thais avoid on New Year's Day (Khaosod, via Prachachat, 1 Jan 2023; Thai News Agency). Lin and her aunt are dramatised. AI-generated scenes.
 Next: tonight, 6 pm
-Thai Temple Guide, Part 11
+Thai Temple Guide, Part 13
 #socialclips66 #ปีใหม่ #ความเชื่อไทย #newyear #thaiculture
 
 === First comment (same question) ===
