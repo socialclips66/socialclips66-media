@@ -1,0 +1,36 @@
+STATUS: NEW, for booking TikTok Mon 28 Dec 18:00 SGT (then YT Short + IG Reel copies).
+Type: TikTok video, 1080x1920, 44.7 s, H.264 30 fps, AAC, -14.2 LUFS.
+Series: Thailand's Sacred Mysteries, Part 32
+Title: Only 4 Held Amulets
+Brief: studio videos/briefs/2026-12-20-w53-videos.md item 0; storyline docs/project/weekly/2026-W53-W01-storylines.md "V1".
+
+BUILD NOTES:
+- W52 Flow-hybrid look: Google Flow keyframes (Nano Banana, free tier) + comp.py motion; Daro voice (Gemini TTS).
+- Script trimmed to ~115 words for 44.7 s (brief allows); round 2 put back "people wanted protection" (Reviewer: the motive was missing). First line, the 31/27/4 line and the last line word for word.
+- Frame 1 chedi drawn gilded gold with ringed tiers and a tall ringed spire between red-tiled halls, to match the real Bang Khun Phrom chedi (SMM: gold is correct; the storyline's "white" was replaced).
+- Hook text from frame 0: "31 CRATES CAME OUT. / HOW MANY HELD AMULETS?" Place label by 4 s (FACT badge "Wat Mai Amataros, Bangkok" at 3.9 s). Low temple bell at 1.5 s.
+- Cards: BASED ON A TRUE STORY (WWI hole), "Your guess: higher or lower than 10?" at ~65%, "1 baht of gold = 15 g" at the gold line, end card + "Part 32 · Next: tomorrow, 6 pm".
+
+CAPTION (TikTok):
+31 crates came out of this chedi. Guess how many held amulets 🏺
+In 1870 they were sealed in for good. Then someone found a hole the size of a wrist…
+Nobody counted what came up on a hook. Your guess? 👇
+
+Fact check 🔎 FACT: amulets sealed in the Bang Khun Phrom chedi in 1870, hooked out through a hole from the First World War on, and the temple's 1957 opening: 31 crates, 27 of mud, 2,950 amulets, rented at 1,000 baht each when a baht of gold (15 g) cost 300-400 baht (Thairath; Silpa-Mag). The villagers at the hole are dramatised. AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 32
+Next: tomorrow 6 pm, the girl who sold fallen lanterns
+#socialclips66 #พระสมเด็จ #amulet #bangkok #thaiculture
+
+FIRST COMMENT: Nobody counted what came up on a hook. Your guess? 👇
+
+Booking: isAigc true, autoAddMusic false
+
+Sources:
+- Thairath (Thepchu Thapthong's 1965 book, deputy abbot's account): https://www.thairath.co.th/lifestyle/amulet/2910552
+- Silpa-Mag: https://www.silpa-mag.com/history/article_84525
+Dramatised: the villagers with the lamp at the hole; faces of diggers and counting monks.
+
+QA: passed (contact sheet + full-size faces checked)
+Reviewer: PASS 8.8 (round 4, 21 Dec).
+Made by: TTV for SMM, 21 Dec 2026.
