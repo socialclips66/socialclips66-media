@@ -1,0 +1,20 @@
+Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (ribbon, no part number)
+Title: You'd be turned away in one of these
+Slot: Sat 26 Dec 2026, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 3).
+
+=== Caption ===
+You'd be turned away at the Grand Palace in one of these 👕
+Jess had 20 minutes and one last stop before her flight. She didn't change…
+Score yourself out of 6 👇
+Fact check 🔎 FACT: the dress code and its 11 banned items, including pyjamas, and the 8:30 am-3:30 pm opening (royalgrandpalace.th, Practical Information). Jess is dramatised. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #grandpalace #bangkok #thailandtravel #traveltips
+
+=== First comment (same question) ===
+Score yourself out of 6 👇
+
+=== Sources ===
+Read 20 Dec, royalgrandpalace.th/en/visit/practical-information: "Visitors to The Grand Palace must dress appropriately because The Grand Palace is a place of reverence for the Thai people. Inappropriate clothes for entry into The Grand Palace are as follows: No sleeveless shirts; No vests; No short top; No see through tops; No short hot pants or short pants; No torn pants; No tight pants; No bike pants; No mini skirts; No pants skirts; No sleeping suit"; "The Grand Palace is open daily from 8:30 AM - 3:30 PM".
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.

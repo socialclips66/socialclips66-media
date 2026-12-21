@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thai Temple Guide, Part 9
+Title: 5 traps at Bangkok's temple gates
+Slot: Tue 29 Dec 2026, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 2).
+
+=== Caption ===
+"The palace is closed today." It isn't 🚫
+Mark had 3 days in Bangkok. He lost the first morning to one friendly sentence…
+Have you met one of these? 1-5 👇
+Fact check 🔎 FACT: Grand Palace hours and the 'closed today' detour, the gem-shop sale and the meter tip (Fizen 2026; hours from royalgrandpalace.th); fake-monk warning (The Thaiger, Phuket officials); 500-baht foreign ticket (GetYourGuide/Trip.com 2026). Most drivers and sellers are honest. Mark is dramatised. AI-generated scenes.
+Next: tomorrow 9 pm, why Thais chant at midnight
+Thai Temple Guide, Part 9
+#socialclips66 #bangkok #grandpalace #thailandtravel #traveltips
+
+=== First comment (same question) ===
+Have you met one of these? 1-5 👇
+
+=== Sources ===
+Sources: https://blog.fizen.io/bangkok-thailand-scams-2026/ ; https://thethaiger.com/news/phuket/Officials-warn-fake-monks-targeting-Phuket-tourists ; https://www.getyourguide.com/bangkok-l169/bangkok-grand-palace-wat-pho-and-wat-arun-guided-tour-t937331/ ; builder re-checks hours and ticket price on royalgrandpalace.th the day before building.
+Read 20 Dec: Fizen 2026 ("The Grand Palace's official site lists daily hours of 8:30am to 4:30pm, with tickets sold until 3:30pm"; "Neither the Thai government nor the royal family sponsors gem shops"; taxis that refuse the meter); The Thaiger ("Fake-monks are not calm when collecting alms, they are frequently looking around and trying to identify people likely to offer money instead of..."); GetYourGuide 2026 (Grand Palace THB 500). royalgrandpalace.th, read 20 Dec: "500 baht for Foreigners"; "The Grand Palace is open daily from 8:30 AM - 3:30 PM". The dress code is left to the 26 Dec Grand Palace carousel.
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.

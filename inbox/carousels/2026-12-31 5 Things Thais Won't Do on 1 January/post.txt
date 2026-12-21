@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thai Temple Guide, Part 11
+Title: 5 things Thais won't do on 1 January
+Slot: Thu 31 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 2).
+
+=== Caption ===
+Thais won't sweep the house on 1 January. Here's why 🧹
+Lin planned a big New Year clean and a haircut. Her aunt stopped her at the broom…
+Which one did you break last year? 1-5 👇
+Fact check 🔎 BELIEF: five things Thais avoid on New Year's Day (Khaosod, via Prachachat, 1 Jan 2023; Thai News Agency). Lin and her aunt are dramatised. AI-generated scenes.
+Next: tonight, 6 pm
+Thai Temple Guide, Part 11
+#socialclips66 #ปีใหม่ #ความเชื่อไทย #newyear #thaiculture
+
+=== First comment (same question) ===
+Which one did you break last year? 1-5 👇
+
+=== Sources ===
+Read 20 Dec, Prachachat (https://www.prachachat.net/hilight-prachachat/news-1165282, citing Khaosod): "1.หลีกเลี่ยงการทำความสะอาดบ้าน ... การซักล้าง ปัดกวาดหยากไย่ ขัดกระจก ... เช็ดถูพื้น"; "2.ไม่ควรสระผม ตัดผม และตัดเล็บ ... การใช้ของมีคมก็มีความหมายถึงการตัดสิ่งดี ๆ"; "4.ห้ามพูดคำหยาบ ทะเลาะวิวาท"; "5.ระมัดระวังในการทำของตกแตก"; "6.ไม่ใส่เสื้อผ้าสีทึบ เช่น สีดำ สีกรมท่า ... ถือว่าเป็นการใส่ไว้ทุกข์ ... ใส่เสื้อผ้าสีสันสดใส". (Item 3 there, harming animals, is left out.)
+Sources: https://www.prachachat.net/hilight-prachachat/news-1165282 ; https://www.facebook.com/thainews/posts/1291427046353882/ (Thai News Agency, MCOT: "ห้ามทำงานบ้าน (ซักล้าง/กวาดบ้าน) ในวันที่ 1 มกราคม").
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.
