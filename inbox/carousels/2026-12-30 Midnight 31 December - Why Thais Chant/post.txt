@@ -1,0 +1,21 @@
+Type: carousel (7 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thai Temple Guide, Part 10
+Title: Midnight, 31 December: why Thais chant in temples
+Slot: Wed 30 Dec 2026, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 2).
+
+=== Caption ===
+At midnight on 31 December, many Thais are chanting in temples 🕯️
+Joy always counted down at the mall. This year her father asked for one thing…
+Where will you be at midnight? A, B or C 👇
+Fact check 🔎 FACT: New Year's Eve chanting in temples, started by the Religious Affairs Department in 2005 (Ministry of Culture calendar); central events at Wat Saket, Wat Arun, Wat Pho (Ministry of Culture). Joy and her father are dramatised. AI-generated scenes.
+Next: tomorrow 10 am, what Thais won't do on 1 January
+Thai Temple Guide, Part 10
+#socialclips66 #สวดมนต์ข้ามปี #newyear #thaiculture #thailand
+
+=== First comment (same question) ===
+Where will you be at midnight? A, B or C 👇
+
+=== Sources ===
+Sources: https://calendar.m-culture.go.th/events/101993 ; Ministry of Culture post naming the central temples (Wat Saket, Wat Arun, Wat Pho): https://www.facebook.com/ThaiMCulture/posts/1421114749384219/ ; read 20 Dec: "นับตั้งแต่ปี พ.ศ. ๒๕๔๘ กรมการศาสนา ... ได้ริเริ่มจัดกิจกรรมเคาท์ดาวน์ 'สวดมนต์ข้ามปี' ในวัดเป็นครั้งแรก" (m-culture calendar) and "ส่วนกลาง ณ วัดสระเกศ วัดอรุณราชวราราม วัดพระเชตุพน" (Ministry FB post).
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.

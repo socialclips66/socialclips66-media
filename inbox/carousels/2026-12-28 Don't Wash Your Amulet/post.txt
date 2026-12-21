@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (ribbon, no part number)
+Title: Don't wash your amulet. 6 things are hiding inside
+Slot: Mon 28 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 4).
+
+=== Caption ===
+There's cooked rice inside Thailand's million-baht amulet 🍚
+Beam scrubbed one corner of his grandfather's amulet. Then he saw what came off on the cloth…
+Is yours dark or white? D or W 👇
+Fact check 🔎 FACT: the original Somdej powder mix of lime from burnt seashells, cooked rice, banana, 108 herbs, flower pollen, incense ash and the monk's own food, and the old lacquer coat, as recorded by amulet scholars (Thairath, 'Traces of time: the value of real Somdej Toh amulets', citing Triyampavai); water harms powder amulets (Thairath); Wat Rakhang Somdej prices in the millions (Silpa-Mag). Beam is dramatised. AI-generated scenes.
+Thailand's Sacred Mysteries
+Tonight 6 pm: the chedi where 1870's Somdej were sealed
+#socialclips66 #พระสมเด็จ #thaiamulet #amulet #thaiculture
+
+=== First comment (same question) ===
+Is yours dark or white? D or W 👇
+
+=== Sources ===
+Read 20 Dec, https://www.thairath.co.th/lifestyle/amulet/2859593 : Triyampavai divides the original materials into bulk materials "ปูนขาว ข้าวสุก กล้วย" (lime, cooked rice, banana; "เมื่อผสมมาก วรรณะจะอมเหลือง ... เนื้อพระจะมีความนุ่มเพิ่มขึ้น") and sacred materials "ผงวิเศษ 5 ประการ ... ผงว่าน 108 ผงเกสรดอกไม้ต่างๆ เถ้าธูป"; "ปูนขาวที่ใช้ทำพระสมเด็จฯ ได้มาจากการเผาเปลือกหอย" (a disciple's account, Phra Thammathavorn via Phra Ajarn Khwan); Asst Prof Rangsan Tosuwan: "จะเห็นรูพรุนของเข็ม ที่เกิดจากผงธูปบูชาพระ เมื่อเวลาอายุ ผงธูปจะหลุดออกเป็นรูพรุน ... ส่วนผสมของดอกไม้บูชาพระและเศษอาหารที่ท่านเจ้าประคุณสมเด็จได้ละกิเลส นำมาตากให้แห้งสนิท ตำให้ละเอียดและผสมอยู่ในมวลสาร"; Ajarn Pracham U-arun: "รัก ... จากประเทศจีน ในตอนแรกมีสีดำ มีการนำมาผสมกับหินผงสีแดง"; "มากว่า 150 ปี". https://www.silpa-mag.com/history/article_84525 : "พระสมเด็จวัดระฆังฯ ... ราคาในวงการพระเครื่องอยู่ที่หลักล้าน". https://en.thairath.co.th/lifestyle/life/2941217 , read 20 Dec: "the correct advice is 'always to remove the amulet before bathing.'"; "water to seep inside, which immediately harms the amulet's material, especially powder-based ones that may dissolve, crumble, or develop mold easily".
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.

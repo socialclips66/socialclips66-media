@@ -1,0 +1,21 @@
+Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thai Temple Guide, Part 8
+Title: Start 2027 at these 9 temples
+Slot: Tue 29 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 3).
+
+=== Caption ===
+9 temples, 1 day. Thais start the new year this way 🛕
+Nan had one day before her new job. Her mother made it to eight…
+Time for only one. Which temple do you pick? 1-9 👇
+Fact check 🔎 BELIEF: the 9-temple New Year custom and what each name is said to bring; lists vary by tour and year (UTDID 'ไหว้พระ 9 วัด', Kapook Travel). FACT: the temples, the Golden Mount's 344 steps (Visit Thailand Today, as used for our 25 Dec video), the dress code; the boat order is one guide's route. Nan is dramatised. AI-generated scenes.
+Next: tonight 9 pm, 5 traps at the palace gates
+Thai Temple Guide, Part 8
+#socialclips66 #ไหว้พระ9วัด #bangkok #thailandtravel #thaiculture
+
+=== First comment (same question) ===
+Time for only one. Which temple do you pick? 1-9 👇
+
+=== Sources ===
+Sources: https://www.utdid.com/fortune/nine-temples ; https://travel.kapook.com/view/8373 (builder matches each meaning to one list and keeps that list throughout, and confirms the ferry order Tha Tien > Wat Arun > Wat Rakhang > Wat Kalayanamit or reorders the stops). Read 20 Dec on UTDID: the name-meaning table, "เลข 9 พ้องเสียงกับคำว่าก้าว", the one-day route, and "ไม่จำเป็นต้องครบ 9 วัดในวันเดียว ความตั้งใจ... สำคัญกว่าจำนวนวัด".
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.

@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (ribbon, no part number)
+Title: Your Buddha shelf: 5 mistakes
+Slot: Wed 30 Dec 2026, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (21 Dec, round 3).
+
+=== Caption ===
+Your Buddha shelf might be in the wrong place. Thais spot it in a second 🙏
+Ae put Grandma's Buddha on the shoe cabinet. Grandma was coming for New Year…
+How many images on your shelf? Just the number 👇
+Fact check 🔎 BELIEF: where a Buddha shelf should and shouldn't go, and the odd number of images (Sanook Home, '10 tips for a Buddha shelf'). Ae is dramatised. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #หิ้งพระ #ความเชื่อไทย #thaihome #thaiculture
+
+=== First comment (same question) ===
+How many images on your shelf? Just the number 👇
+
+=== Sources ===
+Sources: http://www.sanook.com/home/9521/ (mirror read 20 Dec: https://doi.nrct.go.th/Article/article/45).
+Art: Google Flow stills (Nano Banana 3 for covers where the quota allowed, 2.1 for the rest), finished with images/juice.py; slides from images/carousel_specs (studio repo). No faces at full size, no royal, no cash, no readable signs.
