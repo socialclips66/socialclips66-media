@@ -1,0 +1,40 @@
+STATUS: FIX of the booked post (Metricool, TikTok Wed 30 Dec 18:00 SGT). Only the end-card pill (43.3-45.0 s) and the caption Next line changed; audio and 0-39.8 s identical, 39.8-43.2 s re-encoded with no visible change.
+Type: TikTok video, 1080x1920, 45.0 s, H.264 30 fps, AAC, -14.4 LUFS.
+Series: Thailand's Sacred Mysteries, Part 34
+Title: Tell the Mouse, Not the God
+Brief: studio videos/briefs/2026-12-20-w53-videos.md item 1; storyline docs/project/weekly/2026-W53-W01-storylines.md "V2".
+
+BUILD NOTES:
+- W52 Flow-hybrid look: Google Flow keyframes (Nano Banana, free tier) + comp.py motion; Daro voice (Gemini TTS).
+- Trim to fit 45 s (brief allows): cut "It carries your words to him."; pauses capped at 0.3 s. First and last lines word for word.
+- Hook text from frame 0: "16 M OF PINK. / COVER THE MOUSE'S OTHER EAR." Place label by 4 s (FACT badge "Wat Saman Rattanaram, Chachoengsao" at 4.0 s). Small bell at 1.5 s.
+- For Gaston's ear: the last phrase ("She'll never know his. Would you whisper yours here?") needed +8.7 dB of levelling (guide ~+6), so give the end lines a listen.
+
+CAPTION (TikTok):
+16 metres of pink god. Almost nobody talks to him 🐭
+Here you tell your wish to the mouse and cover its other ear. Mai had no hand free…
+Pick one: A tell the mouse, B tell the god 👇
+
+Fact check 🔎 FACT: the reclining pink Ganesha at Wat Saman Rattanaram, Chachoengsao, about 16 m high (Tripadvisor; Bangkok Authority gives 15-16 m). BELIEF: whispering to the mouse while covering its other ear (TrueID Travel). Mai and the old man are dramatised. AI-generated scenes.
+
+Next: tomorrow 10 am, 5 things Thais won't do on 1 January
+Thailand's Sacred Mysteries, Part 34
+#socialclips66 #pinkganesha #chachoengsao #ความเชื่อไทย #thailandtravel
+
+FIRST COMMENT: Pick one: A tell the mouse, B tell the god 👇
+
+
+Booking: isAigc true, autoAddMusic false
+
+Sources:
+- Bangkok Authority: https://bangkokauthority.com/en/attractions/wat-saman-rattanaram-ganesh-rose
+- Renown Travel: https://www.renown-travel.com/temples/wat-saman-rattanaram.html
+- TrueID Travel (mice are his attendants; whisper with the other ear covered): https://travel.trueid.net/detail/4jR66W0o4pXj
+- Tummarsorn: https://tummarsorn.com/place/wat-saman-rattanaram-pink-ganesh/?lang=en
+- Tripadvisor attraction page (about 16 m tall): https://www.tripadvisor.com.au/Attraction_Review-g673841-d3980885-Reviews-Wat_Saman_Rattanaram_Temple-Chachoengsao_Chachoengsao_Province.html
+- Tripadvisor review: https://www.tripadvisor.com.sg/ShowUserReviews-g673841-d3980885-r496859682-Wat_Saman_Rattanaram_Temple-Chachoengsao_Chachoengsao_Province.html
+Dramatised: Mai, the old man, the queue, both wishes.
+
+QA: passed (contact sheet checked)
+Reviewer: PASS 8.9 (round 5, 21 Dec); end-card fix PASS 8.9 (22 Dec).
+Made by: TTV for SMM, 20 Dec 2026.
