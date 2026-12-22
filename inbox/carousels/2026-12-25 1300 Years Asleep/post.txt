@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: 1,300 years asleep. Nobody checked under his pillow
+Slot: Fri 25 Dec 2026, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+Thailand's oldest sleeping Buddha was hiding something 😴
+Workers digging a drain hit a clay jar. Then they dug a little closer to him…
+Keep digging? 1 yes, 2 let him sleep 👇
+Fact check 🔎 FACT: the finds at Wat Thammachak Semaram, Nakhon Ratchasima, were reported by Thailand's Fine Arts Department. The pictures are illustrations. You with the spade is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailand #archaeology #buddha #โคราช
+
+=== First comment (same question) ===
+Keep digging? 1 yes, 2 let him sleep 👇
+
+=== Sources ===
+Sources read 22 Dec: Popular Mechanics via Yahoo (2025, quoting the Fine Arts Department); Matichon https://www.matichon.co.th/local/arts-culture/news_5170562 and TNN https://www.tnnthailand.com/social/198328/ (re-read 23 Dec: 21 Apr 2025, 1.30 m down, broken clay pot, 33 pieces in bronze, silver, gold; 30 Apr: a gold sheet with a seated Buddha, a lead/tin sheet with a standing Buddha, three lumps of earth with stacked metal sheets, found behind the head; the lumps hold sheets stacked in layers, "ยังไม่ทราบจำนวนที่แน่ชัด": the exact number is not known).
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec 2026)

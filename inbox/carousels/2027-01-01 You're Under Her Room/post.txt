@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16).
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: You're under her room
+Slot: Fri 1 Jan 2027, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+There's a room on top of this rock. They say a princess lived in it ⭐
+She sent one message down the river. The man who found it had one night to beat her father…
+What he did: 1 clever, 2 cheating? 👇
+Fact check 🔎 LEGEND: Usa and Baros, told in Ban Phue, Udon Thani, in several versions; in some the loser of the race pays with his life. FACT: the rock is Hor Nang Usa in Phu Phrabat, a UNESCO World Heritage Site since 2024, and two rock temples there are called Wat Pho Ta (father-in-law) and Wat Luk Khoei (son-in-law); archaeologists think the rock was a place of worship. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailand #ภูพระบาท #legend #unesco
+
+=== First comment (same question) ===
+What he did: 1 clever, 2 cheating? 👇
+
+=== Sources ===
+Sources read 22 Dec: https://www.silpa-mag.com/culture/article_136558 (the contest, the lantern as morning star, the rock names); http://www.m-culture.in.th/album/169825/ (Ministry of Culture: lonely tower, the flower swan with a message, Baros rides to her); https://www.jertam.com/places/33368 quoting museumthailand.com (10 m, mushroom shape, room walled in at the top, used for ritual); https://fahganesh.blogspot.com/2017/01/blog-post_24.html ("พระยาพาน...ให้นางอุษาได้ร่ำเรียนวิชา โดยสร้างหอคอยให้อยู่อย่างโดดเดี่ยวลำพังคนเดียว": her father built the tower for her studies and she lived there alone; race to build temples until the morning star, light on a pole, father's side stopped; วัดพ่อตา วัดลูกเขย); re-read 23 Dec: Silpa-Mag names the race and the false morning star; the father setting it and the loser paying with his life is told on local pages, for example https://www.facebook.com/dechdara/posts/664144844178296/ ("สร้างวัดให้เสร็จก่อนดาวประกายพรึกขึ้น", the loser is put to death).
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec 2026)
