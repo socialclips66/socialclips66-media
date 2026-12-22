@@ -1,0 +1,25 @@
+### You Live on Floor 5 of 31
+- Type: video (45 s), impromptu extra post, 22 Dec 2026 15:00 SGT (Gaston: "wow me", idea at our discretion; replaces the dropped "No gold" idea)
+- Series: Thailand's Sacred Mysteries (extra, no part number)
+- Title (TikTok title): You live on floor 5. Of 31.
+- Caption:
+You live on floor 5. The universe has 31 🛗
+
+A Thai book nearly 700 years old maps every life as a floor, and what you do picks your next stop. The top floor lasts 84,000 ages. Then you have to leave…
+
+Which floor did you come from? Type a number, 1 to 31 👇
+
+Fact check 🔎 FACT: the Traiphum is a real Thai text, traditionally dated to around 1345. BELIEF: the 31 levels, the 100-year day on 7 and the 84,000 ages at the top are Buddhist teaching, not science. The lift is our idea. AI-generated scenes; the temple is modelled on Wat Arun, Bangkok.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #thailand #buddhism #mythology #ไตรภูมิ
+- First comment: Which floor did you come from? Type a number, 1 to 31 👇
+- Sources:
+  - 31 levels, their order and numbers (1 hells, 2 animals, 3 hungry ghosts, 4 asuras, 5 humans, 7 the Thirty-three, 17 streaming radiance, 28-31 formless), 84,000 aeons at 31, every level temporary: https://accesstoinsight.org/ptf/dhamma/sagga/loka.html ; same order: https://so04.tci-thaijo.org/index.php/JMA/article/download/144673/129791
+  - One day on 7 = 100 human years: Anguttara Nikaya 8.42, https://dhammatalks.net/suttacentral/sc2016/sc/en/an8.42.html
+  - Traiphum, "written around 1345", attributed to King Lithai of Sukhothai (some scholars date the surviving text later): https://en.wikipedia.org/wiki/Trai_Phum_Phra_Ruang (the king is not shown or named in the video)
+  - Beings on the bodiless levels are reborn on any level; the Buddha taught the Eightfold Path as the way out, not a higher heaven: https://www.accesstoinsight.org/lib/authors/jootla/wheel414.html
+  - Mind only on the bodiless levels: tci-thaijo article above ("possessed entirely of mind")
+- Voice: Daro (Gemini TTS, one take). Pictures: Google Flow, Nano Banana 2.1, 0 credits. Motion: render.py. Sound: audio.py (made here, nothing licensed)
+- QA: passed (contact sheet checked)
