@@ -1,4 +1,4 @@
-STATUS: FIX of the booked post (Metricool, TikTok Wed 30 Dec 18:00 SGT). Only the end-card pill (43.3-45.0 s) and the caption Next line changed; audio and 0-43.2 s identical.
+STATUS: FIX of the booked post (Metricool, TikTok Wed 30 Dec 18:00 SGT). Only the end-card pill (43.3-45.0 s) and the caption Next line changed; audio and 0-39.8 s identical, 39.8-43.2 s re-encoded with no visible change.
 Type: TikTok video, 1080x1920, 45.0 s, H.264 30 fps, AAC, -14.4 LUFS.
 Series: Thailand's Sacred Mysteries, Part 34
 Title: Tell the Mouse, Not the God
@@ -17,7 +17,7 @@ Pick one: A tell the mouse, B tell the god 👇
 
 Fact check 🔎 FACT: the reclining pink Ganesha at Wat Saman Rattanaram, Chachoengsao, about 16 m high (Tripadvisor; Bangkok Authority gives 15-16 m). BELIEF: whispering to the mouse while covering its other ear (TrueID Travel). Mai and the old man are dramatised. AI-generated scenes.
 
-Next: tomorrow 10 am, what Thais won't do on 1 January
+Next: tomorrow 10 am, 5 things Thais won't do on 1 January
 Thailand's Sacred Mysteries, Part 34
 #socialclips66 #pinkganesha #chachoengsao #ความเชื่อไทย #thailandtravel
 
@@ -36,5 +36,5 @@ Sources:
 Dramatised: Mai, the old man, the queue, both wishes.
 
 QA: passed (contact sheet checked)
-Reviewer: PASS 8.9 (round 5, 21 Dec).
+Reviewer: PASS 8.9 (round 5, 21 Dec); end-card fix PASS 8.9 (22 Dec).
 Made by: TTV for SMM, 20 Dec 2026.
