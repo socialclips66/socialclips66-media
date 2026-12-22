@@ -1,0 +1,19 @@
+### No Gold in This Video
+- Type: video (43.7 s), impromptu extra post, 22 Dec 2026 15:00 SGT (Gaston: "wow me", idea at our discretion)
+- Series: Thailand's Sacred Mysteries (extra, no part number)
+- Title (TikTok title): No gold in this video. You'll see it anyway
+- Caption:
+No gold in this video. Your eyes will see it anyway 👁️
+
+Stare at the white dot until the count ends. Monks were taught to stare like this 1,500 years ago…
+
+1 = I saw gold. 2 = it stayed grey. Which are you? 👇
+
+Fact check 🔎 FACT: the Visuddhimagga, a 5th-century Buddhist manual, has monks gaze at a coloured disc until they see it just as clearly with eyes shut. In Thailand it's called kasin (กสิณ). FACT: your gold is an after-image made by tired colour cells in the eye, not a vision. The monks were training the mind to hold a picture. AI-generated scene, modelled on Phra Phuttha Chinnarat, Phitsanulok.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #opticalillusion #thailand #buddhism #กสิณ
+- Sources: Visuddhimagga ch. IV, earth kasina (https://sacred-texts.com/bud/bits/bits061.htm: "partially and evenly opened eyes", "as if looking at his face in a mirror", "equally visible, whether his eyes are open or shut"); Thai kasin guide by Phra Ariyakunathan (https://mgronline.com/dhamma/detail/9570000087367); date: https://en.wikipedia.org/wiki/Visuddhimagga; after-image: https://southampton.ac.uk/news/2025/11/demystifying-a-visual-illusion-why-we-see-colour-thats-not-there.page
+- QA: check.py passed (no warm pixel in any sampled frame; picture is pure grey after the cut)
+- QA: passed (contact sheet checked), Reviewer 8.9
