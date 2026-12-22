@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: Check your Buddha's right hand
+Slot: Sun 27 Dec 2026, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+The calm Buddha on your shelf is in the middle of a fight 👁️
+One hand over the knee, fingers to the ground. He isn't resting. He's calling someone…
+Go and look at yours. His right hand: 1 down, 2 up, 3 in his lap? 👇
+Fact check 🔎 LEGEND: the night of Mara and the earth goddess, Mae Thorani, as told in Thailand and its neighbours. FACT: the pose is called 'calling the earth to witness'. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #buddha #thaiamulet #thailand #thaiculture
+
+=== First comment (same question) ===
+Go and look at yours. His right hand: 1 down, 2 up, 3 in his lap? 👇
+
+=== Sources ===
+Sources read 22-23 Dec: https://www.mahidol.ac.th/budsir/Eb_hist25.htm (Mahidol University: the army comes at night, the gods flee, Mara claims the seat as his, no witness, right hand to the earth); https://en.wikipedia.org/wiki/Phra_Mae_Thorani quoting Guthrie, A Study of the History and Cult of the Buddhist Earth Deity (gods fled; right hand to the earth; the goddess wrings a flood from the libations "over the ages"); Wikipedia, Iconography of the Buddha in Laos and Thailand.
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec 2026)

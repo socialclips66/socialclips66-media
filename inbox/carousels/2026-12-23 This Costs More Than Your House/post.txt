@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: This costs more than your house
+Slot: Wed 23 Dec 2026, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+This number plate costs more than your house 🚗
+In Thai, nine sounds like stepping forward. So when the nines came up for auction, nobody wanted to stop…
+How many nines are in your phone number? 👇
+Fact check 🔎 FACT: plate 9กก 9999 set a record at a Department of Land Transport auction in December 2022. The money went to a road safety fund. BELIEF: that nine carries you forward. You at the auction is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailand #thaiculture #numberplate #ความเชื่อไทย
+
+=== First comment (same question) ===
+How many nines are in your phone number? 👇
+
+=== Sources ===
+Sources read 22 Dec: https://www.bangkokpost.com/thailand/general/2457484/lucky-licence-plate-breaks-record-fetches-b45m on the 10 Dec 2022 auction (45.09m, 202 bids, US$1.3 million: Asia News Network, 12 Dec 2022, carrying The Nation; previous record 28.1m for 8กก 8888 in Oct 2020, proceeds to the road safety fund, nine/gao). The buyer is not named or shown.
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec 2026)

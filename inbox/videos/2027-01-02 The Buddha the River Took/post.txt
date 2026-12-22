@@ -1,0 +1,25 @@
+Type: video (9:16), one-off extra 10.
+Series: Thailand's Sacred Mysteries (extra, no part number)
+Title: The Buddha the river took
+Slot: Sat 2 Jan 2027, 18:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+There's a Buddha under this river. Nobody has brought him up 🌊
+
+Three sisters, three Buddhas, three rafts. Then the sky broke. The bend of the river still carries his name…
+
+Is he still down there? 1 yes, 2 no 👇
+
+Fact check 🔎 LEGEND: Phra Suk, Phra Soem and Phra Sai, told on both banks of the Mekong. FACT: Phra Sai is at Wat Pho Chai, Nong Khai, and Phra Soem at Wat Pathum Wanaram, Bangkok. The 2024 find was at Ton Pheung, Laos, far upstream, and was never confirmed as Phra Suk. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #thailand #mekong #หนองคาย #legend
+
+=== First comment (same question) ===
+Is he still down there? 1 yes, 2 no 👇
+
+=== Sources ===
+Sources read 22 Dec: https://www.pptvhd36.com/news/สังคม/219660 (18 Mar 2024: three sisters, rafts, storm, Wen Suk, "never appeared again", the 2024 find at Ton Pheung, Bokeo, Laos, far from Wen Suk, not confirmed); https://www.silpa-mag.com/culture/article_130202 (sisters, raft, another version of the route). The war and the ruler behind the crossing are left out.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py (made here, nothing licensed).
+QA: passed (contact sheet checked)

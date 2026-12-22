@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16).
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: This tower has no shadow
+Slot: Sun 3 Jan 2027, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+Everything here has a shadow. Except this tower 👁️
+They say if it ever touches the ground, ruin is coming.
+Would you step on its shadow? 1 yes, 2 no 👇
+Fact check 🔎 BELIEF: the shadowless tower of Wat Phra Mahathat, Nakhon Si Thammarat. FACT: the 1866 poem quoted here is real. You at the tower is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailand #นครศรีธรรมราช #thaitemple #thaibeliefs
+
+=== First comment (same question) ===
+Would you step on its shadow? 1 yes, 2 no 👇
+
+=== Sources ===
+Source read 22-23 Dec: Silpa-Mag https://www.silpa-mag.com/history/article_13401, printing the poem นิราศแพรกไพร, พระครูคง, พ.ศ. ๒๔๐๙ (1866): "ฤดูเหมันต์ ... จึ่งเงาเจดีย์ มิทับอันใด ดูไปเห็นง่าย ถึงชายทางหลวง เขาปักระกำ ไว้กว่าจะค่ำ กลัวคนจะล่วง ข้ามเงาเจดีย์ มีโทษกระทรวง" (every cool season the shadow is easy to see, as far as the edge of the road; thorn stakes until dusk; crossing it was punished). Royals in the source are left out.
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec 2026)

@@ -1,0 +1,20 @@
+Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
+Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
+Title: The airport can keep your Buddha
+Slot: Mon 4 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+You paid for him. The airport can still keep him ✈️
+The belt stops. Someone points at your case. And the paper in your hand is the wrong one…
+How many Buddhas are in your suitcase? Type a number 👇
+Fact check 🔎 FACT: Buddha images need a Fine Arts Department licence to leave Thailand (thailand.go.th), one per image (Bangkok Post, 2013). Times vary and guides disagree on amulets: ask Thai Customs, 1164. You at the belt is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailandtravel #buddha #traveltips #thaiculture
+
+=== First comment (same question) ===
+How many Buddhas are in your suitcase? Type a number 👇
+
+=== Sources ===
+Sources: https://www.thailand.go.th/guide-book-detail/002_014 (licence); https://www.visit-thailand.org/culture/taking-buddha-images-out-of-thailand (new statues too, a receipt is not a licence, working days, 1164); https://www.phuket101.net/buying-a-buddha-in-thailand/ (about 2 days, confiscation); https://www.dfdl.com/insights/news/what-are-the-rules-regarding-exporting-buddha-images-from-thailand-dfdl-article-in-the-bangkok-post/ (Bangkok Post 2013, one permit per image). This retires both of those drafts: same topic.
+Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec 2026)
