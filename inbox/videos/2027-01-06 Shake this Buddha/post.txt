@@ -1,0 +1,27 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 36
+Title: Shake this Buddha. Listen.
+Slot: Wed 6 Jan 2027, 18:00 SGT (TikTok, Buffer). AI label on when booking (isAigc: true).
+
+=== Caption ===
+Shake this Buddha and something moves 🔔
+
+There's no way in. Only an old seal on the base. A head of Thailand's monks said the sound has a second meaning…
+
+Does yours ring? Y or N 👇
+
+Fact check 🔎 FACT: what is inside, and the sealed base (Post Today; Thairath). AS TOLD: Somdet Phae, a past Supreme Patriarch, traced the name to a Pali question, a story Silpa Wattanatham retells without confirming it; others say it is just the sound. AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 36
+
+Next: tomorrow, 10 am, does yours ring right?
+
+#socialclips66 #thaiamulet #phrakring #พระกริ่ง #thaiculture
+
+=== First comment (same question) ===
+Does yours ring? Y or N 👇
+
+=== Sources ===
+Sources read 23 Dec: https://www.silpa-mag.com/?p=76495 (Somdet Phae: กริ่ง from "กึ กุสลํ"; a yogi reaches a new stillness and asks "นี่เป็นกุศลอะไร"; the name of the state is "ไม่หวั่นไหว", unshaken); https://www.posttoday.com/dhamma/594191 (round metal beads inside, heard when shaken); https://en.thairath.co.th/lifestyle/amulet/2927545 (beads go in before the base is sealed; the name comes from the sound). No healing claim is made anywhere.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py. Ring: a real small-bell recording, freesound.org 221515 by AlaskaRobotics (CC0).
+QA: passed (contact sheet checked)
