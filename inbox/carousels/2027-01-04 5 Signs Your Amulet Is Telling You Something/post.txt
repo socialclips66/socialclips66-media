@@ -2,20 +2,21 @@ Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram
 Series: Thailand's Sacred Mysteries (no part number)
 Title: 5 Signs Your Amulet Is Telling You Something
 Slot: Mon 4 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 3). Cover b of 3, picked by the Reviewer.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (24 Dec). Cover b of 3, picked by the Reviewer.
 
 === Caption ===
 Five things your amulet can do without you touching it 📿
 It darkens. It snaps. And the last one happens while you're not looking…
-Which sign have you had? 1-5, or 0 👇
-Fact check 🔎 BELIEF: the five signs, from Thairath's amulet guide, 21 Jul 2026. The same guide says sweat and worn chains can explain some of them. AI-generated scenes.
+Which sign have you had? 0 to 5 👇
+Fact check 🔎 BELIEF: the five signs, from Thairath's amulet guide, 21 Jul 2026. The same guide says sweat and worn chains can explain some of them. What happens on the last picture is our own twist. AI-generated scenes.
+Save this for the day one happens to yours.
 Thailand's Sacred Mysteries
 Next: tomorrow, 10 am, turn your amulet over
 #socialclips66 #thaiamulet #amulet #ความเชื่อไทย #thaiculture
 
 === First comment (same question) ===
-Which sign have you had? 1-5, or 0 👇
+Which sign have you had? 0 to 5 👇
 
 === Sources (read 23 Dec 2026) ===
 https://www.thairath.co.th/lifestyle/amulet/2944065 (cracks without cause: "รับเคราะห์ใหญ่แทนเจ้าของ"; never in the rubbish, take to a large bodhi tree at a temple or the altar; dull colour: a low spell or illness, check your health; chain breaks or slips off the neck: wait a moment, avoid long trips; lost then back in its place: it "เสด็จ" to help elsewhere; warmth or a dream: conflict or betrayal; closing paragraph: sweat stains and worn chains).
-Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: There's a Map on His Robe
+Slot: Fri 8 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover b of 3, picked by the Reviewer.
+
+=== Caption ===
+Look closely at a Thai monk's robe. The lines aren't decoration 👀
+The Buddha looked at something from the road and asked: could you make robes like that?…
+You get one view to wear for life. Which? One word 👇
+Fact check 🔎 FROM THE OLD TEXTS: the Buddha, Ananda and the view in Magadha are in the Buddhist monks' rule book, the Vinaya (Mahavagga VIII, 12). You on the road, the lights on slides 1 and 8 and the magic on slide 7 are our own touch. AI-generated scenes.
+Save this for your next temple visit.
+Thailand's Sacred Mysteries
+Next: tomorrow, 6 pm, 15 doors and one sunbeam
+#socialclips66 #buddha #thaimonk #thailand #thaiculture
+
+=== First comment (same question) ===
+You get one view to wear for life. Which? One word 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.sacred-texts.com/bud/sbe17/sbe17079.htm ("beheld how the Magadha rice fields were divided into short pieces, and in rows..."; "Could you, Ananda, provide robes of a like kind"; "I could, Lord"; "torn pieces, roughly sewn together... a thing which his enemies cannot covet"); https://zugangzureinsicht.org/tipitaka/vin/mv/mv08/mv.08.15.khem_en.html; https://www.buddhistdoor.net/?p=23799 (today's Theravada robe keeps the design).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

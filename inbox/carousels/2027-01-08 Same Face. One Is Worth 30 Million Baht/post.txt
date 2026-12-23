@@ -2,14 +2,14 @@ Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram
 Series: Thailand's Sacred Mysteries (no part number)
 Title: Same Face. One Is Worth 30 Million Baht
 Slot: Fri 8 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 3). Cover a of 3, picked by the Reviewer.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (24 Dec). Cover b of 3, picked by the Reviewer.
 
 === Caption ===
 Two coins with the same face. One could buy a mansion 🪙
 The first was made in 1926. Then somebody used the same stamp again…
 Which did you pick, L or R? 👇
 Save this before you buy an old monk coin.
-Fact check 🔎 AS REPORTED: the Luang Pho Klan coin of Wat Phra Yat, Ayutthaya: prices and numbers from Thairath, 24 Jan 2023; the hook also in Khaosod, 8 Aug 2019. The dates of the later coins are estimates and still argued over. The edge check is Thairath's. No single sign proves a coin, copies have the hook too: ask an expert. You with the two coins is our telling. AI-generated scenes, not the real coins.
+Fact check 🔎 AS REPORTED: the Luang Pho Klan coin of Wat Phra Yat, Ayutthaya: prices and numbers from Thairath, 24 Jan 2023; the slide 7 mark also in Khaosod, 8 Aug 2019. The dates of the later coins are estimates and still argued over. The slide 8 check is Thairath's. No single sign proves a coin, and fakes come close: ask an expert. You with the two coins is our telling. The two turning coins are our own 3D models with a made-up face, not the real ones. AI-generated scenes.
 Thailand's Sacred Mysteries
 Next: tonight, 9 pm, there's a map on his robe
 #socialclips66 #thaiamulet #amulet #พระเครื่อง #ayutthaya
@@ -18,5 +18,5 @@ Next: tonight, 9 pm, there's a map on his robe
 Which did you pick, L or R? 👇
 
 === Sources (read 23 Dec 2026) ===
-https://www.thairath.co.th/horoscope/belief/2592736 ("สวยแชมป์ก็ 30 ล้าน"; worn "ก็หลายแสน"; about 3,000 copper; 1937: old 1926 front die, new back, saw-cut edge; 1942: old front die, grain lines, "สวยๆ แตะหนึ่งล้าน"). https://www.khaosod.co.th/newspaper-column/amulets/news_2780786 (the hook: "เกือบยอดยันต์ตรงกลางเป็นตะขอ", near the top of the central pattern on the back; 3,137 made in all metals). He died in 1934; the later two are "สันนิษฐาน" about 1937 and 1942. The builder copies the hook's place from the article's photos. Re-read 23 Dec: the article names three backs (hook, plain, grain lines), gives one price range for both later batches together, and calls the edge the test: "พิมพ์ขอเบ็ดแท้ๆ ต้องข้างกระบอกเท่านั้น" (a real hook coin is smooth-edged only), 1937 "ขอบข้างเป็นรอยเลื่อยทุกเหรียญ" (saw marks on every one). RIGHT is the 1937 coin.
-Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
+https://www.thairath.co.th/horoscope/belief/2592736 ("สวยแชมป์ก็ 30 ล้าน"; worn "ก็หลายแสน"; about 3,000 copper; 1937: old 1926 front die, new back, saw-cut edge; 1942: old front die, grain lines, "สวยๆ แตะหนึ่งล้าน"). https://www.khaosod.co.th/newspaper-column/amulets/news_2780786 (the hook: "เกือบยอดยันต์ตรงกลางเป็นตะขอ", near the top of the central pattern on the back; 3,137 made in all metals). He died in 1934; the later two are "สันนิษฐาน" about 1937 and 1942. The builder copies the hook's place from the article's photos. Re-read 23 Dec: the article names three backs (hook, plain, grain lines), gives one price range for both later batches together, and calls the edge the test: "พิมพ์ขอเบ็ดแท้ๆ ต้องข้างกระบอกเท่านั้น" (a real hook coin is smooth-edged only), 1937 "ขอบข้างเป็นรอยเลื่อยทุกเหรียญ" (saw marks on every one). RIGHT is the 1937 coin. Re-read 24 Dec, Thairath on the later plain-backed coin: "ของปลอมทำเลียนแบบได้ใกล้เคียง เวลาแยกแท้และปลอม จึงต้องดูขอบข้างเหรียญ" (fakes come close, so to tell real from fake you look at the edge).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

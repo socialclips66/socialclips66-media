@@ -2,20 +2,21 @@ Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram
 Series: Thailand's Sacred Mysteries (no part number)
 Title: You Have 32 Souls
 Slot: Sat 9 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 2). Cover c of 3, picked by the Reviewer.
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
 
 === Caption ===
 You don't have one soul. In Isan they count 32 🧵
 One for your eyes, one for your mouth. A bad fright can knock one out, and then someone has to call it home…
-Think of your worst fright. How many have you got left? 👇
-Fact check 🔎 BELIEF: khwan and the wrist thread, in Isan and Laos (SEAsite, Northern Illinois University; an Isan chant on GotoKnow; Matichon Weekly). The number differs: some groups count more than 80. AI-generated scenes.
+Count the lights in the last picture. How many? 👇
+Fact check 🔎 BELIEF: khwan and the wrist thread, in Isan and Laos (SEAsite, Northern Illinois University; an Isan chant on GotoKnow; Matichon Weekly). That a fright can drive one out: Thai Wiktionary; MGR Online, on a Karen ceremony. The number differs: some groups count more than 80. The lights are our own way of showing it. AI-generated scenes.
+Send this to someone who hasn't been themselves lately.
 Thailand's Sacred Mysteries
 Next: tomorrow, 10 am, don't let them glue it
 #socialclips66 #isan #thaibeliefs #บายศรีสู่ขวัญ #thaiculture
 
 === First comment (same question) ===
-Think of your worst fright. How many have you got left? 👇
+Count the lights in the last picture. How many? 👇
 
 === Sources (read 23 Dec 2026) ===
-https://seasite.niu.edu/lao/culture/LuangPrabang/callingbackthesoul.htm ("each person inherits 32 souls (Khouans)"; "Occasionally these souls wander away or get lost and must be called back"; the wrist thread); https://www.gotoknow.org/posts/92456 (the chant: "ขวัญหัวให้มาอยู่หัวอย่าละ ขวัญตาให้มาอยู่ตาอย่าพราก ขวัญปากให้มาอยู่ปากอย่าหนี", 32; losing khwan leaves you unable to function); https://mgronline.com/local/detail/9660000078695 (a fright can make it leave); https://www.matichon.co.th/weekly/column/article_688228 (the thread keeps khwan in the body; more than 80 in some groups). No rule about cutting the thread is claimed: no source.
-Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
+https://seasite.niu.edu/lao/culture/LuangPrabang/callingbackthesoul.htm ("each person inherits 32 souls (Khouans)"; "Occasionally these souls wander away or get lost and must be called back"; the wrist thread); https://www.gotoknow.org/posts/92456 (the chant: "ขวัญหัวให้มาอยู่หัวอย่าละ ขวัญตาให้มาอยู่ตาอย่าพราก ขวัญปากให้มาอยู่ปากอย่าหนี", 32; losing khwan leaves you unable to function); https://mgronline.com/local/detail/9660000078695 (a fright can make it leave); https://www.matichon.co.th/weekly/column/article_688228 (the thread keeps khwan in the body; more than 80 in some groups). No rule about cutting the thread is claimed: no source. https://th.wiktionary.org/wiki/ขวัญ (khwan leaves when a person is frightened).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

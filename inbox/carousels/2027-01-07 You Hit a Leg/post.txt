@@ -1,0 +1,22 @@
+Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: You Hit a Leg
+Slot: Thu 7 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+They were digging for sweet potatoes. The spade hit a leg 🥔
+Buriram, 1974. What came up was sold. Then he was gone for almost 50 years…
+You dig him up tomorrow. 1 sell, 2 stay quiet, 3 call the museum 👇
+Fact check 🔎 AS TOLD: the find, the light, the price and slide 8 are the family's account (Khaosod English; Matichon, 2024). FACT: taken out of Thailand illegally in 1975, at the Met 1988-2023, back on 20 May 2024 (Bangkok Post; Khaosod English). Save this for Bangkok: he's in the National Museum now. No report we read explains slide 8. You in the story and some details in the pictures are our own telling. AI-generated scenes, not the real statue.
+Send this to the friend who would sell him.
+Thailand's Sacred Mysteries
+Next: tomorrow, 10 am, two coins, one worth 30 million baht
+#socialclips66 #thailand #buriram #archaeology #thaihistory
+
+=== First comment (same question) ===
+You dig him up tomorrow. 1 sell, 2 stay quiet, 3 call the museum 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.khaosodenglish.com/news/2024/05/20/discoverer-of-golden-boy-regrets-damage-to-historic-sculpture/ (1974, wild sweet potatoes, "a blackened leg", asked 1,600,000, sold to a foreigner for 1,200,000; "a crown, eyes, a necklace, bracelets and a belt, which are now missing"); https://bangkokpost.com/thailand/general/2796534/golden-boy-is-returned-from-us (129 cm, over 900 years, smuggled 1975, Met 1988-2023); https://www.bangkokpost.com/thailand/general/2797574/golden-boy-draws-crowds; https://sg.news.yahoo.com/golden-boy-thailand-celebrates-rare-123654303.html. https://www.matichon.co.th/education/religious-cultural/news_4584826 (washed at home, "พบแสงพุ่งออกมา", lit incense asking it to stop; crown and eyes "ไม่เหลือแล้ว"; no page says how or when they went). No finder, dealer or officer is named; who the statue shows is debated and left out. 129 cm is about the height of an eight-year-old (our comparison). https://www.matichon.co.th/education/religious-cultural/news_4584826 (what the family remembers and no longer sees on him: "1.มงกุฎเพชร 2.ลูกตาเพชร", a diamond crown and diamond eyes); https://www.khaosodenglish.com/news/2024/05/20/discoverer-of-golden-boy-regrets-damage-to-historic-sculpture/ ("missing diamond accessories ... This included a crown, eyes"); https://www.sarakadeelite.com/arts_and_culture/things-to-know-about-golden-boy-bronze-statue/ (the eyes were made hollow to hold gems); https://mgronline.com/travel/detail/9680000093962 (1 Oct 2025: still on show, Lopburi room, National Museum Bangkok).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

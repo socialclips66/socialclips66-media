@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Two Giants Fought Over a Loan
+Slot: Tue 5 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover b of 3, picked by the Reviewer.
+
+=== Caption ===
+One temple giant lent the other some money 👹
+He didn't get it back. So he crossed the river to collect…
+How tall are you, in cm? You'll see why 👇
+Fact check 🔎 LEGEND: the two giants and the loan, as told by Silpa Wattanatham. The name Tha Tien has other explanations too: a fire that cleared the area, or a Vietnamese town. FACT: the old Wat Pho giants stand at the gates of the scripture hall (Phra Mondop); their height comes from the temple's old stone inscription. The big Chinese stone guards are not them. The dark sky and some details in the pictures are our own touch. AI-generated scenes.
+Send this to someone who still owes you money.
+Thailand's Sacred Mysteries
+Next: tomorrow, 10 am, you've been greeting the wrong monk
+#socialclips66 #bangkok #watpho #watarun #thailegend
+
+=== First comment (same question) ===
+How tall are you, in cm? You'll see why 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.silpa-mag.com/?p=157406 (three explanations; the giant "เหาะมายืม", didn't repay; Shiva turned both to stone and set them to guard); https://www.silpa-mag.com/?p=101352 (trees down, ground flat; the real giants are at the Phra Mondop gates, cast in the 1800s, about 175 cm, four left; not the Chinese figures). The inscription gives "ประมาณ 175 เซนติเมตร", 8 made, 4 left. The dark sky is our telling. Re-read 24 Dec: ?p=101352 quotes the stone inscription on the temple's repairs, "รูปอสูรหล่อด้วยสังกะสีผสมดีบุกสูงสามศอกคืบ" (cast demons three and a half sok tall, about 175 cm); ?p=157406: "ยักษ์วัดโพธิ์ไม่มีเงิน เลยเหาะมายืมยักษ์วัดแจ้ง" (the Wat Pho giant had no money, so he flew over to borrow from the Wat Chaeng giant). The other giant crossed the river to get his money back: Office of the Royal Society http://legacy.orst.go.th/?knowledges=ตำนานท่าเตียน-๒๗-กรกฎาคม "ยักษ์วัดแจ้งเหาะข้ามแม่น้ำเจ้าพระยามาทวงเงินคืน"; Wat Pho's own site https://watpho.com/th/architecture/detail/265 also gives "สูงประมาณ ๑๗๕ เซนติเมตร" (about 175 cm) and the two pairs left of eight.
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

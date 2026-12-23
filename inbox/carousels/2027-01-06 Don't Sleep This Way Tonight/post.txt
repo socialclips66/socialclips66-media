@@ -1,21 +1,22 @@
-Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
 Series: Thai Ghost Files (no part number)
 Title: Don't Sleep This Way Tonight
 Slot: Wed 6 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec, round 3). Cover a of 3, picked by the Reviewer.
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
 
 === Caption ===
 Check your bed before you lie down tonight 🧭
 Put your phone on the pillow and open the compass. In Thai belief one direction isn't for the living… East or north is better, Thais say.
-Which way is your head? N, E, S or W 👇
-Fact check 🔎 BELIEF: the west, the guards of the underworld and the front door, from Thairath's bedroom guide and Sanook. Sanook adds there is no clear evidence it harms your health. AI-generated scenes.
+How many did you miss? 0 to 5 👇
+Fact check 🔎 BELIEF: the west, the guards of the underworld and the front door, from Thairath's bedroom guide and Sanook. Sanook adds there is no clear evidence it harms your health. What you may have spotted in the pictures is our own touch. AI-generated scenes.
+Send this to whoever sleeps next to you.
 Thai Ghost Files
 Next: tomorrow, 10 am, 5 checks for a Buddha that rings
 #socialclips66 #thaibeliefs #ความเชื่อไทย #thaighoststories #thaiculture
 
 === First comment (same question) ===
-Which way is your head? N, E, S or W 👇
+How many did you miss? 0 to 5 👇
 
 === Sources (read 23 Dec 2026) ===
 https://www.thairath.co.th/horoscope/belief/2700466 (west "เป็นทิศของคนตาย"; easily haunted; "ยมบาลจะมาดึงวิญญาณเราไป"; feet out of the front door is a corpse's position and the way spirits leave; east and north preferred); https://www.sanook.com/news/9835866/ (sunset, world after death; north or east; no clear evidence of harm). Sleep paralysis is left out (Phi Am has been told).
-Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
