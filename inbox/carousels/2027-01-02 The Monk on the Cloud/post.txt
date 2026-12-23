@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: The Monk on the Cloud
+Slot: Sat 2 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 2). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+A pilot looked out of his window. A monk was sitting on the cloud ☁️
+He checked his map. Under the cloud was a mountain, and on it, a temple…
+Was he up there? 0 for no, 10 for yes 👇
+Fact check 🔎 LEGEND: the pilot's story about Luang Pu Waen of Wat Doi Mae Pang, Chiang Mai, as retold online, partly from a 1980 Asia Magazine article by Charles Browne. The pilot isn't named and we can't verify it. Versions differ. AI-generated scenes, not his likeness.
+Thailand's Sacred Mysteries
+Next: tomorrow, 10 am, what's running down this Buddha's chest?
+#socialclips66 #thaimonk #chiangmai #ความเชื่อไทย #thailegend
+
+=== First comment (same question) ===
+Was he up there? 0 for no, 10 for yes 👇
+
+=== Sources (read 22 Dec 2026) ===
+forum copy of the 1980 article in Thai (https://www.madchima.org/forum/index.php?topic=24576.0%3Bwap2: an air force pilot, a monk meditating outside his aircraft; he told a friend and nobody knew what it meant; the map; the monk's eyes stay closed, then "lips moved slightly" and a faint, clear voice; the doctor asks if it is true he can fly, "เหาะได้", and he answers "เธอคิดว่าฉันเป็นนกหรือ", aged 92 with poor sight); Ajahn Dan Thiracitto's account of the same article (https://dhammafarer.substack.com/p/af1); My Sakon Nakhon (https://mysakonnakhon.com/the-flying-thai-monk-who-meditated-on-a-cloud/: dates the sighting to 1973, seven years before the article; he swerved, went back, the monk was "still sitting calmly", then vanished into the cloud; the monk who came out was the same one); Wikipedia (https://en.wikipedia.org/wiki/Luang_Pu_Waen_Suci%E1%B9%87%E1%B9%87o).
+Art: Google Flow stills (Nano Banana 2.1), finished with images/juice.py; slides from images/carousel_specs (studio repo). No royal, no cash, no readable signs, no real person's likeness.
