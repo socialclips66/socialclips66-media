@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: 泰国佛牌，从前没人敢戴
+Slot: Sat 9 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+你每天戴的佛牌，从前是不能请回家的 📿
+那时候，佛牌都放在哪里？上战场的人，又靠什么护身？
+他想回寺里，还是留在你身边？回去打1，留下打2 👇
+资料 🔎 学者看法：泰国历史学者 Srisak Vallibhotama（《Silpa Wattanatham》杂志）认为，随身戴佛牌的习惯大约一百六十年前才开始，他也说这是推测。拦住你的那只手，还有画面里的这尊小佛，都是我们的演绎。画面由 AI 生成。
+转给那个也戴佛牌的朋友。
+Thailand's Sacred Mysteries
+下一篇：今晚6点，15道石门，一束阳光（英文）
+#socialclips66 #佛牌 #泰国佛牌 #泰国 #thaiamulet
+
+=== First comment (same question) ===
+他想回寺里，还是留在你身边？回去打1，留下打2 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.silpa-mag.com/?p=28309 (Srisak Vallibhotama: "เป็นของศักดิ์สิทธิ์ที่บริสุทธิ์ควรอยู่ที่วัด ไม่ใช่ในบ้านเรือน"; "การนําเข้ามาอาจทําให้เป็นอัปมงคลได้"; buried in chedis; "เสื้อลงยันต์ย้อมว่านยา"; no Ayutthaya document mentions wearing them; the change came from about 1851-68 on, his guess, with ruins dug and an antiques craze); https://www.silpa-mag.com/?p=28483 (same author, same dating). The article names a past reign: we give years only and show no king.
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

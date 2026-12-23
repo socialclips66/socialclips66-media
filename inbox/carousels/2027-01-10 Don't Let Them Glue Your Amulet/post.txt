@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Don't Let Them Glue Your Amulet
+Slot: Sun 10 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover b of 3, picked by the Reviewer.
+
+=== Caption ===
+The case is supposed to protect it. Sometimes it does the damage 📿
+Glue, heat, the wrong plastic. And one mistake looks like jewellery…
+Look at the first picture again. Which mistake broke the corner? 1, 2, 3 or 4 👇
+Save this before your next case, and send it to the friend with a new amulet.
+Fact check 🔎 FACT, as advice: from Thairath's guide to amulet cases, 24 Jul 2026. Ask before you hand it over. You at the counter and the broken one on the first picture are our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tonight, 9 pm, look at your Buddha's ears
+#socialclips66 #thaiamulet #amulet #พระเครื่อง #thaiculture
+
+=== First comment (same question) ===
+Look at the first picture again. Which mistake broke the corner? 1, 2, 3 or 4 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.thairath.co.th/lifestyle/amulet/2947763 (chemicals "ทำลายผิวพระทันที", value "ลดลงอย่างมาก"; plastic can stick and make the surface "หลุดลอก"; rims in gold or silver; no glue, "ห้ามใช้สารเคมีหรือกาวตราช้างติดองค์พระเด็ดขาด"; keep heat away, above all from herb and powder; opening case for powder and clay, sealed plastic for metal; soft acid-free lining, because a hard rim can press and chip the edge).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

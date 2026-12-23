@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Look at Your Buddha's Ears
+Slot: Sun 10 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (24 Dec). Cover b of 3, picked by the Reviewer.
+
+=== Caption ===
+Something is missing from your Buddha's ears 👂
+They're long, stretched and empty. They weren't always empty…
+Hardest to put down: 1 phone, 2 money, 3 a person? 👇
+Fact check 🔎 TRADITION: museums such as the Asia Society and Emory's Carlos Museum explain the long lobes this way; other scholars read them as a sign of wisdom or of a great being. His hands at his ears that night, the moon on slide 6 and the shadow on slide 1 are our own touch. AI-generated scenes.
+Send this to someone who can't put their phone down.
+Thailand's Sacred Mysteries
+#socialclips66 #buddha #thaiamulet #thailand #thaiculture
+
+=== First comment (same question) ===
+Hardest to put down: 1 phone, 2 money, 3 a person? 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://asiasocietymuseum.org/buddhist_trade/indian_fig03.html (lobes "allude to his early life as a prince, when he wore heavy earrings"); https://carlos.emory.edu/htdocs/south-asia/buddha.html ("pierced and stretched, a reminder of the heavy earrings"); https://www1.seattleartmuseum.org/onlineActivities/ArtStories/kids/buddha3.asp ("his earlobes are long but empty"); https://www.artic.edu/articles/799/buddha-shakyamuni-a-curators-insights and https://smarthistory.org/?p=68603 (the other readings).
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/art/w01b/wow.py (the coins and the footprints are our own 3D models); slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
