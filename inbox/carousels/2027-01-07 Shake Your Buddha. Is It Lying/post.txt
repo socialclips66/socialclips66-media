@@ -1,0 +1,22 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Shake Your Buddha. Is It Lying?
+Slot: Thu 7 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 2). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+Your Buddha amulet can sound fake 🔔
+Phra Kring are the ones with a bead inside. Four checks are easy. The one that matters most is where nobody looks…
+Shake yours. Ring, clack or silence? R, C or S 👇
+Save this before you pay for one.
+Fact check 🔎 FACT, as advice: the five checks are from Thairath's Phra Kring guide, 1 Jun 2026, which calls them only a first look and says to get an expert for valuable ones. You at the seller's table is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tonight, 9 pm, you dig up a leg
+#socialclips66 #thaiamulet #phrakring #amulet #พระเครื่อง
+
+=== First comment (same question) ===
+Shake yours. Ring, clack or silence? R, C or S 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.thairath.co.th/lifestyle/amulet/2927548 (a good seam "กลมกลืนเป็นเนื้อเดียวกับองค์พระ", blends into the body, a fake's "เห็นเป็นรอยแต่งตะไบหนาๆ", thick file marks; "รอยอุดกริ่ง" as "จุดสำคัญที่สุด", sound "นุ่มนวล" and rolling freely, a fake dull "ทึบ" or "แป๊ก", or silent; seal tight and of the same metal, a fake's newer, rough or glued; old grime that doesn't flake; weight "หน่วงมือ"; "เพียง วิธีดูพระกริ่ง ในเบื้องต้นเท่านั้น").
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.

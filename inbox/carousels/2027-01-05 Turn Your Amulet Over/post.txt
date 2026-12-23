@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Turn Your Amulet Over
+Slot: Tue 5 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec, round 3). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+Five sounds. Five names. One of them shouldn't be there yet 📿
+Na Mo Phut Tha Ya. You've probably seen it on an amulet without knowing who it calls…
+How many of the five had you heard of? 0-5 👇
+Fact check 🔎 BELIEF: each sound stands for one of five Buddhas (Thairath; Silpa Wattanatham). FACT: the five sounds are written on yantras (Thairath) and on amulets such as a medal shown by Khaosod. Not every amulet has them. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tonight, 9 pm, two giants and an unpaid loan
+#socialclips66 #thaiamulet #amulet #พระเครื่อง #buddha
+
+=== First comment (same question) ===
+How many of the five had you heard of? 0-5 👇
+
+=== Sources (read 23 Dec 2026) ===
+https://www.thairath.co.th/horoscope/belief/2395431 (which sound is which Buddha; "ยะ หมายถึง พระศรีอารยเมตไตย (พระพุทธเจ้าองค์ถัดไป หลัง พ.ศ. 5000)"; written on cloth and metal); https://www.silpa-mag.com/culture/article_155630 (the fifth "จะทรงอุบัติในอนาคต"); https://www.khaosod.co.th/newspaper/newspaper-inside-pages/news_6846320 (a medal whose back carries it in old Khmer letters, "อ่านว่า นะโมพุทธายะ").
+Art: Google Flow stills (Nano Banana) and Draw Things stills, finished with images/juice.py and images/art/w01b/fixes.py; slides from images/carousel_specs/2027-01-w01b-bold.py (studio repo). No royal, no cash, no readable signs, no real person's likeness.
