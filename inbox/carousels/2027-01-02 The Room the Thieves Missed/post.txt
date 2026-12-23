@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: The Room the Thieves Missed
+Slot: Sat 2 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec, round 3). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+Thieves robbed this tower in 1957. They left too soon 🕯️
+Wat Ratchaburana, Ayutthaya. Days later, an official felt cool air on his skin…
+You can save one: 1 the crowns, 2 the crystal Buddha. 1 or 2 👇
+Fact check 🔎 FACT: built 1424; robbed September 1957; the lowest room opened 30 September 1957, from an official's report quoted by Sanook; most of the loot never came back, a curator told The Nation. The list of contents comes partly from the thieves. Sources count the rooms differently. You beside the officials is our telling. AI-generated scenes, not the real objects.
+Thailand's Sacred Mysteries
+Next: tonight, 9 pm, who is sitting on that cloud?
+#socialclips66 #ayutthaya #thailandtravel #thaihistory #thaitemple
+
+=== First comment (same question) ===
+1 the crowns, 2 the crystal Buddha. Which would you save? 1 or 2 👇
+
+=== Sources (read 22 Dec 2026) ===
+Matichon (https://matichon.co.th/entertainment/arts-culture/news_102783: crypt murals, top row of seated Buddhas, vermilion on red, room not named, so not used); gooutthailand (https://www.gooutthailand.com/wat-ratburana-ayutthaya/: the thieves broke through the floor of the chamber above); Sanook quoting the Fine Arts deputy director's report (https://www.sanook.com/travel/1410011/: "เนื่องจากมีช่องลมเย็นขึ้นมาจากเบื้องล่าง", cool air rising from below, felt 30 Sep 1957 in the chamber he had cleared since the 29th; "พบว่ามีอีกห้องหนึ่งจริง ๆ", there really was another room; gold and silver Buddha images in rows around the chedi; room about 1.40 m wide, 1.20 m high; casing of iron, brass, brass, silver; gold chedi holding a gold Buddha, a crystal chedi, a crystal Buddha and a rolled gold sheet in Khmer script; about 2,000 rings and several crowns listed as the crypt's contents, partly from the thieves' own accounts, so never say they were found by officials); Ayutthaya History (https://ayutthaya-history.com/wat-racha-burana.html: 1424, three-metre painted room, narrow stair added 1958); The Nation (https://nationthailand.com/life/30294443: the exhibition's curator says archaeologists got back "likely less than 20 per cent of what was stolen" and "the rest has never been traced"); Silpa-Mag (https://www.silpa-mag.com/history/article_98498: nights of 25-27 Sep 1957).
+Art: Google Flow stills (Nano Banana 2.1), finished with images/juice.py; slides from images/carousel_specs (studio repo). No royal, no cash, no readable signs, no real person's likeness.

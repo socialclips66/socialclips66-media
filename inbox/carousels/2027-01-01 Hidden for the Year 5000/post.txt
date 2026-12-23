@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Hidden for the Year 5000
+Slot: Fri 1 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (23 Dec, round 1; small clean-ups re-checked round 2). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+Some Thai amulets were never made to be worn 📿
+You press him from clay and seal him in the dark. Some scholars think he was for someone not born yet…
+You bury one thing for the Thai year 5000. What? One word 👇
+Fact check 🔎 SCHOLARS' THEORY: small Buddha tablets were placed under stupas so that finders would return to Buddhism (Art in Thailand, 1991; also credited to George Coedès). Others were made for the merit of the dead. BELIEF: the teaching fades after 5,000 years. You as the maker is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tomorrow, 10 am, what's under this tower?
+#socialclips66 #thaiamulet #amulet #พระเครื่อง #thaiculture
+
+=== First comment (same question) ===
+You bury one thing for the Thai year 5000. What? One word 👇
+
+=== Sources (read 22 Dec 2026) ===
+Art in Thailand: A Brief History, 7th ed., pp. 6-7 (https://cdn.angkordatabase.asia/libs/docs/BK_01_038ArtinThailand1991.pdf: "since the Dvaravati period votive tablets were made to inspire a return to Buddhism which the text predicted would disappear after 5,000 years"; "placed underneath stupa"; p. 12, clay tablets of the southern Srivijaya type were for the merit of the dead); Giordano, Sacred Commodities (https://distantreader.org/stacks/journals/prajnavihara/prajnavihara-1278.pdf: "Coedes speculates..."; discovery "might lead to a rejuvenation of dharma"); Thairath Money (https://www.thairath.co.th/money/economics/thailand_econ/1792321: buried at chedi bases for whoever digs them up in the future); Dansilp and Freeman (https://www.azibaza.com/lecture/lectures_thgs_thai.php: treated as amulets in numbers "towards the end of the 19th century"); V&A tablet, 11th century, 7.3 x 6.3 cm (https://collections.vam.ac.uk/item/O456121/votive-tablet-unknown/). 1 January 2027 is the first day of BE 2570; 5000 - 2570 = 2430 is our sum.
+Art: Google Flow stills (Nano Banana 2.1), finished with images/juice.py; slides from images/carousel_specs (studio repo). No royal, no cash, no readable signs, no real person's likeness.

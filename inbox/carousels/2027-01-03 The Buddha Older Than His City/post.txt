@@ -1,0 +1,21 @@
+Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: The Buddha Older Than His City
+Slot: Sun 3 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 3). Cover a of 3, picked by the Reviewer.
+
+=== Caption ===
+He was sitting here before the city existed 🛕
+19 metres tall. Then an army came, and old chronicles say something ran down his chest…
+If it happened tonight, would you stay in the city? Stay or go 👇
+Fact check 🔎 LEGEND: the signs of 1767, from old Ayutthaya chronicles (Silpa-Mag, which notes later editors may have added to them). FACT: made 1324, 19 m tall, the city fell and burned in 1767, his cheeks and jaw were remade after 1928 (Ayutthaya History). You at his feet in 1766 is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tonight, 6 pm, how tall was it before the top fell?
+#socialclips66 #ayutthaya #thaibuddha #thailandtravel #thailegend
+
+=== First comment (same question) ===
+Stay or go? 👇
+
+=== Sources (read 22 Dec 2026) ===
+Silpa-Mag (https://www.silpa-mag.com/history/article_133567: both the British Museum and Bradley chronicles name the main Buddha of this temple, "พระประธานวัดเจ้าพระนางเชิง", and say "น้ำพระเนตรไหลลงมาจนพระนาภี", tears ran down to the navel; a third text, Khamhaikan Chao Krung Kao, also has him weeping; the crow on Wat Ratchaburana's spire; the split chest at Wat Si Sanphet; the article warns later editors may have added to them); Ayutthaya History (https://www.ayutthaya-history.com/wat-phanan-choeng.html: 14 m lap, 19 m high, 1324, "26 years before", cheeks and lower jaws broke 15 March 1928, repaired 1929); Silpa-Mag (https://www.silpa-mag.com/this-day-in-history/article_8085: besieged for a year and two months from February 1766, a wall section collapsed, fell and burned 7 April 1767); Wikipedia, Burmese-Siamese War 1765-1767 ("fourteen months, from February 1766 to April 1767"); Khaosod quoting the Sangitiyawong on the burning of the city (https://www.khaosod.co.th/newspaper-column/general-knowledge/news_6978405); Wikipedia (https://en.wikipedia.org/wiki/Wat_Phanan_Choeng: founding given as 1351, so 26 or 27 years).
+Art: Google Flow stills (Nano Banana 2.1), finished with images/juice.py; slides from images/carousel_specs (studio repo). No royal, no cash, no readable signs, no real person's likeness.
