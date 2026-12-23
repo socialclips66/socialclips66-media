@@ -46,5 +46,5 @@ Voice: Daro (Gemini TTS). Pictures: our own 3D scene (Blender), both amulets scu
 
 Series: Thailand's Sacred Mysteries (extra, no part number)
 Post name: The Card Is Real
-Booking: Wed 23 Dec 2026 21:30 SGT, booked by its own thread in Buffer; never book it again from the inbox. TikTok AI label on (isAiGenerated true). Independent Reviewer: PASS 8.9 (23 Dec 2026, third round).
+Booking: Wed 23 Dec 2026 21:30 SGT, booked by its own thread in Buffer; never book it again from the inbox. TikTok AI label on (isAiGenerated true). Independent Reviewer: PASS 8.9 (23 Dec 2026, checked again on this exact file, md5 1b7f9e04f0733edbb3df467931dd4cfb).
 QA: passed (contact sheet checked)
