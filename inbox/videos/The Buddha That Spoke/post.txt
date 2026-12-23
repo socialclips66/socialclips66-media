@@ -22,3 +22,5 @@ Series: Thailand's Sacred Mysteries, Part 27
 Post name: Thailand's Sacred Mysteries Part 27 - The Buddha That Spoke
 Booking: Wed 23 Dec 2026 18:00 SGT. Switch on TikTok's AI-generated label (isAigc: true).
 QA: passed (contact sheet checked)
+
+23 Dec: end pill changed from "Next: Upside-Down Temple" (taken down) to "Next: tonight, 8 pm".
