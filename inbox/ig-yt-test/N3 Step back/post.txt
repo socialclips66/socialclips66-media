@@ -17,6 +17,7 @@ FIRST COMMENT:
 Which one would you wake? 1, 2, 3 or 4 👇
 
 AI label: on (AI-generated scenes).
+QA: passed (contact sheet checked)
 Series: World Mysteries, Part 1
 Sources:
 - Vinaya Texts, Mahavagga (Mucalinda: a storm of seven days, seven coils round the body, his hood over the Buddha's head): https://sacred-texts.com/bud/sbe13/sbe1312.htm
