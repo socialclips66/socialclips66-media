@@ -17,6 +17,7 @@ FIRST COMMENT:
 What floor are you really on? Count from the street 👇
 
 AI label: on (AI-generated scenes).
+Series: World Mysteries, Part 5
 Sources:
 - 99% Invisible, "Floor M", 4 April 2016 (marketed as having 60 stories, has only 53; 13 and every floor ending in 4 skipped; why four): https://99percentinvisible.org/article/floor-m-avoiding-unlucky-numbers-amounts-design-omission/
 - City of Vancouver, bulletin 2015-005, from 20 October 2015 (no skipped floor numbers in new applications): https://vancouver.ca/files/cov/2015-005-addressing-and-suite-numbering.pdf
