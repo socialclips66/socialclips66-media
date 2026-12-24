@@ -1,0 +1,66 @@
+Type: video (9:16), 49 s
+Series: Thailand's Sacred Mysteries (extra, no part number)
+Title: This Father Gave Away His Kids
+Slot: to be set after the owner has watched it (TikTok, Buffer). AI label on (isAiGenerated: true).
+Asked for by Gaston on 24 Dec 2026, 09:06: one extra post for today. Second version: the first ("Your Father Is Calling") was stopped by Gaston at 15:12 ("quite confusing, no head and no tail"); this wording and its 15 pictures got their yes at 15:40.
+
+=== Caption (TikTok and Instagram) ===
+This father gave away his kids 💔
+He promised to give whatever anyone asks for. Then a beggar asked for his children…
+
+Was he a good father? 1 for yes, 2 for no 👇
+
+Fact check 🔎 LEGEND: the story of Prince Vessantara, as retold in Thailand. BELIEF: this giving led him to become the Buddha in a later life. FACT: Thai temples still recite this story every year. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #thailand #buddhism #legend #เวสสันดร
+
+=== First comment (same question; Buffer cannot set it) ===
+Was he a good father? 1 for yes, 2 for no 👇
+
+=== YouTube Short ===
+Title: This Father Gave Away His Kids. Was He Good? | Prince Vessantara, Thai Legend
+Description: the caption above (its five hashtags are all; none in the title). Altered or synthetic content: yes.
+
+=== Voice lines ===
+This father gave his children away.
+He was a prince with one promise: whatever anyone asks for, he gives.
+He even gave away the elephant that brought the rain.
+So his people sent his family to live in the forest.
+Then an old beggar asked for his two children, as servants.
+The children ran and hid in a pond.
+They walked in backwards, so their footprints said they had left.
+The beggar was fooled. Their father wasn't.
+He stood by the water, and called them.
+They loved him, so they came up.
+And he kept his promise. He gave them away.
+But the beggar took a wrong road, straight to a king: their grandfather.
+He paid a fortune, and brought the whole family home.
+And in a later life, the legend says, that father became the Buddha.
+So, was he a good father?
+1 for yes, 2 for no.
+
+=== Sources (read 24 Dec 2026; "seen in search" = only the search excerpt was read) ===
+- J = Jataka 547, English: https://ancient-buddhist-texts.net/English-Texts/Jataka/547.htm
+- T = the official Thai recitation text, Vajiranana Library edition, Kumara chapter (vajirayana.org, เทศน์มหาชาติ ฉบับหอพระสมุดวชิรญาณ, กัณฑ์กุมาร): https://vajirayana.org/%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B9%8C%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%AB%E0%B8%AD%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AA%E0%B8%A1%E0%B8%B8%E0%B8%94%E0%B8%A7%E0%B8%8A%E0%B8%B4%E0%B8%A3%E0%B8%8D%E0%B8%B2%E0%B8%93/%E0%B8%81%E0%B8%B1%E0%B8%93%E0%B8%91%E0%B9%8C%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%B2%E0%B8%A3
+- M = Mahachulalongkornrajavidyalaya University research report 2558-067, chapter 2 (retelling of the Isan version): http://mcuir.mcu.ac.th:8080/jspui/bitstream/123456789/414/1/2558-067%20%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%82%E0%B8%AA%E0%B8%A3%E0%B8%B1%E0%B8%88%20%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%AD%E0%B9%88%E0%B8%AD%E0%B8%99.pdf
+- The promise: J verse 18, "If any man should ask of me blood, body, heart, or eye ... I'd give him, was my cry"
+- The elephant: J, "he has a glorious elephant all white, and wherever he goes the rain falls; send brahmins, and ask for that elephant" (a neighbour king's land has no rain; the prince gives the elephant away)
+- Sent to the forest: J verse 42, the people to the king, "from the kingdom banish him, on Vanka's mount to dwell". Only he is banished; his wife and two children go with him, which the line shortens to "sent his family"
+- The beggar and the two servants: J verses 283-289 (his young wife sends him for a servant); T, he hopes to receive "พระชาลีกัณหา ไปเปนทาสาทาสี" (Jali and Kanha as servants)
+- The pond and the footprints: T, "แล้วเสียรอยถอยหลังลงสู่สระศรี เอาวารีนั้นบังองค์ เอาใบบุษบงบังพระเกษ" (they spoil their tracks by walking backwards into the pond, hide in the water and under lotus leaves). The Pali text has the pond but no backwards walk, which is why the caption says "as retold in Thailand"
+- The beggar fooled, the father not: J, "And Jujaka, when he saw nothing of the children, upbraided the Bodhisatta"; the father knows they are in the water
+- He calls, they come up: J verse 460, "Come hither, my beloved son"; after verse 461 the boy thinks "Let the brahmin do with me what he will, I will not quarrel with my father!"; M, the children hear his reasons and agree. "They loved him" is our short way to say it
+- He gave them away: J verse 446, "I give, and shrink not: you shall be their master"
+- The wrong road: J, "guided by the gods, so that intending to go to the kingdom of Kalinga, in fifteen days he came to the city of Jetuttara", where the children's grandfather, king Sanjaya, rules
+- The fortune, label 1,000 GOLD + 100 ELEPHANTS: J verse 673, "A hundred male and female slaves, and cattle from the fold, A hundred bulls and elephants, a thousand pounds in gold". The king then fetches the parents from the forest and all go home
+- The Buddha: J end, "king Vessantara was I myself". Between the two lives he is born in a heaven, so the line says "in a later life"
+- FACT in the caption, yearly recitation (Thet Mahachat): P. Jory, Australian National University, "Performances of the thet maha chat continue to be held annually in temples throughout Thailand" (seen in search): https://openresearch-repository.anu.edu.au/items/c5e607da-a3da-44c3-86b5-56b29720e0fd ; also https://en.wikipedia.org/wiki/Vessantara_Festival
+- TikTok on AI pictures of people under 18: https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content
+- Story, reviews and picture list: studio repo, videos/shorts/the-gift-is-you/storyline.md
+Voice: Daro (Gemini TTS). Pictures: Draw Things stills on the Mac and four Google Flow photos of the hands (Nano Banana 2.1, 0 credits), all free. Motion: film2.py (with render.py and the other scripts in the episode folder). Sound: made from scratch, sound.py with videos/fx/foley.py.
+Faces checked at full size: the father's face (one photo-like still, line "so they came up"); every other person is a dark shape or a hand. Children only as hands or dark shapes, never a face. Fingers counted on every hand.
+QA (24 Dec, 17:05): 49.27 s, 1080x1920, 30 fps, -14.3 LUFS, peak -1.9 dBFS, 43.9 MB; every caption and label inside the safe area; ribbon and tag off while the father's face is on screen; a speech recogniser hears every word (it writes "foot Prince" for "footprints"); every changed second looked at 10 pictures a second.
+Reviewer (independent): round 1 FAIL 8.0 (tag over the father's face 25.5 to 28.1 s, footprint scene hard to follow), round 2 PASS 8.8, changed seconds after that PASS 8.9.
+Made by: SMM thread "Make extra viral post for today", 24 Dec 2026
