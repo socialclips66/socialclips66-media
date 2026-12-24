@@ -1,0 +1,24 @@
+Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: One Squirrel Sank This Town
+Slot: Mon 11 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking.
+QA: passed (contact sheet checked). Independent Reviewer 24 Dec 2026: 8.8 (after 7.7 and 8.0).
+
+=== Caption ===
+She only wanted a squirrel with a gold bell. The whole town paid for it 🐿️🐍
+Nine slides, one serpent. Swipe back and follow him from head to tail…
+Whose fault was it? 1 princess, 2 hunter, 3 serpent king 👇
+LEGEND: Phadaeng and Nang Ai, joined from several tellings. The lake is real: Nong Han in Kumphawapi, Udon Thani, and people still live on the widows' island, Ban Don Kaeo. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailegend #naga #ผาแดงนางไอ่ #udonthani
+
+=== First comment (same question; Buffer can't add it, post by hand only if wanted) ===
+Whose fault was it? 1 princess, 2 hunter, 3 serpent king 👇
+
+=== Sources (read 24 Dec 2026) ===
+https://www.silpa-mag.com/history/article_10601 (squirrel with a bell, the hunter, everyone but the widows ate, the wish, the naga took Nang Ai and spared the prince and the widows because they had not eaten)
+ubu.ac.th rocket festival pages, "ตำนานผาแดง-นางไอ่", versions 1 and 3 (gold bell, the prince refused the meat, the tail pulls her off the horse, the widows' ground is Don Kaeo in Nong Han Kumphawapi)
+https://th.wikipedia.org/wiki/ผาแดงนางไอ่
+https://wikicommunity.sac.or.th/community/3033 (Sirindhorn Anthropology Centre: Ban Don Kaeo, the legend's "Don Mae Mai", widows' island, about 656 people live there)
+Tellings differ: in one the prince is lost too. The Khmer ruler of the town is left out. Nang Ai is drawn as an adult.
+Art: painted stills (Google Flow, Nano Banana 3 and 2.1; Draw Things, FLUX schnell) joined into one 9720x1920 picture, then repainted window by window in Flow (serpent.py, repaint.py) and lettered by words.py (studio repo, images/art/w02-samples). No royal of today, no cash, no real person's likeness.
