@@ -56,7 +56,7 @@ And you? You're born as his son. Again.
 - TikTok on AI pictures of people under 18: https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content
 - Story lines, reviews and picture list: studio repo, videos/shorts/the-gift-is-you/storyline.md
 Voice: Daro (Gemini TTS). Pictures: Draw Things stills on the Mac and four Google Flow photos of the hands (Nano Banana 2.1, 0 credits), all free. Motion: under.py, ground.py, film.py, render.py in the episode folder. Sound: made from scratch, sound.py with videos/fx/foley.py.
-Faces checked at full size: father's face (26.5-28 s, one photo-like still) and his profile (16.25-18.4 s, a dark shape); children only as hands or dark shapes, never a face. Fingers counted on every hand.
+Faces checked at full size: father's face (26.5-28 s, one photo-like still) and his profile (4.6-6.1 s and 16.25-18.4 s, a dark shape); children only as hands or dark shapes, never a face. Fingers counted on every hand.
 QA: passed (contact sheet checked)
-Reviewer: PASS 9.0 (independent, 24 Dec 2026; five full reviews, then two short looks at the changed seconds)
+Reviewer: PASS 9.0 (independent, 24 Dec 2026; five full reviews, then short looks at the changed seconds)
 Made by: SMM thread "Make extra viral post for today", 24 Dec 2026
