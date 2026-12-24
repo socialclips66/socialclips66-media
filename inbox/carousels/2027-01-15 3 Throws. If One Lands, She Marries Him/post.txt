@@ -1,0 +1,22 @@
+Type: carousel (7 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: 3 Throws. If One Lands, She Marries Him
+Slot: Fri 15 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking.
+QA: PASS 8.8 (independent Reviewer, 24 Dec 2026)
+
+=== Caption ===
+Three throws to win a queen. The first one almost landed 👑
+She had to stop the second. So she sent him a present, and he was so in love that he put it on…
+Who played unfair? 1 the queen, 2 the king who wouldn't stop 👇
+LEGEND: Khun Luang Wilangkha and Queen Chamathewi of Lamphun, northern Thailand. What he threw was a long throwing staff. There are more than 19 versions, and the details differ. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thailegend #lamphun #chiangmai #จามเทวี
+
+=== First comment (same question; Buffer can't add it, post by hand only if wanted) ===
+Who played unfair? 1 the queen, 2 the king who wouldn't stop 👇
+
+=== Sources (read 24 Dec 2026) ===
+https://th.wikipedia.org/wiki/ขุนหลวงวิลังคะ (she stalls, sets the test, first throw outside the wall, hat from a scrap of her own cloth, power gone, next throw at the foot of Doi Suthep, he flees, burial wish; 19+ versions)
+matichonweekly.com/column/article_541297 (three throws, any one inside means marriage)
+Left out: one detail of the present (betel). That he makes no third throw is our reading of "his power was gone". An old legend, no link to any royal house today.
+Art: painted stills (Google Flow, Nano Banana 2.1): one wide picture, repainted window by window (pano.py) and lettered by week_words.py (studio repo, images/art/w02-samples). No royal of today, no cash, no real person's likeness.
