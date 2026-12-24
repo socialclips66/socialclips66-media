@@ -1,0 +1,22 @@
+Type: carousel (7 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: 4 AM. Your Amulet Is in the Wrong Place
+Slot: Thu 14 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking.
+QA: PASS 8.8 (independent Reviewer, 24 Dec 2026)
+
+=== Caption ===
+Four wrong places in one night, and Grandma found the first one 😳
+Too low, among the make-up, at your feet. But Grandma only asked about one…
+Where is yours right now? 1 neck, 2 pocket, 3 table, 4 shelf 👇
+Save this: at home keep him above your chest, never at the foot of the bed.
+BELIEF: from a Thairath amulet guide; other families keep other rules. Grandma, the dinner and the broken chain are our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #amulet #พระเครื่อง #thaibelief
+
+=== First comment (same question; Buffer can't add it, post by hand only if wanted) ===
+Where is yours right now? 1 neck, 2 pocket, 3 table, 4 shelf 👇
+
+=== Sources (read 24 Dec 2026) ===
+thairath.co.th/lifestyle/amulet/2959800 (not among cosmetics on the dressing table, not at the foot of the bed; box, shelf or altar above chest height; carried off the neck: shirt pocket or chest-height bag; not into night venues)
+You, the grandmother, the dinner, the door, the chain, the jeans and falling asleep are our telling.
+Art: painted stills (Google Flow, Nano Banana 2.1): one wide picture, repainted window by window (pano.py) and lettered by week_words.py (studio repo, images/art/w02-samples). No royal of today, no cash, no real person's likeness.

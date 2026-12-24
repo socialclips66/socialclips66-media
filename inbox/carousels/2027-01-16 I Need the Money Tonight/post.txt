@@ -1,0 +1,22 @@
+Type: carousel (7 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: I Need the Money Tonight
+Slot: Sat 16 Jan 2027, 21:00 SGT (TikTok, through Buffer). AI label on when booking.
+QA: PASS 8.9 (independent Reviewer, 24 Dec 2026)
+
+=== Caption ===
+Two years you've looked for it. At 11:40 pm it finds you, for a tenth of the price 📱
+He's in a hurry. The photo is perfect. And you really, really want to believe him…
+Which one would have stopped you? 1 price, 2 photo, 3 "they copied me", 4 no certificate, 5 the name 👇
+Send this to someone who buys amulets at midnight.
+FACT: the five warnings come from a Thairath guide to buying amulets online (June 2026). The chat is our telling. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #amulet #พระเครื่อง #buyersguide
+
+=== First comment (same question; Buffer can't add it, post by hand only if wanted) ===
+Which one would have stopped you? 1 price, 2 photo, 3 "they copied me", 4 no certificate, 5 the name 👇
+
+=== Sources (read 24 Dec 2026) ===
+thairath.co.th/lifestyle/amulet/2941745 (24 Jun 2026: borrowed photos, far too cheap with "needs money fast", copied pages, dodging the certificate, an account in another name; reverse image search)
+The chat and the vanished page are our telling. No real app, bank or person shown.
+Art: painted stills (Google Flow, Nano Banana 2.1): one wide picture, repainted window by window (pano.py) and lettered by week_words.py (studio repo, images/art/w02-samples). No royal of today, no cash, no real person's likeness.
