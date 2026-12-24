@@ -1,8 +1,8 @@
 Type: video (9:16), 49 s
 Series: Thailand's Sacred Mysteries (extra, no part number)
 Title: This Father Gave Away His Kids
-Slot: to be set after the owner has watched it (TikTok, Buffer). AI label on (isAiGenerated: true).
-Asked for by Gaston on 24 Dec 2026, 09:06: one extra post for today. Second version: the first ("Your Father Is Calling") was stopped by Gaston at 15:12 ("quite confusing, no head and no tail"); this wording and its 15 pictures got their yes at 15:40.
+Slot: Thu 24 Dec 2026, 20:00 SGT, TikTok (Buffer 6b2cc536f4651c6202df2062). AI label on (isAiGenerated: true). The owner watched the finished film and said yes at 17:26.
+Asked for by the owner on 24 Dec 2026, 09:06: one extra post for today. Second version: the first ("Your Father Is Calling") was stopped by the owner at 15:12 ("quite confusing, no head and no tail"); this wording and its 15 pictures got their yes at 15:40.
 
 === Caption (TikTok and Instagram) ===
 This father gave away his kids 💔
