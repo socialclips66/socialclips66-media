@@ -17,6 +17,7 @@ FIRST COMMENT:
 What floor are you really on? Count from the street 👇
 
 AI label: on (AI-generated scenes).
+QA: passed (contact sheet checked)
 Series: World Mysteries, Part 5
 Sources:
 - 99% Invisible, "Floor M", 4 April 2016 (marketed as having 60 stories, has only 53; 13 and every floor ending in 4 skipped; why four): https://99percentinvisible.org/article/floor-m-avoiding-unlucky-numbers-amounts-design-omission/
