@@ -1,7 +1,7 @@
 Type: carousel (9 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
 Series: Thai Ghost Files (no part number)
 Title: Don't Sleep This Way Tonight
-Slot: Wed 6 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+Slot: Wed 20 Jan 2027, 10:00 SGT (TikTok, through Buffer; plan of 26 Dec 2026). AI label on when booking.
 QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
 
 === Caption ===
@@ -11,7 +11,6 @@ How many did you miss? 0 to 5 👇
 Fact check 🔎 BELIEF: the west, the guards of the underworld and the front door, from Thairath's bedroom guide and Sanook. Sanook adds there is no clear evidence it harms your health. What you may have spotted in the pictures is our own touch. AI-generated scenes.
 Send this to whoever sleeps next to you.
 Thai Ghost Files
-Next: tomorrow, 10 am, 5 checks for a Buddha that rings
 #socialclips66 #thaibeliefs #ความเชื่อไทย #thaighoststories #thaiculture
 
 === First comment (same question) ===

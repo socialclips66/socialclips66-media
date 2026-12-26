@@ -1,7 +1,7 @@
 Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
 Series: Thailand's Sacred Mysteries (no part number)
 Title: 泰国佛牌，从前没人敢戴
-Slot: Sat 9 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+Slot: Fri 22 Jan 2027, 10:00 SGT (TikTok, through Buffer; plan of 26 Dec 2026). AI label on when booking.
 QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cover a of 3, picked by the Reviewer.
 
 === Caption ===
@@ -11,7 +11,6 @@ QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (24 Dec). Cove
 资料 🔎 学者看法：泰国历史学者 Srisak Vallibhotama（《Silpa Wattanatham》杂志）认为，随身戴佛牌的习惯大约一百六十年前才开始，他也说这是推测。拦住你的那只手，还有画面里的这尊小佛，都是我们的演绎。画面由 AI 生成。
 转给那个也戴佛牌的朋友。
 Thailand's Sacred Mysteries
-下一篇：今晚6点，15道石门，一束阳光（英文）
 #socialclips66 #佛牌 #泰国佛牌 #泰国 #thaiamulet
 
 === First comment (same question) ===
