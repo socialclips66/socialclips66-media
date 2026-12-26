@@ -1,7 +1,7 @@
 Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
 Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
 Title: The airport can keep your Buddha
-Slot: Mon 4 Jan 2027, 10:00 SGT (TikTok). AI label on when booking (isAigc: true).
+Slot: Mon 18 Jan 2027, 10:00 SGT (TikTok, through Buffer; plan of 26 Dec 2026). AI label on when booking.
 
 === Caption ===
 You paid for him. The airport can still keep him ✈️
