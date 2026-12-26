@@ -25,4 +25,4 @@ Sources:
 - NASA Science, "Moon Viewing Tips" (the grey patches are solid lava): https://science.nasa.gov/moon/viewing-tips/
 - Wikipedia, "Moon rabbit": https://en.wikipedia.org/wiki/Moon_rabbit
 
-Pictures: everything is our own 3D and sound. The moon is a real NASA picture (Lunar Reconnaissance Orbiter, public domain, credit NASA/GSFC/Arizona State University).
+Pictures: everything is our own 3D and sound. The moon is a real NASA picture, its dark areas deepened by us (Lunar Reconnaissance Orbiter, public domain, credit NASA/GSFC/Arizona State University).
