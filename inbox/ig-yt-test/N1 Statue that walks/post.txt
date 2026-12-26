@@ -17,6 +17,7 @@ FIRST COMMENT:
 Walked or dragged? W or D 👇
 
 AI label: on (AI-generated scenes).
+QA: passed (contact sheet checked)
 Series: World Mysteries, Part 4
 Sources:
 - Binghamton University, 7 October 2025 (4.35-ton copy, 18 people, 100 m in 40 minutes): https://www.binghamton.edu/news/story/5830/easter-islands-statues-actually-walked-and-physics-backs-it-up
