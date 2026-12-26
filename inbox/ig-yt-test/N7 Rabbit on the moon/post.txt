@@ -17,6 +17,7 @@ FIRST COMMENT:
 Did this story travel, or did they just look up? T or L 👇
 
 AI label: on (AI-generated scenes).
+QA: passed (contact sheet checked)
 Series: World Mysteries, Part 3
 Sources:
 - Ancient Buddhist Texts, Jataka 316, the birth story about the (wise) hare (otter, monkey, the promise, the fire that does not singe, Sakka draws the hare on the moon): https://ancient-buddhist-texts.net/English-Texts/Jataka/316.htm
