@@ -1,7 +1,7 @@
 Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
 Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
 Title: Check your Buddha's right hand
-Slot: Sun 27 Dec 2026, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+Slot: Mon 25 Jan 2027, 10:00 SGT (TikTok, Buffer draft; moved from 27 Dec). AI label on when booking.
 
 === Caption ===
 The calm Buddha on your shelf is in the middle of a fight 👁️
