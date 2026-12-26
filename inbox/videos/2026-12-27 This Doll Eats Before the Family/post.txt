@@ -1,0 +1,28 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 31
+Title: This doll gets breakfast before the family
+Slot: Sunday 27 December 2026, 18:00 SGT, Buffer. AI label on (isAiGenerated: true).
+
+=== Caption ===
+This doll gets breakfast before the family does 🍚
+
+Why feed a child you can't see? People tell a story about a monk, and a cook who could barely feed himself…
+
+Who eats first in your home? 👇
+
+Fact check 🔎 FACT: Luang Phor Tae, abbot of Wat Sam Ngam, died in 1981. CUSTOM: feeding the doll before the family, from published care notes for this temple's dolls. BELIEF: that he saw child spirits and gave each one a doll, that one lives in the doll, and what it does for the people who care for it. LEGEND: the poor cook, retold by us with small details added, such as the monk's words, the days without customers, the morning feeding and the mornings he went without. AI-generated scenes.
+
+Sources: Naewna, TNews, a Nakhon Pathom tale retold on amulet sellers' and travel pages.
+
+Thailand's Sacred Mysteries, Part 31
+
+#socialclips66 #thailand #kumanthong #luangphortae #thaiamulet
+
+=== First comment (same question) ===
+Who eats first in your home? 👇
+
+=== Sources ===
+Naewna 113169 (Luang Phor Tae's life, died 1981); tnews.co.th/variety/398297 (care notes for the Wat Sam Ngam dolls: food in the morning, before the family); thailandwat.com p.51, siamgallery.blogspot.com 2013, thaitemplestrip.blogspot.com 2014 (sellers' and travel pages). No newspaper or temple source for the cook, so it is labelled a legend.
+Our telling: the monk's words, the days without customers, the morning feeding, the mornings the cook went without, the first customer and the friend.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits; Luang Phor Tae as a cartoon only. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py and music.py.
+QA: passed (contact sheet checked), independent review 8.9 on 26 Dec
