@@ -17,6 +17,7 @@ FIRST COMMENT:
 He said one week. Believe him: Y or N? 👇
 
 AI label: on (AI-generated scenes).
+QA: passed (contact sheet checked)
 Series: World Mysteries, Part 7
 Sources:
 - Artnet, 22 August 2024 (the roof first, then the pillars, the base last; 100 feet; a single rock): https://news.artnet.com/art-world/huge-kailasa-cave-rock-cut-temple-india-2526073
