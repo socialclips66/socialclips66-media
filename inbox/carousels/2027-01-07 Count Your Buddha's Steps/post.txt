@@ -1,0 +1,23 @@
+Type: carousel (10 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: Count Your Buddha's Steps: 3 or 7?
+Slot: Thu 7 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking. NOT BEFORE GASTON'S OK on the finished slides.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (28 Dec, fourth look); after it, only the two small amulets beside the hand on slide 8 were made sharper, as the review asked.
+
+=== Caption ===
+Count the steps. An old monk chose them for his mother 📿
+He wanted 84,000 of them for her. But he was running out of time…
+How many steps has your Somdej got? 3, 5, 6 or 7. No amulet like this? Type 0 👇
+Save this for the next Somdej you see.
+Fact check 🔎 AS TOLD: the 84,000, his mother, the temple they were for (Wat Chaiyo, Ang Thong) and his words to his nephew come from his pupil, through later books (Thairath). The scenes and the 100 a day are ours. Nobody is sure he truly reached 84,000, or which of today's amulets he made himself. BELIEF: 84,000 as the number of the Buddha's teachings; what the steps mean is one columnist's reading. FACT: he died in 1872. Copies have steps too. AI-generated scenes.
+Next: tomorrow, 10 am, two coins, one worth 30 million baht.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #phrasomdej #พระสมเด็จ #thaiculture
+
+=== First comment (same question) ===
+How many steps has your Somdej got? 3, 5, 6 or 7. No amulet like this? Type 0 👇
+
+=== Sources (read 27 Dec 2026) ===
+Thairath's amulet column: https://www.thairath.co.th/lifestyle/amulet/2912004 , 2853436 , 2875000 , 2916309 , 2854300 , 2909084 (same address, other numbers). Claim by claim, with the Thai lines: docs/project/weekly/2027-W01-somdej-carousel.md (studio repo).
+The two moulds are generic designs, not one famous piece. The candle, the table and the 100 a day are ours.
+Art: Google Flow stills (Nano Banana) over our own 3D step counts, finished with images/art/somdej-steps/frames.py; slides from images/carousel_specs/2027-01-07-count-steps-bold.py (studio repo). The monk only from behind or as hands. No royal, no cash, no readable signs, no real person's face.
