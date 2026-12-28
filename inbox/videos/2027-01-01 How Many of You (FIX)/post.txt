@@ -1,0 +1,25 @@
+Type: video (9:16), one-off extra 10.
+Series: Thailand's Sacred Mysteries (extra, no part number)
+Title: How many of you to reach the top?
+Slot: Fri 1 Jan 2027, 18:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+Count how many of you it takes to reach the top of this Buddha 🙏
+
+It took 18 years to build him. Lock your number in before you look up…
+
+If he stood up, how many of you? Type a number 👇
+
+Fact check 🔎 FACT: the Great Buddha at Wat Muang, Ang Thong, is about 92 metres tall and was built from 1990 to 2008. The number of people is our sum: stacked head to foot, at 1.7 metres each. The stops on the way up are estimates. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #thailand #bigbuddha #อ่างทอง #travelthailand
+
+=== First comment (same question) ===
+If he stood up, how many of you? Type a number 👇
+
+=== Sources ===
+Sources read 22 Dec: Wikipedia, Great Buddha of Thailand; https://www.atlasobscura.com/places/thailands-biggest-buddha (92 m, 63 m wide, finished 2008 after 18 years). 92 / 1.7 = 54.1. The knee, palm, heart and lips counts are measured on a real front-on photo of the statue (Wikimedia Commons, search "Wat Muang Ang Thong Buddha", read 22 Dec), base to tip scaled to 92 m: knee .11 = 6 people, palm .155 = 8, heart .42 = 23, lips .67 = 36. On our picture the same stack puts 10 at the palm, 25 just past the heart and 36 at the lips.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py (made here, nothing licensed).
+QA: passed (contact sheet checked). Reviewer 8.9, 23 Dec.
