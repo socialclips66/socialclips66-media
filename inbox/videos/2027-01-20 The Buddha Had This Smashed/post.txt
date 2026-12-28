@@ -1,0 +1,28 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 40
+Title: The Buddha had this smashed
+Slot: Wednesday 20 January 2027, 18:00 SGT, Metricool. AI label on (isAigc: true). Booked on Gaston's yes, 28 Dec 2026.
+
+=== Caption ===
+A monk won this bowl with a real miracle. The Buddha had it smashed 🥣
+
+A rich man was tired of promises, so he hung a prize nine storeys up and said: fly…
+
+Today it can be an amulet, and the promise is on camera…
+
+Ever bought one because of a promise? A: yes. B: no 👇
+
+Fact check 🔎 AS TOLD in the monks' old rulebook (Vinaya) and old Buddhist commentaries, joined and dramatised by us. FACT: the rule against showing powers and the rule against accepting money are both in it. In January 2026 Thailand's council of senior monks agreed to control and reduce charm-making that isn't there to recall the Buddha's teaching. Thai news has reported monks selling amulets, also by live stream, and a monks' university journal has described temples advertising amulets with claims of special powers. Many monks live simply. Not about people who wear amulets. AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 40
+
+#socialclips66 #thaiamulet #buddhism #thaimonk #thailand
+
+=== First comment (same question) ===
+Ever bought one because of a promise? A: yes. B: no 👇
+
+=== Sources ===
+Monks' rulebook (Vinaya, Khandhaka 15): suttacentral.net/pli-tv-kd15/en/brahmali. Old commentaries: 84000.org/tipitaka/attha/attha.php?b=25&i=24&p=2 and epitaka.org/en/book/Ap-a/. Money rule: suttacentral.net/pli-tv-bu-vb-np18/en/brahmali. January 2026 council decision: mahathera.onab.go.th/index.php?url=mati&id=14995. Temple commerce journal: so03.tci-thaijo.org/index.php/JMND/article/download/248312/167171. Thai news on selling amulets: thaipbsworld.com/culture/scams,-secrets-and-sex:-the-fight-to-clean-up-thailand's-temples (17 Jul 2025); the TV reports behind "by live stream" are in the claims table only, because each is about one monk we never name. Full claims table, and what is our telling: docs/project/weekly/2027-W03-miracle-bowl.md.
+Never name the fake flyer or any monk in the news, also not in replies.
+Voice: Daro (Gemini TTS), one take (takes/take4.flac), no speed-up. Pictures: Google Flow stills, 0 credits; the Buddha is only light in a doorway and an open hand; in the modern part any monk is hands and sleeves only (the market shoppers are drawn, invented people). Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py and music.py.
+QA: passed (contact sheet checked). Second version, after Gaston asked for a faster film with no underwater effect. Independent review 28 Dec: film 8.9, caption 9.0 (sixth round, no breaks).
