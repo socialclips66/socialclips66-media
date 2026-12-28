@@ -1,0 +1,27 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 37
+Title: 15 doors, 1 sunbeam
+Slot: Sat 9 Jan 2027, 18:00 SGT (TikTok, Buffer). AI label on when booking (isAigc: true).
+
+=== Caption ===
+The sun walks through 15 stone doors in a row, a few mornings a year ☀️
+
+A temple on the rim of an old volcano, every door in one straight line. Did the builders know what the sun would do?…
+
+Planned, or chance? P or C 👇
+
+Fact check 🔎 FACT: the sun lines up with Phanom Rung's 15 doorways at sunrise around 3-5 April and 8-10 September, and at sunset around 5-7 March and 5-7 October, if the sky is clear (Thai government site). No ancient text mentions it, and fallen stone blocked the view until the restoration of 1971-88. Silpa Wattanatham leaves open whether it was meant; Thairath says the builders planned it. Check 2027 dates with the park. 'One morning' is our telling. AI-generated scenes.
+
+Thailand's Sacred Mysteries, Part 37
+
+Next: tonight, 9 pm, you have 32 souls
+
+#socialclips66 #phanomrung #buriram #thailandtravel #thaihistory
+
+=== First comment (same question) ===
+Planned, or chance? P or C 👇
+
+=== Sources ===
+Sources read 23 Dec: https://www.silpa-mag.com/?p=30352 (the phenomenon "ไม่ปรากฏในเอกสารโบราณ"; collapsed roofs blocked the view until the restoration ended, 1971-88; "ไม่ว่าจะด้วยความตั้งใจหรือเหตุบังเอิญของผู้สร้าง"); https://cambridge.org/core/journals/proceedings-of-the-international-astronomical-union/article/sun-and-fifteen-doorways-of-phnom-rung/9DBFCB026E8F7CD4B0B95ED02D2ED595 (15 doorways "perfectly aligned, with an azimuth of 84.5°"); https://thailand.go.th/event-detail/sunrise-alignment-at-phanom-rung-historical-park (the four windows); sunrise is April and September (Silpa-Mag: two sunrises, two sunsets a year; Naewna, 22 Mar 2026: 3-5 April, 05:50-06:10, https://www.naewna.com/likesara/954045), so March and October are the sunsets; https://en.wikipedia.org/wiki/Phanom_Rung_Historical_Park (rim of an extinct volcano). Thairath, 28 Feb 2023 (https://www.thairath.co.th/news/society/2641145), says the builders did plan it: that is the P side.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py. The corridor is 15 separate door pictures placed one behind the other (corridor.py), so there are always exactly 15.
+QA: passed (contact sheet checked)

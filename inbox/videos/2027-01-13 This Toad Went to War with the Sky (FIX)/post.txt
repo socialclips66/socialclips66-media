@@ -1,0 +1,29 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 38
+Title: This toad went to war with the sky
+Slot: Wed 13 Jan 2027, 18:00 SGT (TikTok, Metricool). AI label on when booking (isAigc: true).
+
+=== Caption ===
+Seven months without rain. So a toad went to war with the sky 🐸
+
+The serpent king had already fought the rain god and lost. Then a toad said, let me try…
+
+How tall is the toad building in Yasothon? Guess in metres 👇
+
+Fact check 🔎 LEGEND: Phaya Khan Khak, the Toad King, as told in Yasothon; versions differ (in some the drought lasts over seven years, or the toad is a prince with toad's skin). FACT: the rocket festival is held around May, and the toad-shaped museum stands in Yasothon town. The night and morning details and the exact words are our telling. AI-generated scenes, not photos of the building.
+
+Thailand's Sacred Mysteries, Part 38
+
+#socialclips66 #yasothon #isan #thailegend #thailand
+
+=== First comment (same question) ===
+How tall is the toad building? Guess in metres 👇
+
+=== Next day, our reply ===
+19 metres.
+
+=== Sources ===
+Sources read 24 Dec: ubu.ac.th rocket pages, "ตำนานพญาคันคาก", version 1, from Yasothon province's site; th.wikipedia.org พญาคันคาก (same summary); https://thailandfoundation.or.th/isaan-rocket-festival-an-ancient-promise-of-rain; https://www.matichon.co.th/columnists/news_136248 (festival in May); https://palanla.com/th/domesticLocation/detail/1655 and https://www.sanook.com/travel/1425329 (the building, almost 20 m); https://travel.trueid.net/detail/zZRxx78wEnLK, https://thesmartlocal.com/thailand/frog-museum-thailand, https://itsbetterinthailand.com (19 m, 5 floors).
+Our telling: "Let me try", waiting for dark, the scorpions keeping still, the morning, getting dressed, the screaming. Left out: hornets, centipedes, firewood, beetles, the god's other two promises.
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py.
+QA: passed (contact sheet checked)

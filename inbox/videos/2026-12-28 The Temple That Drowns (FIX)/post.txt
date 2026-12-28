@@ -1,0 +1,25 @@
+Type: video (9:16), one-off extra 10.
+Series: Thailand's Sacred Mysteries (extra, no part number)
+Title: The temple that drowns
+Slot: Mon 28 Dec 2026, 20:00 SGT (TikTok). AI label on when booking (isAigc: true).
+
+=== Caption ===
+A whole village is under this lake. Its temple keeps coming back 🌊
+
+A dam closed in 1984 and the river climbed over the doorsteps. In the dry season you can walk back in…
+
+The water's at your ankles. 1 stay a minute, 2 run 👇
+
+Fact check 🔎 FACT: this is the old Wat Wang Wiwekaram in Sangkhla Buri, Kanchanaburi. The temple was rebuilt on a hill in 1985. In some years only part of it goes under. AI-generated scenes.
+
+Thailand's Sacred Mysteries
+
+#socialclips66 #thailand #kanchanaburi #สังขละบุรี #hiddenplaces
+
+=== First comment (same question) ===
+The water's at your ankles. 1 stay a minute, 2 run 👇
+
+=== Sources ===
+Sources read 22 Dec: https://en.wikipedia.org/wiki/Wat_Wang_Wiwekaram (dam 1984, temple moved, new one 1985); Atlas Obscura, Sangkhla Buri underwater temple (nearly submerged in the rains, walk inside in the dry season); https://sayhithailand.com/view/?pro_id=1688 (main chapel and bell tower remain, submerged in the rains, resurfacing in the dry season).
+Voice: Daro (Gemini TTS). Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py (made here, nothing licensed).
+QA: passed (contact sheet checked)

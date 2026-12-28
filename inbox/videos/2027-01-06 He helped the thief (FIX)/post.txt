@@ -1,0 +1,28 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 39
+Title: He helped the thief
+Slot: Wednesday 6 January 2027, 18:00 SGT, Metricool. AI label on (isAigc: true). BOOKED 28 Dec (Metricool 488466294) after Gaston approved the finished film.
+
+=== Caption ===
+He helped the thief who came to rob him 🪔
+
+A hand comes up through Somdej Toh's floor at night. The monk picks up a stick. But the thief misses the jars that would someday be worth a fortune…
+
+SHOUT, or pick up the STICK? 👇
+
+Fact check 🔎 FACT: Somdej Toh (1788-1872) was one of old Bangkok's highest-ranking monks. AS TOLD, in a life of him printed in 1930 and a Thai temple's book: the hand, the stick, the boat, the open window, the thief's shame. AS TOLD by the monk who gave them out: fifteen jars of amulets, handed to everyone at his funeral. REPORTED 2026: one of his amulets at about 100 million baht. OUR TELLING: two old stories about him, told here as one night, and the thief missing the jars. AI-generated scenes.
+
+Sources: Phraya Thipkosa's record (1930), Wat Ban Non Kum temple book, Thairath.
+
+Thailand's Sacred Mysteries, Part 39
+
+#socialclips66 #thailand #somdejtoh #thaiamulet #buddhism
+
+=== First comment (same question) ===
+SHOUT, or pick up the STICK? 👇
+
+=== Sources ===
+Phraya Thipkosa's record of Somdej Toh, printed 1930, full text: dhammajak.net/board/viewtopic.php?t=13976 (hole in the floor, stick, boat, window, "push softly", lift the end; night pressing of amulets; fifteen jars; one or two for everyone at the funeral days). Free temple book of Wat Ban Non Kum, copied out on Pantip 23 May 2009: topicstock.pantip.com Y7893055 (his lamp, the scraping, the thief's shame). Thairath 2913510 (made mainly to give away). Thairath 2 Sep 2026 (a Somdej Wat Rakhang at about 100 million baht). Dates: en.wikipedia.org/wiki/Somdet_To_Brahmaramsi.
+Our telling: the floor and the boat are separate nights in the books, joined here as one thief and one night; the jars standing in the hut that night, "never noticed", "quietly", "whispered", "the thief froze", "with only the lamp", "just like he gave the thief his lamp".
+Voice: Daro (Gemini TTS), one take. Pictures: Google Flow stills, 0 credits; the monk is never shown from the front. Motion: videos/fx/journey.py. Sound: videos/fx/journey_audio.py and music.py.
+QA: passed (contact sheet checked). Independent Reviewer 28 Dec 2026: film 8.9, caption 8.9 (third round; round 1 8.0, round 2 8.0 for a label over a face)
