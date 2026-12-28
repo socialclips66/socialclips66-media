@@ -1,0 +1,24 @@
+Type: carousel (11 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: The Giant Buddha That Fell
+Slot: Thu 7 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking. NOT BEFORE GASTON'S OK on the finished slides.
+QA: passed (contact sheet checked, faces and hands at full size). Independent Reviewer PASS 8.9 (28 Dec, third look).
+
+=== Caption ===
+This giant Buddha fell, and a gift for his mother poured out 📿
+An old monk had filled it with little Buddhas for her. Then villagers carried them home, and were told to bring them back…
+You're one of those villagers. A: give it back. B: keep it 👇
+Got a Somdej amulet? Most have 3 steps under the Buddha. Ket Chaiyo usually has 5, 6 or 7. Steps show the kind, not whether it's real.
+Fact check 🔎 FACT: he died in 1872. AS TOLD: the 84,000 and his words to his nephew come from his pupil, through later books; the fall and the return come from later Thai accounts (Thairath, Matichon). Nobody can prove he reached 84,000, or that they were inside the giant and not a chedi. An earlier giant fell in his lifetime, and villagers took amulets then too. BELIEF: Ket as his mother's name; there are other explanations. AI-generated scenes.
+Next: tomorrow, 10 am, two coins, one worth 30 million baht.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #phrasomdej #พระสมเด็จ #thaiculture
+
+=== First comment (same question) ===
+You're one of those villagers. A: give it back. B: keep it 👇
+
+=== Sources (read 27-28 Dec 2026) ===
+https://www.thairath.co.th/lifestyle/amulet/2912004 , 2853436 , 2875000 , 2533570 , 1976680 , 2545296 (same address, other numbers)
+https://www.silpa-mag.com/history/article_136977 ; Matichon book sample: elibrarycub.com/Sample_ebook/S_9975.pdf ; thaprajan.blogspot.com/2012/10
+Claim by claim, with labels: docs/project/weekly/2027-W01-somdej-carousel.md (studio repo).
+Art: Google Flow stills, finished with images/art/somdej-steps/frames.py; slides from images/carousel_specs/2027-01-07-giant-fell-bold.py (studio repo). The monk only from behind or as hands. No royal, no cash, no real person's face. The look of the giant, the village and the hall are ours.
