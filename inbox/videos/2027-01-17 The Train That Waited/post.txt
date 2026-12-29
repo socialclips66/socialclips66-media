@@ -1,0 +1,28 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 42
+Title: Nobody told the driver
+Slot: Sunday 17 January 2027, 18:00 SGT, Metricool, in place of "Shake this Buddha". AI label on (isAigc: true). Gaston said yes to the finished film 29 Dec 2026, 16:38 SGT.
+
+=== Caption ===
+An old monk made a promise about a train. Nobody told the driver 🚂
+
+Por Than Klai left his robe in the market, and the whistle has already blown. He sends a boy running back for it anyway…
+
+Who in your life could say "Go", and you'd just run? 👇
+
+Fact check 🔎 LEGEND from Chan Di, southern Thailand, told in more than one version; we joined two. In the news versions we read, the story stops with the train stuck. The boy's return and the departure are our telling. BELIEF: people said whatever he spoke came true. FACT: monks have a rule about not spending a night away from their robes, with some exceptions, and a train stop with his name opened outside his temple on 10 October 2020. AI-generated scenes.
+
+Sources: Ban Muang, Thansettakij, Kom Chad Luek, TNews, dhammatalks.org.
+
+Thailand's Sacred Mysteries, Part 42
+
+#socialclips66 #thailand #porthanklai #thaimonk #thailegend
+
+=== First comment (same question) ===
+Who in your life could say "Go", and you'd just run? 👇
+
+=== Sources ===
+banmuang.co.th/news/region/208791 (10 Oct 2020) and thansettakij.com/general-news/452560 (12 Oct 2020): robe, whistle, "the train will wait", wheels spin, the stop. Kom Chad Luek 542619 (9 Feb 2023), 516518 (27 May 2022): station master, foot on the step, full steam, his words came true. TNews 433517, 380660. Robe rule: dhammatalks.org/vinaya/bmc/Section0013.html (NP 2).
+Our telling: two versions joined, the boy running back, the driver's steps, the boy's belief, "didn't argue", the other foot, the train leaving once he boards. For comments only: he lost his left foot at 15 and wore a bamboo one, so only the right foot is drawn.
+Voice: Daro (Gemini TTS), one take, "A, calm storyteller". Pictures: Google Flow stills, 0 credits; the monk is never shown from the front. Motion: videos/fx/journey.py. Sound: videos/fx/calm_mix.py.
+QA: passed (contact sheet checked)
