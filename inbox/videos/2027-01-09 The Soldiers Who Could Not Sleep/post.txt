@@ -1,0 +1,28 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 41
+Title: Who pulled his leg?
+Slot: Saturday 9 January 2027, 18:00 SGT, Metricool, in place of "15 doors, 1 sunbeam". AI label on (isAigc: true). Gaston said yes to the finished film 29 Dec 2026, 16:32 SGT.
+
+=== Caption ===
+Something kept pulling the soldiers' legs in the dark. Only dinner stopped it 🍚
+
+Thailand, 1983, the story goes. Soldiers camp at an old temple, and nobody can sleep. In the morning the villagers ask them one thing: "Did you tell the boy you were coming?"
+
+When you were small, who did you have to call before you could start eating? 👇
+
+Fact check 🔎 LEGEND, as told at Wat Chedi in Nakhon Si Thammarat: the camp, the pulling, the invitation to dinner. The spoken words are ours. Another version says incense and an apology ended it. BELIEF: Ai Khai is the spirit of a temple boy who guards the temple. FACT: his small wooden statue stands there today, and people bring toys and soldiers' uniforms. AI-generated scenes.
+
+Sources: Bangkokbiznews, Silpa Wattanatham, Nakhon Si Thammarat PR office.
+
+Thailand's Sacred Mysteries, Part 41
+
+#socialclips66 #thailand #aikhai #watchedi #thailegend
+
+=== First comment (same question) ===
+Who did you have to call before you could start eating? 👇
+
+=== Sources ===
+Bangkokbiznews lifestyle/890594 (30 Jul 2020) and tivrela.com/wat-chedi-ai-khai (1983 camp, arms and legs pulled all night, villagers asked, told to invite Ai Khai before meals, then slept). Silpa-mag 63032 (15 Feb 2021: incense and an apology). Nakhon Si Thammarat PR office iid/80642, the101.world (statue, toys, uniforms).
+Our telling: the spoken words, "What boy?", the calling out, the waiting. Left out: guns were knocked in the legend; how the boy died. No source says who gave the first uniform, so we don't.
+Voice: Daro (Gemini TTS), one take, "A, calm storyteller". Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/calm_mix.py.
+QA: passed (contact sheet checked)
