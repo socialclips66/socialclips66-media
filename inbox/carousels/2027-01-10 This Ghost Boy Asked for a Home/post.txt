@@ -1,0 +1,22 @@
+Type: carousel (11 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: This Ghost Boy Asked for a Home
+Slot: Sun 10 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking. Gaston OK 29 Dec 18:35 SGT.
+QA: passed (contact sheet checked). Independent Reviewer PASS 9.0 (29 Dec).
+
+=== Caption ===
+This ghost boy asked for a home. The man he asked had once run away from a ghost 👻
+Thiang was the scared boy in his village. What he did when the second ghost came is why so many Thais wear this little boy…
+In a dream, a boy you've never met asks you for a home. A: yes. B: run 👇
+Fact check 🔎 FACT: Thiang Mueang-in carved the Ai Khai of Wat Chedi, in Sichon, and the temple's first Ai Khai amulets came out in 1983. AS TOLD: his childhood, his years away and the dream come from local accounts in a Thai university journal; the dream is dated 1980 to 1982. His son tells it differently: his father saw a boy playing at the temple, and the boy hid behind the Buddha statue. The temple's own page says Thiang had carved an older one, which rotted away. BELIEF: that Ai Khai's spirit guards the temple and finds lost things. AI-generated scenes.
+Thailand's Sacred Mysteries
+Next: tomorrow, 10 am, you greet the wrong monk
+#socialclips66 #thaiamulet #aikhai #ไอ้ไข่ #thaiculture
+
+=== First comment (same question) ===
+In a dream, a boy you've never met asks you for a home. A: yes. B: run 👇
+
+=== Sources (read 29 Dec 2026) ===
+https://so06.tci-thaijo.org/index.php/cjwu/article/download/95381/74507 (Walailak university journal, pp. 39, 40, 43, 46: Thiang's youth, the dream, the boy and Luang Pu Thuat) ; https://www.sanook.com/news/8253958 (his son's version, the drum parade) ; https://www.thaipbs.or.th/news/content/298827 (takhian wood; Thiang's likeness beside the boy) ; https://www.komchadluek.net/kom-lifestyle/392775 (1983, first edition, 1,000 pieces) ; https://lekruay.org/prawat-ai-khai ; https://xn--22cl9ab4e0a0c1a3b9g1bb7cl6b.net/history/tieng-history/ (the temple's own page: the older carving that rotted) ; https://xn--22cl9ab4e0a0c1a3b9g1bb7cl6b.net/history/portanteam-history/ (1983)
+Claim by claim, with labels: docs/project/weekly/2027-W02-film-carousels.md (studio repo).
+Art: Google Flow stills, finished with images/art/film-carousels/frames.py; slides from images/carousel_specs/2027-01-10-ghost-boy-home-bold.py (studio repo). The boy only as a shadow or as wood, Thiang only from behind, his statue's face in shadow; the look of the statues, the amulet and the temple is ours.

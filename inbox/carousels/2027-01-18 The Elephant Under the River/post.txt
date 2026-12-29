@@ -1,0 +1,21 @@
+Type: carousel (12 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
+Series: Thailand's Sacred Mysteries (no part number)
+Title: The Elephant Under the River
+Slot: Mon 18 Jan 2027, 10:00 SGT (TikTok, through Buffer). AI label on when booking. Gaston OK 29 Dec 18:35 SGT.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (29 Dec).
+
+=== Caption ===
+An elephant roared from the bottom of a river, and only a few men knew what was down there 🐘
+They'd dropped it, and told nobody. Then a monk, Por Than Klai, heard about the sound…
+You dropped it. A: tell everyone. B: keep quiet 👇
+Fact check 🔎 FACT: the stone Ganesha, Phra Uchen, is kept at Wat Suan Khan in Nakhon Si Thammarat; Thailand's Fine Arts Department dates it to over 1,000 years ago and listed it as a protected antiquity in 2007. AS TOLD: the drop, the roaring, the candle and "Is he heavy?" come from local accounts. We joined two of them into one story, and neither says what became of the workmen. Another version says he was left in the forest, and a father and son found him. Local records say he was stolen in 1973 and sold in Bangkok, and the shop gave him back. AI-generated scenes.
+Thailand's Sacred Mysteries
+#socialclips66 #thaiamulet #ganesha #พ่อท่านคล้าย #thaiculture
+
+=== First comment (same question) ===
+You dropped it. A: tell everyone. B: keep quiet 👇
+
+=== Sources (read 29 Dec 2026) ===
+https://www.thairath.co.th/horoscope/belief/2725626 ; https://www.komchadluek.net/amulet/531491 ; https://www.komchadluek.net/believe/607153 ; https://mgronline.com/travel/detail/9680000086700 (Fine Arts Department: over 1,000 years old, listed 2007) ; https://www.sanook.com/news/9841362 (size; the 1973 theft) ; https://www.ongphrahub.com/5231/ ; https://www.kongkapan.com/blog/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A7%E0%B8%B1%E0%B8%95%E0%B8%B4%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%AD%E0%B8%B8%E0%B9%80%E0%B8%8A%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%9A%E0%B8%B8%E0%B8%8D%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B5-%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%A2-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A7%E0%B8%99%E0%B8%82%E0%B8%B1%E0%B8%99/20 ; https://travel.kapook.com/view294908.html ; http://www.grace.99wat.com/product/373989/ (medal with the monk and Phra Uchen)
+Claim by claim, with labels: docs/project/weekly/2027-W02-film-carousels.md (studio repo).
+Art: Google Flow stills, finished with images/art/film-carousels/frames.py; slides from images/carousel_specs/2027-01-18-elephant-under-river-bold.py (studio repo). The monk only from behind; the look of the statue, the river and the medal is ours.
