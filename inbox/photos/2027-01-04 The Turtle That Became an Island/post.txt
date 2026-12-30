@@ -1,0 +1,26 @@
+Type: one-picture post (1 image, TikTok photo post, 9:16). No Instagram copy. No series line on purpose: Kusu isn't Thai.
+Title: The Turtle That Became an Island
+Slot: Mon 4 Jan 2027, 18:00 SGT (TikTok, through Buffer). AI label ON when booking (isAiGenerated).
+Status: Gaston "OK to book." 30 Dec 2026 13:58 SGT.
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (30 Dec).
+
+=== Caption ===
+A turtle turned itself into an island. You can still walk on its back 🐢
+
+Two fishermen were out at sea near Singapore. One was Malay, one was Chinese. Their boat went down in a storm, and there was no land close enough to swim to. They were going under.
+
+Then something huge came up beneath them. It was a turtle. If it swam away, the two men would drown. So it stayed. It turned itself into an island, right there under their feet. And it never swam again.
+
+When the storm was over, a passing boat took the two men home. And the next year, they came back to the island to say thank you.
+
+That is the legend of Kusu, which means turtle island in Hokkien. And today there is a holy place for each man's people: a Chinese temple where the turtle's head was, and Malay shrines 152 steps up, on its back. And people still come back. Every year, in the ninth lunar month, thousands of them take the boat across. Some go to say thank you. Others go to ask for something: a child, good health, a good marriage.
+
+What would you ask for at Kusu? One word 👇
+
+Fact check 🔎 LEGEND: we joined two of the versions told about Kusu; the storm, the turtle's choice and the journey home are our telling. FACT: a Chinese temple, Malay shrines (burned in 2022, partly rebuilt since) and a yearly pilgrimage. AI-generated scenes.
+#socialclips66 #kusuisland #singapore #singaporestories #legend
+
+=== Sources (read 30 Dec 2026) ===
+https://www.roots.gov.sg/en/ich-landing/ich/pilgrimage-to-kusu-island ; https://www.sla.gov.sg/articles/kusu-island ; https://biblioasia.nlb.gov.sg/vol-18/issue-4/jan-mar-2023/shrines-keramat-kusu/ ; https://en.wikipedia.org/wiki/Kusu_Island
+Claim by claim, with labels: docs/project/weekly/2027-W03-test-stories.md (studio repo).
+Art: Google Flow still (images/art/kusu/turtle.png), finished with images/art/kusu/finish.py; lettering from images/carousel_specs/2027-01-04-kusu-turtle.py.

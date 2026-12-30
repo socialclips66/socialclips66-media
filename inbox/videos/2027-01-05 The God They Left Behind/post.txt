@@ -1,0 +1,26 @@
+Type: video (9:16)
+Series: Thailand's Sacred Mysteries, Part 43
+Title: They left him behind (the Golden Mile Four-Faced Buddha)
+Slot: Tuesday 5 January 2027, 18:00 SGT, Metricool. AI label on (isAigc: true). NOT booked: waits for Gaston's yes to the finished film.
+
+=== Caption ===
+This god was left behind in a Singapore shopping centre 🙏
+
+Golden Mile Complex. The store that owned him moved out, and nobody took him along…
+
+Would you have stopped to pray? Stop or walk on 👇
+
+Thailand's Sacred Mysteries, Part 43
+
+Fact check 🔎 FACT, as reported in 2023 by Shin Min Daily News, Mothership and The Straits Times. How he was left behind is his caretaker's account. Some scenes and spoken words are ours. He is Phra Phrom, a Thai form of Brahma, not a Buddha. AI-generated scenes.
+
+#socialclips66 #goldenmile #singapore #fourfacedbuddha #littlethailand
+
+=== First comment (same question) ===
+Would you have stopped to pray, or walked on? 👇
+
+=== Sources ===
+mothership.sg/2023/02/golden-mile-complex-four-faced-buddha-move (Shin Min): the store that left him, the caretaker, the sale. mothership.sg/2023/04/golden-mile-buddha-statue-new-home and .../golden-mile-buddha-statue-move: the temple, the farewell of 19 April. mustsharenews.com/four-faced-buddha-temple and /golden-mile-complex-buddha: nine monks, 20 years by the bus stop, charity. The Straits Times, 19-20 April 2023, copied at news.azibaza.com/singapore-four-faced-buddha-exits-golden-mile-complex: his tears and his words, restaurants and malls asking, dents and gold leaf. Leong San See Temple's own TikTok captions: 11 May, Race Course Road.
+QA: passed (contact sheet checked)
+Ours: joined in one order, the quoted questions, the scenes themselves. The shopkeeper is never named and only seen from behind.
+Voice: Daro (Gemini TTS), "A, calm storyteller". Pictures: Google Flow stills, 0 credits. Motion: videos/fx/journey.py. Sound: videos/fx/calm_mix.py.
