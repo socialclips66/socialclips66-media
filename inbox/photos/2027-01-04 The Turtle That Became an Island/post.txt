@@ -1,7 +1,7 @@
 Type: one-picture post (1 image, TikTok photo post, 9:16). No Instagram copy. No series line on purpose: Kusu isn't Thai.
 Title: The Turtle That Became an Island
 Slot: Mon 4 Jan 2027, 18:00 SGT (TikTok, through Buffer). AI label ON when booking (isAiGenerated).
-Status: NOT TO BE BOOKED until Gaston has said yes to the finished picture.
+Status: Gaston "OK to book." 30 Dec 2026 13:58 SGT.
 QA: passed (contact sheet checked). Independent Reviewer PASS 8.9 (30 Dec).
 
 === Caption ===
