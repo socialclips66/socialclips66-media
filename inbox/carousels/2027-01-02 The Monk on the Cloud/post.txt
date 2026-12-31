@@ -1,7 +1,7 @@
 Type: carousel (8 slides, TikTok photo post, 9:16). No Instagram copy (Instagram is Reels only).
 Series: Thailand's Sacred Mysteries (no part number)
 Title: The Monk on the Cloud
-Slot: Sat 2 Jan 2027, 21:00 SGT (TikTok). AI label on when booking (isAigc: true).
+Slot: Tue 26 Jan 2027, 10:00 SGT (TikTok, through Buffer; moved from Sat 2 Jan 21:00 on 31 Dec 2026). NOT BOOKED. AI label on when booking. The "Next: tomorrow, 10 am" line in the caption and on slide 08 is for 2 Jan: change both before booking.
 QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec, round 2). Cover a of 3, picked by the Reviewer.
 
 === Caption ===

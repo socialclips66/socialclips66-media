@@ -1,13 +1,13 @@
 Type: carousel (8 slides, TikTok photo post, 9:16); ig/ = 4:5 copy, not scheduled, needs its own caption before Instagram.
 Series: Thailand's Sacred Mysteries (no part number; one-off extra 10)
 Title: The airport can keep your Buddha
-Slot: Tue 26 Jan 2027, 10:00 SGT (TikTok, through Buffer; plan of 26 Dec 2026). AI label on when booking.
+Slot: Sat 2 Jan 2027, 21:00 SGT (TikTok, through Buffer; swapped with The Monk on the Cloud, 31 Dec 2026). AI label on when booking.
 
 === Caption ===
 You paid for him. The airport can still keep him ✈️
 The belt stops. Someone points at your case. And the paper in your hand is the wrong one…
 How many Buddhas are in your suitcase? Type a number 👇
-Fact check 🔎 FACT: Buddha images need a Fine Arts Department licence to leave Thailand (thailand.go.th), one per image (Bangkok Post, 2013). Times vary and guides disagree on amulets: ask Thai Customs, 1164. You at the belt is our telling. AI-generated scenes.
+Fact check 🔎 FACT: Buddha images need a Fine Arts Department licence to leave Thailand (thailand.go.th), and each approved piece is tagged. There are exceptions for some newer pieces, and guides disagree on small ones and amulets: ask Thai Customs, 1164. You at the belt is our telling. AI-generated scenes.
 Thailand's Sacred Mysteries
 #socialclips66 #thailandtravel #buddha #traveltips #thaiculture
 
@@ -15,6 +15,6 @@ Thailand's Sacred Mysteries
 How many Buddhas are in your suitcase? Type a number 👇
 
 === Sources ===
-Sources: https://www.thailand.go.th/guide-book-detail/002_014 (licence); https://www.visit-thailand.org/culture/taking-buddha-images-out-of-thailand (new statues too, a receipt is not a licence, working days, 1164); https://www.phuket101.net/buying-a-buddha-in-thailand/ (about 2 days, confiscation); https://www.dfdl.com/insights/news/what-are-the-rules-regarding-exporting-buddha-images-from-thailand-dfdl-article-in-the-bangkok-post/ (Bangkok Post 2013, one permit per image). This retires both of those drafts: same topic.
+Sources: https://www.thailand.go.th/guide-book-detail/002_014 (licence); https://www.visit-thailand.org/culture/taking-buddha-images-out-of-thailand (new statues too, a receipt is not a licence, working days, 1164); https://www.phuket101.net/buying-a-buddha-in-thailand/ (about 2 days, confiscation); https://www.finearts.go.th/satunemuseum/view/9309 (the department's own steps: numbered items on the licence, a lead seal and a pink card tied to every piece; read 31 Dec); https://nsw.finearts.go.th/news/detail/3091 (Royal Gazette, 29 Dec 2022, clause 8.3: objects up to five years old and not on the register need no licence; read 31 Dec); https://www.dfdl.com/wp-content/uploads/2013/08/130630_Exporting_Buddha.pdf (Bangkok Post, 2013: under 12 cm no permit, up to five; its 'one permit per image' is no longer used). This retires both of those drafts: same topic.
 Art: Google Flow stills, graded with images/art/x10/grade.py; slides from images/carousel_specs/2026-12-extra10-bold.py.
-QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec 2026)
+QA: passed (contact sheet checked). Independent Reviewer PASS 8.8 (23 Dec 2026). Words on 04, 07 and the caption corrected 31 Dec; new independent review: PASS 8.8 (31 Dec 2026), no wrong facts
